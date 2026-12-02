@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13009 数据库原理与技术 · 历年真题考点分布分析</title>
+<style>
+:root{--fg:#24292f;--muted:#57606a;--line:#d0d7de;--accent:#0969da;--code:#f6f8fa;--soft:#fafbfc}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--fg);
+  font:16px/1.78 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC",sans-serif}
+main{max-width:1000px;margin:0 auto;padding:26px 22px 72px}
+h1{font-size:1.72em;line-height:1.35;border-bottom:3px solid var(--accent);padding-bottom:.28em;margin:1.1em 0 .7em}
+h2{font-size:1.34em;line-height:1.4;border-bottom:1px solid var(--line);padding-bottom:.22em;margin:1.6em 0 .6em}
+h3{font-size:1.12em;margin:1.25em 0 .45em}
+p{margin:.5em 0}
+ul,ol{margin:.45em 0;padding-left:1.5em}
+li{margin:.22em 0}
+strong{color:#000}
+code{background:var(--code);border-radius:4px;padding:.12em .34em;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:.92em}
+table{border-collapse:collapse;width:100%;margin:.75em 0;font-size:.93em;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--code);font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:var(--soft)}
+blockquote{margin:.8em 0;padding:.55em 1em;border-left:4px solid var(--accent);background:var(--code);color:var(--muted)}
+blockquote p{margin:.25em 0}
+hr{border:0;border-top:1px solid var(--line);margin:1.8em 0}
+a{color:var(--accent);text-decoration:none}
+.topnav{position:sticky;top:0;z-index:20;display:flex;gap:10px;flex-wrap:wrap;align-items:center;
+  padding:10px 22px;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);font-size:.9em}
+.topnav .brand{font-weight:600;color:var(--fg)}
+.topnav .muted{color:var(--muted)}
+footer{max-width:1000px;margin:0 auto;padding:18px 22px 60px;border-top:1px solid var(--line);color:var(--muted);font-size:.86em}
+.tip{border:1px dashed var(--accent);border-radius:10px;padding:10px 14px;background:#f6faff;margin:1em 0;font-size:.94em}
+.warn{border-left:4px solid #d1242f;background:#fff5f5;padding:.6em 1em;margin:.9em 0}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:0 .5em;font-size:.8em;color:var(--muted);background:#fff}
+.p0{color:#b42318;font-weight:700}.p1{color:#9a6700;font-weight:700}.p2{color:var(--muted);font-weight:600}
+.matrix td,.matrix th{text-align:center}
+.matrix td:first-child,.matrix th:first-child{text-align:left}
+@media (max-width:640px){main{padding:18px 14px 60px}h1{font-size:1.45em}}
+@media print{
+  body{font-size:11.5pt;line-height:1.6}
+  .topnav{display:none}
+  main{max-width:none;padding:0}
+  h1{page-break-before:always}
+  body>main>h1:first-child{page-break-before:avoid}
+  pre,table,blockquote,li{page-break-inside:avoid}
+  footer{display:none}
+}
+</style>
+</head>
+<body>
+<nav class="topnav"><span class="brand">13009 数据库原理与技术</span><span class="muted">历年真题考点分布 · 统计日期 2026-12-02</span></nav>
+<main>
+<h1 id="top">13009 数据库原理与技术 · 历年真题考点分布分析</h1><blockquote>
+<p><strong>数据来源与统计口径</strong>：本报告只统计本机 <code>自考历年真题/计算机专业课/13009-数据库原理与技术/</code> 下<strong>带参考答案原文的题库文本</strong>，共 <strong>1 套卷、25 道题</strong>（A＝2026 年 1 月（广东））。</p>
+<p><strong>教材依据</strong>：赵明渊主编《数据库原理与应用（基于 MySQL）》，清华大学出版社（前言署 2022 年 1 月）。章目按该书<strong>目录</strong>映射；本机<strong>没有</strong>本课程考试大纲 OCR，因此这里的分章是<strong>教材章节映射</strong>，不等于官方考纲章节，考核层次（识记/领会/应用）无法逐条核对。</p>
+<p><strong>可信度</strong>：题库文本含题干、选项、答案与解析，但<strong>未标注每题分值</strong>（个别解析里能看到分值提示），也<strong>不是官方原卷</strong>；图片题只在题库里留有图片链接，本机未存图。</p>
+</blockquote><div class="warn"><strong>单卷样本警告</strong>：只有 1 套卷，任何“次数分布”都只是<strong>这一张卷的截面</strong>，不能当作稳定规律。本报告把它当“<strong>题型地图＋必考清单</strong>”用：<strong>出现过 → 必须会；没出现 → 只说明本卷没考，不等于不考</strong>。</div><h2>一、先看结论</h2>
+<ul><li><strong>一张卷 25 题，实际只压在 10 个知识板块上</strong>，而且重心极其明确：关系模型（4 题）、数据查询（4 题）、视图与索引（3 题）、数据完整性（3 题）、数据库设计（2 题，含 1 道 16 分综合）、设计理论（2 题）——这六块合计 <strong>18/25＝72%</strong>。</li><li><strong>题型分工像流水线</strong>：单选考“名词归属、命令关键字、约束类别”；简答考“三要素 / 三类模型 / 规则列举”；综合题考“E-R→关系模式→建表”“关系代数计算”“SQL 四连问”“闭包＋范式判定”。</li><li><strong>综合题一定跨章</strong>：E-R 题同时用第 16 章（设计）、第 15 章（3NF）、第 4 章（CREATE TABLE）；SQL 题同时用第 6 章（查询）、第 5 章（UPDATE）、第 7 章（视图）。只会单章＝拿不全步骤分。</li><li><strong>“背了就有分”的题很多</strong>：三级模式、主码、三类完整性、LIMIT、LIKE、UNIQUE、权限表、1NF—BCNF——这类题不解决，丢的是最容易拿的分。</li><li><strong>MySQL 是暗线</strong>：25 题里有 12 题左右要落到具体 SQL 语句或 MySQL 对象（ALTER DATABASE、DELETE、LIKE、LIMIT、子查询、视图、UNIQUE 索引、GRANT、建表、分组查询），<strong>复习不能只背概念</strong>。</li><li><strong>本卷没考的第 13/14 章（备份恢复、事务与锁）反而是最大风险</strong>：它们在教材里各占一整章，是数据库课的传统重点，单卷 0 题不能当“不考”。</li></ul><h2>二、卷型、题量与题型分工</h2><table class="">
+<thead>
+<tr>
+<th>套</th>
+<th>卷目</th>
+<th>单选</th>
+<th>简答</th>
+<th>综合应用</th>
+<th>合计</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><strong>A</strong></td><td>2026 年 1 月（广东）</td><td>15</td><td>6</td><td>4</td><td><strong>25</strong></td></tr>
+<tr><td>—</td><td><strong>合计</strong></td><td><strong>15</strong></td><td><strong>6</strong></td><td><strong>4</strong></td><td><strong>25</strong></td></tr>
+</tbody>
+</table><p>题型分工非常清楚：<strong>单选 15 题</strong>考“定义、命令关键字、约束类别”；<strong>简答 6 题</strong>考“概念＋规则列举”；<strong>综合应用 4 题</strong>考“E-R→关系模式→SQL／关系代数／范式”的成套动作。</p>
+<p>题库<strong>没有标每题分值</strong>，只在个别答案里露出“每点 1 分”“6 分／6 分／4 分”。若按常见的 <strong>15×2 ＋ 6×5 ＋ 4×10＝100</strong> 估算，综合题占 40 分，是决定及格与否的部分（⚠️ 此为推测配分，不是官方数字，只用来安排答题时间）。</p><h2>三、按章考点分布</h2><table class="">
+<thead>
+<tr>
+<th>章</th>
+<th>章名</th>
+<th>单选</th>
+<th>简答</th>
+<th>综合应用</th>
+<th>合计</th>
+<th>占比</th>
+<th>出现卷</th>
+<th>命题特征</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><strong>01</strong></td><td>数据库概论</td><td>2</td><td>1</td><td>—</td><td><strong>3</strong></td><td>12%</td><td>A</td><td>单选 2＋简答 1；数据管理三阶段、三级模式、数据模型三层次是“定义三连”，必背。</td></tr>
+<tr><td><strong>02</strong></td><td>关系数据库系统模型</td><td>2</td><td>1</td><td>1</td><td><strong>4</strong></td><td>16%</td><td>A</td><td>单选 2＋简答 1＋综合 1；关系代数既考简答又考 8 分计算，是全卷最重的章。</td></tr>
+<tr><td><strong>04</strong></td><td>MySQL 数据库和表</td><td>1</td><td>—</td><td>—</td><td><strong>1</strong></td><td>4%</td><td>A</td><td>单选 1；建库、改库、建表命令；与第 16 章建表题联动。</td></tr>
+<tr><td><strong>05</strong></td><td>表数据操作</td><td>1</td><td>—</td><td>—</td><td><strong>1</strong></td><td>4%</td><td>A</td><td>单选 1；INSERT／UPDATE／DELETE 三件套，注意 DELETE 与 DROP 的区别。</td></tr>
+<tr><td><strong>06</strong></td><td>数据查询</td><td>3</td><td>—</td><td>1</td><td><strong>4</strong></td><td>16%</td><td>A</td><td>单选 3＋综合 1；SELECT 全链条：LIKE、LIMIT、子查询、分组聚合、连接。</td></tr>
+<tr><td><strong>07</strong></td><td>视图和索引</td><td>2</td><td>1</td><td>—</td><td><strong>3</strong></td><td>12%</td><td>A</td><td>单选 2＋简答 1；视图是虚表、UNIQUE 索引、索引作用，三个点都可能再考。</td></tr>
+<tr><td><strong>08</strong></td><td>数据完整性</td><td>2</td><td>1</td><td>—</td><td><strong>3</strong></td><td>12%</td><td>A</td><td>单选 2＋简答 1；三类完整性＋五种约束＋外键规则，简答原题重考率极高。</td></tr>
+<tr><td><strong>12</strong></td><td>安全管理</td><td>1</td><td>1</td><td>—</td><td><strong>2</strong></td><td>8%</td><td>A</td><td>单选 1＋简答 1；四级权限表＋GRANT 语法，属于“背了必拿”。</td></tr>
+<tr><td><strong>15</strong></td><td>关系数据库设计理论</td><td>1</td><td>—</td><td>1</td><td><strong>2</strong></td><td>8%</td><td>A</td><td>单选 1＋综合 1；闭包计算＋3NF 判定，是唯一“计算＋证明”型综合题。</td></tr>
+<tr><td><strong>16</strong></td><td>数据库设计</td><td>—</td><td>1</td><td>1</td><td><strong>2</strong></td><td>8%</td><td>A</td><td>简答 1＋综合 1；需求分析（任务＋方法）与 E-R 设计，综合题 16 分。</td></tr>
+</tbody>
+</table><p>教材共 <strong>17 章</strong>，本批题库命中 <strong>10 章</strong>，未命中 <strong>7 章</strong>。本卷题量最多的三块是：<strong>关系数据库系统模型（4 题）</strong>、<strong>数据查询（4 题）</strong>、<strong>数据库概论（3 题）</strong>。</p><h2>四、逐题考点明细</h2><p>这一节是整份报告的地基：每一道题都标了<strong>主章</strong>和<strong>具体考点</strong>。跨章题只记主章（备注里写关联章），所以第三章的合计数＝题量，不会重复计数。</p><h3>A　2026 年 1 月（广东）（25 题）</h3><table class="">
+<thead>
+<tr>
+<th>题号</th>
+<th>题型</th>
+<th>章</th>
+<th>考点</th>
+<th>备注 / 易错点</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>单选</td><td>01</td><td>数据管理技术发展阶段（人工管理：数据不保存、不共享）</td><td>四个阶段的特征对比是高频送分题，易把“文件系统阶段”当成不共享</td></tr>
+<tr><td>2</td><td>单选</td><td>01</td><td>三级模式结构：外模式（子模式/用户模式）</td><td>外模式—模式—内模式的位置与别名</td></tr>
+<tr><td>3</td><td>单选</td><td>02</td><td>主码的定义（至少一个属性）</td><td>“主码必须多个属性”“必须全部属性”是典型干扰项</td></tr>
+<tr><td>4</td><td>单选</td><td>02</td><td>关系操作语言的组成（关系代数、关系演算、SQL）</td><td>集合运算属关系代数子集，不是并列语言</td></tr>
+<tr><td>5</td><td>单选</td><td>08</td><td>实体完整性：主码不能取空值</td><td>与参照完整性（外码）、用户定义完整性区分</td></tr>
+<tr><td>6</td><td>单选</td><td>08</td><td>CHECK 约束（字段值 &gt; 0）</td><td>PRIMARY KEY / UNIQUE / FOREIGN KEY 的作用</td></tr>
+<tr><td>7</td><td>单选</td><td>04</td><td>ALTER DATABASE 修改数据库</td><td>与 DELETE/INSERT/UPDATE DATABASE 的误用区分</td></tr>
+<tr><td>8</td><td>单选</td><td>05</td><td>DELETE 删除表数据</td><td>DELETE 删数据、DROP 删表，概念必分清</td></tr>
+<tr><td>9</td><td>单选</td><td>06</td><td>LIKE 模式匹配（%民 = 以“民”结尾）</td><td>% 与 _ 的含义、前后位置</td></tr>
+<tr><td>10</td><td>单选</td><td>06</td><td>LIMIT 1,3 的含义（第 2—4 条）</td><td>起始索引从 0 开始，是最高频陷阱之一</td></tr>
+<tr><td>11</td><td>单选</td><td>06</td><td>子查询/多表查询：查询分数线非最高的学校</td><td>B 项缺 DISTINCT 导致重复；EXISTS、SOME/ANY 的等价写法</td></tr>
+<tr><td>12</td><td>单选</td><td>07</td><td>视图是虚表：只存定义、不存数据</td><td>“视图中总是存储数据”是错误项</td></tr>
+<tr><td>13</td><td>单选</td><td>07</td><td>UNIQUE 创建唯一性索引</td><td>与 PRIMARY KEY、聚簇索引的创建关键字区分</td></tr>
+<tr><td>14</td><td>单选</td><td>12</td><td>MySQL 权限表：db 表存数据库级权限</td><td>db / tables_priv / columns_priv / procs_priv 四级权限表</td></tr>
+<tr><td>15</td><td>单选</td><td>15</td><td>BCNF：限制主属性对码的依赖</td><td>1NF/2NF/3NF/BCNF 的约束对象逐级对比</td></tr>
+<tr><td>16</td><td>简答</td><td>01</td><td>数据模型按应用层次分三类（概念/逻辑/物理）</td><td>三类模型的抽象层次与服务对象</td></tr>
+<tr><td>17</td><td>简答</td><td>02</td><td>关系代数三要素及两类运算</td><td>传统集合运算（并交差笛卡儿积）＋专门运算（选择投影连接除）</td></tr>
+<tr><td>18</td><td>简答</td><td>08</td><td>定义外键应遵守的规则（被参照表、主键/唯一、空值、列数与类型）</td><td>主键不允许空值，外键允许空值——最易答反</td></tr>
+<tr><td>19</td><td>简答</td><td>07</td><td>索引的概念与作用</td><td>提高查询、保证唯一、优化 ORDER BY/GROUP BY</td></tr>
+<tr><td>20</td><td>简答</td><td>12</td><td>GRANT 授权 + WITH GRANT OPTION</td><td>本地用户写法 song@localhost；授权粒度到表</td></tr>
+<tr><td>21</td><td>简答</td><td>16</td><td>需求分析阶段的任务与方法（结构化分析、数据流图、数据字典）</td><td>“任务＋方法”两问都要答</td></tr>
+<tr><td>22</td><td>综合应用</td><td>16</td><td>E-R 图设计 → 3NF 关系模式（主码/外码）→ CREATE TABLE</td><td>一题跨 16/15/4 章；多对多必须拆联系表</td></tr>
+<tr><td>23</td><td>综合应用</td><td>02</td><td>关系代数计算：投影∪、选择⋈（写中间过程）</td><td>先算投影/连接再算并/选择，步骤分不能省</td></tr>
+<tr><td>24</td><td>综合应用</td><td>06</td><td>SQL 综合：GROUP BY+HAVING、三表连接、UPDATE、CREATE VIEW</td><td>聚合条件用 HAVING，不能用 WHERE</td></tr>
+<tr><td>25</td><td>综合应用</td><td>15</td><td>属性闭包计算 + 3NF 判定（部分依赖）</td><td>闭包按 F 反复展开；判 3NF 先求候选码</td></tr>
+</tbody>
+</table><h2>五、题型 × 章节矩阵</h2><table class="matrix">
+<thead>
+<tr>
+<th>章</th>
+<th>章名</th>
+<th>单选</th>
+<th>简答</th>
+<th>综合应用</th>
+<th>合计</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>01</td><td>数据库概论</td><td>2</td><td>1</td><td>—</td><td><strong>3</strong></td></tr>
+<tr><td>02</td><td>关系数据库系统模型</td><td>2</td><td>1</td><td>1</td><td><strong>4</strong></td></tr>
+<tr><td>04</td><td>MySQL 数据库和表</td><td>1</td><td>—</td><td>—</td><td><strong>1</strong></td></tr>
+<tr><td>05</td><td>表数据操作</td><td>1</td><td>—</td><td>—</td><td><strong>1</strong></td></tr>
+<tr><td>06</td><td>数据查询</td><td>3</td><td>—</td><td>1</td><td><strong>4</strong></td></tr>
+<tr><td>07</td><td>视图和索引</td><td>2</td><td>1</td><td>—</td><td><strong>3</strong></td></tr>
+<tr><td>08</td><td>数据完整性</td><td>2</td><td>1</td><td>—</td><td><strong>3</strong></td></tr>
+<tr><td>12</td><td>安全管理</td><td>1</td><td>1</td><td>—</td><td><strong>2</strong></td></tr>
+<tr><td>15</td><td>关系数据库设计理论</td><td>1</td><td>—</td><td>1</td><td><strong>2</strong></td></tr>
+<tr><td>16</td><td>数据库设计</td><td>—</td><td>1</td><td>1</td><td><strong>2</strong></td></tr>
+</tbody>
+</table><p>单卷样本只能看<strong>结构</strong>，看不了<strong>频率</strong>。用法：把“合计≥3”的章当作本卷的命题重心，把“合计=1”的章当作“可能只出 1 道单选”的边角，但<strong>都不能据此删书</strong>。</p><h2>六、必背清单（按章）</h2><h3>第 1 章　数据库概论</h3>
+<ul><li>数据管理三阶段：人工管理（不保存、不共享）→ 文件系统（可保存、部分共享、冗余大）→ 数据库系统（整体结构化、共享高、独立性高）。</li><li>三级模式：外模式（子模式/用户模式）—模式（逻辑模式）—内模式（物理模式）；两级映像带来物理独立性/逻辑独立性。</li><li>数据模型三层次：概念模型（E-R，第一层抽象）→ 逻辑模型（关系/层次/网状，第二层）→ 物理模型（存储结构，最底层）。</li><li>数据库、DBMS、DBS 三个概念的区别与包含关系。</li></ul><h3>第 2 章　关系数据库系统模型</h3>
+<ul><li>关系模型三要素：数据结构（二维表）、关系操作（代数/演算）、完整性约束。</li><li>主码/候选码/外码/主属性/非主属性；主码至少一个属性，可单可复合。</li><li>关系代数 8 种运算：并、交、差、笛卡儿积；选择 σ、投影 Π、连接 ⋈、除 ÷。</li><li>三类完整性：实体完整性（主码非空唯一）、参照完整性（外码取空或等于被参照主码）、用户定义完整性。</li><li>计算题写法：先投影/连接，再选择/并，<strong>中间结果必须写出来</strong>（步骤分）。</li></ul><h3>第 4—8 章　MySQL 实操（本卷 12 题左右）</h3>
+<ul><li>库/表 DDL：CREATE/ALTER/DROP DATABASE；CREATE/ALTER/DROP TABLE；<code>ALTER DATABASE</code> 是“改库”的专用命令。</li><li>数据操作：INSERT、UPDATE、DELETE；<strong>DELETE 删数据，DROP 删表</strong>，TRUNCATE 清空表。</li><li>查询：<code>LIKE '%民'</code>＝以“民”结尾，<code>_</code> 匹配单字符；<code>LIMIT 1,3</code>＝从第 2 条起取 3 条（索引从 0 开始）。</li><li>聚合与分组：WHERE 过滤行、<strong>HAVING 过滤组</strong>；COUNT/SUM/AVG/MAX/MIN。</li><li>连接与子查询：内连接/外连接、IN、EXISTS、比较子查询、SOME/ANY/ALL。</li><li>视图：虚表，只存定义不存数据；基表变则视图查询结果变。</li><li>索引：唯一性索引用 <code>UNIQUE</code>，主键索引用 <code>PRIMARY KEY</code>；作用是加速查询、保证唯一、优化 ORDER BY/GROUP BY。</li><li>约束：PRIMARY KEY、UNIQUE、FOREIGN KEY、CHECK、NOT NULL；外键五条规则（被参照表已存在、有主键/唯一约束、列数相同、类型相同、外键可空而主键不可空）。</li></ul><h3>第 12 章　安全管理</h3>
+<ul><li>四级权限表：<code>db</code>（数据库级）、<code>tables_priv</code>（表级）、<code>columns_priv</code>（列级）、<code>procs_priv</code>（存储过程级）。</li><li>授权：<code>GRANT 权限 ON 库.表 TO '用户'@'主机' [WITH GRANT OPTION]</code>；回收：REVOKE。</li><li>用户管理：CREATE USER、DROP USER、ALTER USER、SET PASSWORD。</li></ul><h3>第 15—16 章　设计理论与数据库设计</h3>
+<ul><li>函数依赖：部分依赖、传递依赖、平凡/非平凡；候选码判定从闭包入手。</li><li>闭包算法：X⁰＝X，反复用 F 中 A→B 扩展，直到不变。</li><li>范式判定顺序：1NF（属性原子）→2NF（消除非主属性对码的部分依赖）→3NF（消除传递依赖）→BCNF（消除主属性对码的部分/传递依赖）。</li><li>数据库设计六阶段：需求分析→概念结构→逻辑结构→物理结构→实施→运行维护。</li><li>需求分析工具：结构化分析（自顶向下、逐层分解）、数据流图 DFD、数据字典。</li><li>E-R 转关系模式：1:1 可合并或独立；1:n 在 n 端加外码；<strong>m:n 必须单独建联系表</strong>，主码为两端主码组合。</li></ul><h3>易混辨析（本批题目直接暴露的坑）</h3><table class="">
+<thead>
+<tr>
+<th>易混项</th>
+<th>一句话区分</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>主键 vs 外键的空值</td><td>主键<strong>不能</strong>取空值；外键<strong>可以</strong>取空值（表示“尚未引用”）。</td></tr>
+<tr><td>DELETE / DROP / TRUNCATE</td><td>DELETE 删行（可带 WHERE、可回滚）；TRUNCATE 清空全表（重置自增）；DROP 删表结构。</td></tr>
+<tr><td>WHERE vs HAVING</td><td>WHERE 在分组前过滤行，不能接聚合函数；HAVING 在分组后过滤组，专接 AVG/COUNT 等。</td></tr>
+<tr><td>视图“存定义” vs “存数据”</td><td>视图是虚表，只存定义；看到“视图中总是存储数据”直接判错。</td></tr>
+<tr><td>3NF vs BCNF</td><td>3NF 管非主属性对码的传递依赖；BCNF 进一步管<strong>主属性</strong>对码的依赖。</td></tr>
+<tr><td>实体完整性 vs 参照完整性</td><td>主码非空唯一＝实体完整性；外码引用有效＝参照完整性。</td></tr>
+<tr><td>LIMIT 1,3</td><td>不是“第 1 到第 3 条”，而是“从索引 1（第 2 条）开始取 3 条”→ 第 2—4 条。</td></tr>
+<tr><td>关系代数“三要素”</td><td>运算符、运算对象、运算结果——不是“并交差”。</td></tr>
+</tbody>
+</table><h2>七、复习优先级与时间分配</h2><table class="">
+<thead>
+<tr>
+<th>级别</th>
+<th>章节</th>
+<th>理由（本批题量/题型）</th>
+<th>怎么复习</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><span class="p0">P0</span></td><td>第 2、6、7、8、15、16 章</td><td>本卷 18/25 题；且综合题全落在这几章（E-R、SQL、关系代数、范式）。</td><td>先做“步骤链”笔记：关系代数计算步骤、SQL 四连问模板、E-R→关系模式模板、闭包→范式判定模板；每类各做 3 道手写练习。</td></tr>
+<tr><td><span class="p1">P1</span></td><td>第 1、12、4、5 章</td><td>本卷 8 题，全部是单选/简答的“记忆分”；第 12 章简答几乎是原题。</td><td>用表格背：三级模式、三类模型、四级权限表、约束关键字、DELETE/UPDATE 语法。</td></tr>
+<tr><td><span class="p2">P2</span></td><td>第 13、14 章</td><td>本卷 0 题，但教材各一章、属数据库核心，且是综合题常见素材（事务、备份）。</td><td>先背 ACID、并发三问题、隔离级别、锁粒度、死锁；再背 mysqldump/mysql 恢复命令。至少各留 1 小时。</td></tr>
+<tr><td><span class="p2">P3</span></td><td>第 3、9、10、11、17 章</td><td>本卷 0 题；可能只出 1 道单选或干脆不考。</td><td>只过教材小标题＋课后选择题，不投入大块时间；第 17 章先核对考纲是否包含。</td></tr>
+</tbody>
+</table><div class="tip"><strong>建议刷题顺序（按“投入产出比”）</strong>：① 第 2 章关系代数（简答＋计算，先手写 3 遍）→ ② 第 6 章 SELECT（把 LIKE/LIMIT/GROUP BY/连接/子查询各写 2 条）→ ③ 第 7、8 章（视图、索引、约束，背＋写）→ ④ 第 15、16 章（闭包与 E-R，做整套综合题）→ ⑤ 第 1、12、4、5 章（背表格）→ ⑥ 第 13、14 章补盲。每完成一章，用本报告第四节的逐题明细自测：<strong>只看题干，能否说出考点和答案依据</strong>。</div><h2>八、盲区、反押题与风险提示</h2><h3>1. 本批题库 0 题的章（≠不考）</h3><table class="">
+<thead>
+<tr>
+<th>章</th>
+<th>章名</th>
+<th>为什么不能删</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>03</td><td>MySQL 的安装和运行</td><td>安装/配置/启动/登录/图形化工具，属于操作常识，单选可出 1 题；本卷未考不代表不考。</td></tr>
+<tr><td>09</td><td>MySQL 语言</td><td>函数（日期、字符串、数学）与运算符，常以“结果是什么”的单选出题。</td></tr>
+<tr><td>10</td><td>存储过程和存储函数</td><td>创建/调用/删除、DELIMITER、参数模式（IN/OUT/INOUT），可能出“读代码写结果”。</td></tr>
+<tr><td>11</td><td>触发器和事件</td><td>BEFORE/AFTER、行级触发、事件调度器；概念题为主。</td></tr>
+<tr><td>13</td><td>备份和恢复</td><td><strong>重点补</strong>：mysqldump 备份、mysql 恢复、表数据导入导出、物理/逻辑备份区别。</td></tr>
+<tr><td>14</td><td>事务和锁</td><td><strong>重点补</strong>：ACID、脏读/不可重复读/幻读、隔离级别、共享锁/排他锁、死锁。</td></tr>
+<tr><td>17</td><td>PHP 和 MySQL 学生信息系统开发</td><td>综合案例章；是否属于自考范围要以官方考纲为准，若考纲未列可只做了解。</td></tr>
+</tbody>
+</table><h3>2. 数据与结论的边界</h3>
+<ul><li><strong>只有 1 套卷</strong>：本报告的所有“分布”都是截面，不是频率；不能据此推断“下一卷必考什么”。</li><li><strong>章目是教材映射</strong>：本机没有 13009 考纲 OCR，无法确认教材 17 章是否全部在考纲内，也无法标注识记/领会/应用层次。</li><li><strong>题库不是官方原卷</strong>：题目可能经整理、合并或回忆还原；Q22 的 E-R 图、Q23/Q24 的表结构都只存图片链接，本机没有图，无法核对细节。</li><li><strong>个别解析可能有问题</strong>：例如 Q11 解析用“缺 DISTINCT 会重复”解释 B 项，但 B 项本身还存在“同一学校自比较”的语义问题；以教材和 SQL 实际执行为准。</li><li><strong>不要用“本卷没考”做减法</strong>：自考命题有轮换，尤其第 13/14 章这种整章内容，单卷 0 题非常正常。</li></ul><hr>
+<h2>附：本报告的生成方式</h2>
+<p>逐题人工归类（题干→主章→考点），统计脚本按「主章」汇总；同一题涉及多章时只在备注里标注关联章，不做重复计数。题型名称沿用题库可辨认的三类/四类分法，<strong>不是</strong>官方题型名称。教材章目由教材 PDF 目录页 OCR 核对（赵明渊主编《数据库原理与应用（基于 MySQL）》，清华大学出版社（前言署 2022 年 1 月））。</p>
+<footer>13009 数据库原理与技术 · 历年真题考点分布 · 样本 1 套 / 25 题 · 生成于 2026-12-02</footer>
+</main>
+</body>
+</html>
