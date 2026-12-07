@@ -1,286 +1,56 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>13011 人工智能与大数据 · 历年真题考点分布分析</title>
+<title>13011 人工智能与大数据 · 历年真题考点分布（分板块版）</title>
 <style>
-:root{--fg:#24292f;--muted:#57606a;--line:#d0d7de;--accent:#0969da;--code:#f6f8fa;--soft:#fafbfc}
+:root{--fg:#24292f;--muted:#57606a;--line:#d0d7de;--accent:#0969da;--code:#f6f8fa;--soft:#fafbfc;--warn:#b42318}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--fg);
-  font:16px/1.78 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC",sans-serif}
-main{max-width:1000px;margin:0 auto;padding:26px 22px 72px}
-h1{font-size:1.72em;line-height:1.35;border-bottom:3px solid var(--accent);padding-bottom:.28em;margin:1.1em 0 .7em}
-h2{font-size:1.34em;line-height:1.4;border-bottom:1px solid var(--line);padding-bottom:.22em;margin:1.6em 0 .6em}
-h3{font-size:1.12em;margin:1.25em 0 .45em}
+  font:16px/1.78 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:1020px;margin:0 auto;padding:26px 22px 72px}
+h1{font-size:1.7em;line-height:1.35;border-bottom:3px solid var(--accent);padding-bottom:.28em;margin:1.1em 0 .7em}
+h2{font-size:1.32em;border-bottom:1px solid var(--line);padding-bottom:.22em;margin:1.6em 0 .6em}
+h3{font-size:1.12em;margin:1.3em 0 .45em}
+h4{font-size:1em;margin:1em 0 .3em;color:var(--muted)}
 p{margin:.5em 0}
 ul,ol{margin:.45em 0;padding-left:1.5em}
-li{margin:.22em 0}
-strong{color:#000}
+li{margin:.2em 0}
 code{background:var(--code);border-radius:4px;padding:.12em .34em;
-  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:.92em}
+  font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
 table{border-collapse:collapse;width:100%;margin:.75em 0;font-size:.93em;display:block;overflow-x:auto}
 th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
 th{background:var(--code);font-weight:600;white-space:nowrap}
 tbody tr:nth-child(even){background:var(--soft)}
 blockquote{margin:.8em 0;padding:.55em 1em;border-left:4px solid var(--accent);background:var(--code);color:var(--muted)}
-blockquote p{margin:.25em 0}
-hr{border:0;border-top:1px solid var(--line);margin:1.8em 0}
-a{color:var(--accent);text-decoration:none}
-.topnav{position:sticky;top:0;z-index:20;display:flex;gap:10px;flex-wrap:wrap;align-items:center;
-  padding:10px 22px;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);font-size:.9em}
-.topnav .brand{font-weight:600;color:var(--fg)}
-.topnav .muted{color:var(--muted)}
-footer{max-width:1000px;margin:0 auto;padding:18px 22px 60px;border-top:1px solid var(--line);color:var(--muted);font-size:.86em}
+hr{border:0;border-top:1px solid var(--line);margin:1.9em 0}
+.topnav{position:sticky;top:0;z-index:20;padding:10px 22px;background:rgba(255,255,255,.96);
+  border-bottom:1px solid var(--line);font-size:.9em;display:flex;gap:10px;flex-wrap:wrap}
+.topnav b{color:var(--fg)} .topnav span{color:var(--muted)}
+footer{max-width:1020px;margin:0 auto;padding:18px 22px 60px;border-top:1px solid var(--line);color:var(--muted);font-size:.86em}
+.lv{display:inline-block;border-radius:999px;padding:0 .5em;font-size:.78em;font-weight:600;border:1px solid;white-space:nowrap}
+.lv-sj{color:#8250df;border-color:#d8c4f5;background:#faf5ff}
+.lv-lh{color:#0969da;border-color:#bcd6f5;background:#f2f8ff}
+.lv-jd{color:#9a6700;border-color:#f0dcb0;background:#fffaeb}
+.lv-zh{color:#b42318;border-color:#f5c2c0;background:#fff5f5}
 .tip{border:1px dashed var(--accent);border-radius:10px;padding:10px 14px;background:#f6faff;margin:1em 0;font-size:.94em}
-.warn{border-left:4px solid #d1242f;background:#fff5f5;padding:.6em 1em;margin:.9em 0}
-.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:0 .5em;font-size:.8em;color:var(--muted);background:#fff}
-.p0{color:#b42318;font-weight:700}.p1{color:#9a6700;font-weight:700}.p2{color:var(--muted);font-weight:600}
-.matrix td,.matrix th{text-align:center}
-.matrix td:first-child,.matrix th:first-child{text-align:left}
-@media (max-width:640px){main{padding:18px 14px 60px}h1{font-size:1.45em}}
+.warn{border-left:4px solid var(--warn);background:#fff5f5;padding:.6em 1em;margin:.9em 0}
+.hl{background:#fff3cd;padding:0 .2em;border-radius:3px}
+.nowrap{white-space:nowrap}
+@media (max-width:640px){main{padding:18px 14px 60px}h1{font-size:1.4em}}
 @media print{
   body{font-size:11.5pt;line-height:1.6}
-  .topnav{display:none}
-  main{max-width:none;padding:0}
-  h1{page-break-before:always}
-  body>main>h1:first-child{page-break-before:avoid}
-  pre,table,blockquote,li{page-break-inside:avoid}
-  footer{display:none}
+  .topnav{display:none} main{max-width:none;padding:0}
+  h1{page-break-before:always} body>main>h1:first-child{page-break-before:avoid}
+  table,blockquote,li{page-break-inside:avoid} footer{display:none}
 }
-</style>
-</head>
-<body>
-<nav class="topnav"><span class="brand">13011 人工智能与大数据</span><span class="muted">历年真题考点分布 · 统计日期 2026-12-02</span></nav>
+</style></head><body><nav class="topnav"><b>13011 人工智能与大数据</b><span>历年真题考点分布 · 分题型分板块 · 两卷 · 统计于 2026-12-07</span></nav>
 <main>
-<h1 id="top">13011 人工智能与大数据 · 历年真题考点分布分析</h1><blockquote>
-<p><strong>数据来源与统计口径</strong>：本报告只统计本机 <code>自考历年真题/计算机专业课/13011-人工智能与大数据/</code> 下<strong>带参考答案原文的题库文本</strong>，共 <strong>2 套卷、64 道题</strong>（A＝2026 年 1 月（广东）；B＝2026 年 4 月（广东））。</p>
-<p><strong>教材依据</strong>：郏东耀主编《大数据与人工智能》，清华大学出版社／北京交通大学出版社（高等院校通识教育课程系列教材）。章目按该书<strong>目录</strong>映射；本机<strong>没有</strong>本课程考试大纲 OCR，因此这里的分章是<strong>教材章节映射</strong>，不等于官方考纲章节，考核层次（识记/领会/应用）无法逐条核对。</p>
-<p><strong>可信度</strong>：题库文本含题干、选项、答案与解析，但<strong>未标注每题分值</strong>（个别解析里能看到分值提示），也<strong>不是官方原卷</strong>；图片题只在题库里留有图片链接，本机未存图。</p>
-</blockquote><div class="tip"><strong>两卷样本说明</strong>：2 套卷可以看“<strong>跨卷重复</strong>”，但仍不足以推断“每年必考”。下表把考点分成「两卷都考（稳定）／只在一卷出现（轮换或偶然）」两类，重复项优先背，单卷项也要会。</div><h2>一、先看结论</h2>
-<ul><li><strong>两卷题型完全同构</strong>：20 单选＋5 名词解释＋5 简答＋2 综合，32 题×2＝64 题。题型位置固定，复习时可以按“题号段”预判考法。</li><li><strong>分值结构可由答案反推</strong>：20×1＋5×4＋5×6＋2×15＝100（⚠️ 依据解析里的“6 分”“7 分＋8 分”“6 分＋9 分”等标注反推，不是官方说明）。<strong>两道综合题就占 30 分</strong>，是绝对重点。</li><li><strong>五座大山</strong>：HDFS（10 题）、MapReduce/Spark（8 题）、机器学习（8 题）、特征提取（7 题）、自然语言理解（6 题）——合计 <strong>39/64＝61%</strong>。</li><li><strong>两卷重复率很高</strong>：HDFS 的副本数/NameNode/擦除码/设计思想、MapReduce 的心跳/JobTracker/split/主控崩溃、4V、CAP/BASE、NLP 定义与难点、K 均值/决策树、云计算——同一考点换选项反复出。</li><li><strong>两道综合题是固定模板</strong>：两卷的第 31 题都是“Hadoop 生态选型＋Hive 为什么慢”，第 32 题都是“机器学习算法（K 均值/决策树）＋业务解释”。两卷各考一次，模板完全重复（样本仅 2 卷，只能说“高度稳定”，不能说“每年必考”）。</li><li><strong>名词解释押在“术语库”</strong>：4V 的“杂/快”、擦除码、BASE、CAP、狭义机器学习、反向传播、NLP/NLU、智能视频监控——全是教材黑体术语，没有偏题。</li><li><strong>第 13、15 章两卷 0 题</strong>，第 11、14 章各 2 题；但第 15 章“聚类/回归/分类/决策树实验”正是综合题的题库，不能按“0 题”处理。</li></ul><h2>二、卷型、题量与题型分工</h2><table class="">
-<thead>
-<tr>
-<th>套</th>
-<th>卷目</th>
-<th>单选</th>
-<th>名词解释</th>
-<th>简答</th>
-<th>综合</th>
-<th>合计</th>
-</tr>
-</thead>
-<tbody>
-<tr><td><strong>A</strong></td><td>2026 年 1 月（广东）</td><td>20</td><td>5</td><td>5</td><td>2</td><td><strong>32</strong></td></tr>
-<tr><td><strong>B</strong></td><td>2026 年 4 月（广东）</td><td>20</td><td>5</td><td>5</td><td>2</td><td><strong>32</strong></td></tr>
-<tr><td>—</td><td><strong>合计</strong></td><td><strong>40</strong></td><td><strong>10</strong></td><td><strong>10</strong></td><td><strong>4</strong></td><td><strong>64</strong></td></tr>
-</tbody>
-</table><p>两套卷的题号段完全一致：<strong>1—20 单选，21—25 名词解释，26—30 简答，31—32 综合</strong>。这意味着：单选决定 20 分基础分，名词解释 20 分靠背，简答 30 分靠“分点作答”，综合 30 分靠两个固定模板。</p>
-<p>简答题的答案普遍标注“答对 1 点得 2 分，答对 3 点及以上得 6 分”，所以<strong>简答要写 3—5 点</strong>，不要只写一句；综合题按小问给分（7＋8、6＋9），小问必须分开写。</p><div class="tip"><strong>建议的时间分配</strong>：单选 20 题控制在 20 分钟；名词解释 5 题 15 分钟；简答 5 题 40 分钟（每题 6—8 分钟，写 3—5 点）；两道综合各 15 分钟。剩下的时间检查术语拼写（HDFS、MapReduce、NameNode、SecondaryNameNode、K-means）。</div><h2>三、按章考点分布</h2><table class="">
-<thead>
-<tr>
-<th>章</th>
-<th>章名</th>
-<th>单选</th>
-<th>名词解释</th>
-<th>简答</th>
-<th>综合</th>
-<th>合计</th>
-<th>占比</th>
-<th>出现卷</th>
-<th>命题特征</th>
-</tr>
-</thead>
-<tbody>
-<tr><td><strong>01</strong></td><td>大数据的来源、采集与基本概念</td><td>2</td><td>2</td><td>—</td><td>—</td><td><strong>4</strong></td><td>6%</td><td>A、B</td><td>单选 2＋名词 2；4V、采集方法、处理流程、大数据定义，全是送分点。</td></tr>
-<tr><td><strong>02</strong></td><td>大数据处理架构 Hadoop</td><td>—</td><td>—</td><td>—</td><td>2</td><td><strong>2</strong></td><td>3%</td><td>A、B</td><td>两卷各 1 道 15 分综合；Hadoop 生态组件（Hive/HBase/Pig/ZooKeeper）＋Hive 高延迟原因是固定考法。</td></tr>
-<tr><td><strong>03</strong></td><td>Hadoop 分布式文件系统 HDFS</td><td>8</td><td>1</td><td>1</td><td>—</td><td><strong>10</strong></td><td>16%</td><td>A、B</td><td>单选 8＋名词 1＋简答 1，共 10 题，全书第一；NameNode/DataNode/SecondaryNameNode、块与副本、擦除码、异构存储轮流考。</td></tr>
-<tr><td><strong>04</strong></td><td>MapReduce 与 Spark</td><td>6</td><td>—</td><td>2</td><td>—</td><td><strong>8</strong></td><td>12%</td><td>A、B</td><td>单选 6＋简答 2；split→MapTask、心跳、JobTracker、主控崩溃、MapReduce 思想、Spark 优势。</td></tr>
-<tr><td><strong>05</strong></td><td>NoSQL、HBase、云数据库</td><td>1</td><td>2</td><td>—</td><td>—</td><td><strong>3</strong></td><td>5%</td><td>A、B</td><td>单选 1＋名词 2；NoSQL 与关系库对比、BASE、CAP、HBase、云数据库。</td></tr>
-<tr><td><strong>06</strong></td><td>大数据的应用与展望</td><td>4</td><td>—</td><td>—</td><td>—</td><td><strong>4</strong></td><td>6%</td><td>A、B</td><td>单选 4；大数据的行业应用与“是否创造价值”的判断，全是单选。</td></tr>
-<tr><td><strong>07</strong></td><td>人工智能的基本概念</td><td>5</td><td>—</td><td>—</td><td>—</td><td><strong>5</strong></td><td>8%</td><td>A、B</td><td>单选 5；AI 定义、三大尖端技术、图灵测试/中文屋、AI 的分类、自动驾驶分级。</td></tr>
-<tr><td><strong>08</strong></td><td>特征提取</td><td>5</td><td>—</td><td>2</td><td>—</td><td><strong>7</strong></td><td>11%</td><td>A、B</td><td>单选 5＋简答 2；标准化/规范化、4-邻域、颜色特征、特征选择动机，是“名词＋细节”密集区。</td></tr>
-<tr><td><strong>09</strong></td><td>机器学习</td><td>4</td><td>2</td><td>—</td><td>2</td><td><strong>8</strong></td><td>12%</td><td>A、B</td><td>单选 4＋名词 2＋综合 2；监督/无监督/强化、CNN、梯度下降、反向传播、K 均值、决策树——全书第二重。</td></tr>
-<tr><td><strong>10</strong></td><td>自然语言理解</td><td>1</td><td>2</td><td>3</td><td>—</td><td><strong>6</strong></td><td>9%</td><td>A、B</td><td>名词 2＋简答 3＋单选 1；NLP/NLU 定义、难点、基本特征、功能模型、语音识别，偏“背条目”。</td></tr>
-<tr><td><strong>11</strong></td><td>AI 方法在目标检测中的应用</td><td>—</td><td>1</td><td>1</td><td>—</td><td><strong>2</strong></td><td>3%</td><td>A、B</td><td>简答 1＋名词 1；目标检测应用场景、智能视频监控，题量少但稳定出现。</td></tr>
-<tr><td><strong>12</strong></td><td>云计算、大数据与人工智能</td><td>3</td><td>—</td><td>—</td><td>—</td><td><strong>3</strong></td><td>5%</td><td>A、B</td><td>单选 3；云计算概念、服务形式、与大数据/AI 融合，只考单选。</td></tr>
-<tr><td><strong>14</strong></td><td>基于大数据的智能交通系统</td><td>1</td><td>—</td><td>1</td><td>—</td><td><strong>2</strong></td><td>3%</td><td>A、B</td><td>单选 1＋简答 1；自动驾驶分级与关键组件（传感器/摄像机/LIDAR/计算机）。⚠️ 分级也可能在第 7 章“人工智能的未来”一节，本表暂按教材应用章归入第 14 章。</td></tr>
-</tbody>
-</table><p>教材共 <strong>15 章</strong>，本批题库命中 <strong>13 章</strong>，未命中 <strong>2 章</strong>。两卷合计题量最多的三块是：<strong>Hadoop 分布式文件系统 HDFS（10 题）</strong>、<strong>MapReduce 与 Spark（8 题）</strong>、<strong>机器学习（8 题）</strong>。</p><h2>四、逐题考点明细</h2><p>这一节是整份报告的地基：每一道题都标了<strong>主章</strong>和<strong>具体考点</strong>。跨章题只记主章（备注里写关联章），所以第三章的合计数＝题量，不会重复计数。</p><h3>A　2026 年 1 月（广东）（32 题）</h3><table class="">
-<thead>
-<tr>
-<th>题号</th>
-<th>题型</th>
-<th>章</th>
-<th>考点</th>
-<th>备注 / 易错点</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>1</td><td>单选</td><td>01</td><td>大数据处理流程（采集→导入预处理→统计分析→挖掘）</td><td>顺序题，四步不可颠倒</td></tr>
-<tr><td>2</td><td>单选</td><td>04</td><td>函数式语言 Map：对每个元素做同一操作</td><td>Map/Reduce/Filter 分工</td></tr>
-<tr><td>3</td><td>单选</td><td>04</td><td>TaskTracker 与 JobTracker 通过心跳通信</td><td>主从节点职责与通信机制</td></tr>
-<tr><td>4</td><td>单选</td><td>04</td><td>MapTask 数量由 split 数决定</td><td>Reduce 数由用户配置，别混</td></tr>
-<tr><td>5</td><td>单选</td><td>06</td><td>大数据应用“有本质提高”的判据（商业模式创新）</td><td>与规模、成本、效率等表层优势区分</td></tr>
-<tr><td>6</td><td>单选</td><td>06</td><td>医疗影像：海量图像训练识别模型</td><td>大数据行业应用举例</td></tr>
-<tr><td>7</td><td>单选</td><td>05</td><td>NoSQL 的读写优势（海量、高并发）</td><td>一致性、复杂查询是关系库强项</td></tr>
-<tr><td>8</td><td>单选</td><td>07</td><td>“科学的人工智能”：观察与模型化（理解）</td><td>应用/工程/理论/科学四类 AI 的定位</td></tr>
-<tr><td>9</td><td>单选</td><td>14</td><td>自动驾驶分级：有条件自动驾驶＝3 级</td><td>2/3/4/5 级的人机接管边界</td></tr>
-<tr><td>10</td><td>单选</td><td>07</td><td>人工智能的研究目标（人类智慧的机理与实现）</td><td>与大数据、云计算、物联网的定义区分</td></tr>
-<tr><td>11</td><td>单选</td><td>08</td><td>不改变空间维数的方法：标准化</td><td>标准化只缩放、不增删特征</td></tr>
-<tr><td>12</td><td>单选</td><td>08</td><td>特征选择“古典统计”：用全部训练数据估计</td><td>与现代机器学习拆分训练/验证集对照</td></tr>
-<tr><td>13</td><td>单选</td><td>08</td><td>图像 4-邻域（上下左右）</td><td>4-/8-/d-邻域的区别</td></tr>
-<tr><td>14</td><td>单选</td><td>03</td><td>HDFS 文件块是副本单元（容错/高可用）</td><td>存储单元、计算单元、传输单元的区分</td></tr>
-<tr><td>15</td><td>单选</td><td>03</td><td>SecondaryNameNode：定期合并 fsimage 与 edits</td><td>不能替代 NameNode</td></tr>
-<tr><td>16</td><td>单选</td><td>03</td><td>HDFS 采用主从（Master/Slave）结构</td><td>NameNode 主、DataNode 从</td></tr>
-<tr><td>17</td><td>单选</td><td>09</td><td>无监督学习：聚类与降维</td><td>分类/回归属监督学习</td></tr>
-<tr><td>18</td><td>单选</td><td>12</td><td>云计算让客户专注快速创新</td><td>IaaS/PaaS/SaaS 的价值主张</td></tr>
-<tr><td>19</td><td>单选</td><td>03</td><td>HDFS 异构存储的原因：数据“热度”差异</td><td>热/温/冷数据分层介质</td></tr>
-<tr><td>20</td><td>单选</td><td>03</td><td>HDFS“分而治之”：文件过大时分段存储</td><td>与副本机制、元数据/数据分离区分</td></tr>
-<tr><td>21</td><td>名词解释</td><td>01</td><td>大数据的 4V 之“杂”（多样性、杂乱性）</td><td>4V：Volume、Velocity、Variety、Value</td></tr>
-<tr><td>22</td><td>名词解释</td><td>03</td><td>擦除码技术</td><td>用校验数据恢复，降低副本开销</td></tr>
-<tr><td>23</td><td>名词解释</td><td>05</td><td>BASE 原则（基本可用、软状态、最终一致）</td><td>与 ACID 对照</td></tr>
-<tr><td>24</td><td>名词解释</td><td>09</td><td>狭义机器学习</td><td>通过系统设计、程序编制、人机交互使机器获取知识</td></tr>
-<tr><td>25</td><td>名词解释</td><td>10</td><td>自然语言理解</td><td>NLP 的子主题，机器可读格式</td></tr>
-<tr><td>26</td><td>简答</td><td>04</td><td>Spark 相比 MapReduce 的优势</td><td>快、灵活、兼容、实时</td></tr>
-<tr><td>27</td><td>简答</td><td>08</td><td>颜色特征提取与匹配方法（直方图/颜色集/颜色矩/聚合向量）</td><td>四种方法名称要写全</td></tr>
-<tr><td>28</td><td>简答</td><td>11</td><td>目标检测的应用场景</td><td>人脸、车牌、视频监控、目标识别、人机交互、场景分析</td></tr>
-<tr><td>29</td><td>简答</td><td>10</td><td>语音识别系统必须处理的关键问题</td><td>六点：处理、理解、疑问记忆、新信息处理、排除、一致性</td></tr>
-<tr><td>30</td><td>简答</td><td>10</td><td>自然语言的基本特征（三对统一）</td><td>简约/复杂、稳固/变化、统一/差异</td></tr>
-<tr><td>31</td><td>综合</td><td>02</td><td>Hadoop 选型合理性 + 生态组件（Hive/HBase/ZooKeeper/Pig）作用</td><td>7 分＋8 分；组件与需求一一对应</td></tr>
-<tr><td>32</td><td>综合</td><td>09</td><td>决策树：回归 vs 分类、根/决策/叶节点、剪枝</td><td>6 分＋9 分；剪枝核心作用＝防过拟合</td></tr>
-</tbody>
-</table><h3>B　2026 年 4 月（广东）（32 题）</h3><table class="">
-<thead>
-<tr>
-<th>题号</th>
-<th>题型</th>
-<th>章</th>
-<th>考点</th>
-<th>备注 / 易错点</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>1</td><td>单选</td><td>01</td><td>早期数据收集方法：随机采样</td><td>工具匮乏时代无法全量采集</td></tr>
-<tr><td>2</td><td>单选</td><td>03</td><td>HDFS 默认副本数 3</td><td>备份机制默认值</td></tr>
-<tr><td>3</td><td>单选</td><td>03</td><td>NameNode：命名空间、集群配置、块复制</td><td>与 DataNode/SecondaryNameNode 分工</td></tr>
-<tr><td>4</td><td>单选</td><td>03</td><td>擦除码主要解决存储利用率</td><td>不是提速、不是降延迟</td></tr>
-<tr><td>5</td><td>单选</td><td>04</td><td>Map 处理的原始数据：杂乱无章、块间无依赖</td><td>适合并行的前提</td></tr>
-<tr><td>6</td><td>单选</td><td>04</td><td>JobTracker：资源监控与作业调度</td><td>TaskTracker 上报、JobTracker 调度</td></tr>
-<tr><td>7</td><td>单选</td><td>04</td><td>主控进程节点崩溃 → 整个作业重启</td><td>早期 MapReduce 的缺陷</td></tr>
-<tr><td>8</td><td>单选</td><td>12</td><td>云计算为大数据提供高效数据服务模式</td><td>融合关系：云提供算力/服务</td></tr>
-<tr><td>9</td><td>单选</td><td>06</td><td>判断大数据应用成功的指标：是否创造价值</td><td>不是技术先进、覆盖范围</td></tr>
-<tr><td>10</td><td>单选</td><td>06</td><td>CRM 与大数据融合：快速获取有价值信息</td><td>客户画像/精准营销</td></tr>
-<tr><td>11</td><td>单选</td><td>07</td><td>21 世纪三大尖端技术：基因工程、纳米科学、人工智能</td><td>固定搭配，易被“生物工程/航天”干扰</td></tr>
-<tr><td>12</td><td>单选</td><td>07</td><td>人工智能的观察对象：人类的智能活动</td><td>定义题</td></tr>
-<tr><td>13</td><td>单选</td><td>07</td><td>中文屋实验：靠规则手册（小册子）做符号匹配</td><td>塞尔；与图灵测试对照</td></tr>
-<tr><td>14</td><td>单选</td><td>08</td><td>规范化：缩放消除图像大小依赖</td><td>标准化 vs 规范化</td></tr>
-<tr><td>15</td><td>单选</td><td>10</td><td>自然语言功能模型：交流思想、表达思维成果</td><td>看图题，考模型含义</td></tr>
-<tr><td>16</td><td>单选</td><td>09</td><td>CNN 特征提取：卷积层＋池化层</td><td>卷积提特征、池化降维</td></tr>
-<tr><td>17</td><td>单选</td><td>08</td><td>颜色特征是全局特征（不能捕捉局部）</td><td>颜色特征的四点性质</td></tr>
-<tr><td>18</td><td>单选</td><td>12</td><td>云服务形式：实用程序式弹性服务</td><td>按需、弹性</td></tr>
-<tr><td>19</td><td>单选</td><td>09</td><td>梯度下降的目的：最小化代价函数</td><td>不是随机调权、不是最大化输出</td></tr>
-<tr><td>20</td><td>单选</td><td>09</td><td>强化学习区别于监督学习：与环境交互获得反馈</td><td>有无标注数据集</td></tr>
-<tr><td>21</td><td>名词解释</td><td>01</td><td>大数据的 4V 之“快”（产生速度快）</td><td>与“杂”成对考</td></tr>
-<tr><td>22</td><td>名词解释</td><td>05</td><td>CAP 理论</td><td>三者不可同时满足，最多满足两个</td></tr>
-<tr><td>23</td><td>名词解释</td><td>09</td><td>反向传播</td><td>梯度下降求误差并修正权值</td></tr>
-<tr><td>24</td><td>名词解释</td><td>10</td><td>自然语言处理（计算语言学）</td><td>与“自然语言理解”区分</td></tr>
-<tr><td>25</td><td>名词解释</td><td>11</td><td>智能视频监控系统</td><td>计算机视觉＋图像处理＋控制</td></tr>
-<tr><td>26</td><td>简答</td><td>04</td><td>MapReduce 处理超大规模数据的主要思想</td><td>并行化、抽象化、架构统一</td></tr>
-<tr><td>27</td><td>简答</td><td>14</td><td>自动驾驶车辆的关键组件（传感器/摄像机/LIDAR/计算机）</td><td>四类组件及作用</td></tr>
-<tr><td>28</td><td>简答</td><td>08</td><td>特征选择的动机</td><td>相关有用、数据缩减、节省资源、提高性能、理解数据</td></tr>
-<tr><td>29</td><td>简答</td><td>03</td><td>HDFS 设计思路与设计思想</td><td>分而治之＋分块/备份/块大小</td></tr>
-<tr><td>30</td><td>简答</td><td>10</td><td>自然语言理解的难点（语言/思维/内容）</td><td>三点</td></tr>
-<tr><td>31</td><td>综合</td><td>02</td><td>Hadoop 生态选型（Hive/HBase/ZooKeeper）＋ Hive 高延迟原因</td><td>存储机制、索引、执行引擎三方面</td></tr>
-<tr><td>32</td><td>综合</td><td>09</td><td>K 均值聚类：原理、步骤、客户聚类应用</td><td>迭代到质心不再变化；业务解释</td></tr>
-</tbody>
-</table><h2>五、跨卷对比：哪些是“稳定考点”</h2><table class="">
-<thead>
-<tr>
-<th>章</th>
-<th>章名</th>
-<th>A 卷</th>
-<th>B 卷</th>
-<th>判定</th>
-<th>说明</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>01</td><td>大数据的来源、采集与基本概念</td><td>2</td><td>2</td><td><strong>两卷都考（重复）</strong></td><td>单选 2＋名词 2；4V、采集方法、处理流程、大数据定义，全是送分点。</td></tr>
-<tr><td>02</td><td>大数据处理架构 Hadoop</td><td>1</td><td>1</td><td><strong>两卷都考（重复）</strong></td><td>两卷各 1 道 15 分综合；Hadoop 生态组件（Hive/HBase/Pig/ZooKeeper）＋Hive 高延迟原因是固定考法。</td></tr>
-<tr><td>03</td><td>Hadoop 分布式文件系统 HDFS</td><td>6</td><td>4</td><td><strong>两卷都考（重复）</strong></td><td>单选 8＋名词 1＋简答 1，共 10 题，全书第一；NameNode/DataNode/SecondaryNameNode、块与副本、擦除码、异构存储轮流考。</td></tr>
-<tr><td>04</td><td>MapReduce 与 Spark</td><td>4</td><td>4</td><td><strong>两卷都考（重复）</strong></td><td>单选 6＋简答 2；split→MapTask、心跳、JobTracker、主控崩溃、MapReduce 思想、Spark 优势。</td></tr>
-<tr><td>05</td><td>NoSQL、HBase、云数据库</td><td>2</td><td>1</td><td><strong>两卷都考（重复）</strong></td><td>单选 1＋名词 2；NoSQL 与关系库对比、BASE、CAP、HBase、云数据库。</td></tr>
-<tr><td>06</td><td>大数据的应用与展望</td><td>2</td><td>2</td><td><strong>两卷都考（重复）</strong></td><td>单选 4；大数据的行业应用与“是否创造价值”的判断，全是单选。</td></tr>
-<tr><td>07</td><td>人工智能的基本概念</td><td>2</td><td>3</td><td><strong>两卷都考（重复）</strong></td><td>单选 5；AI 定义、三大尖端技术、图灵测试/中文屋、AI 的分类、自动驾驶分级。</td></tr>
-<tr><td>08</td><td>特征提取</td><td>4</td><td>3</td><td><strong>两卷都考（重复）</strong></td><td>单选 5＋简答 2；标准化/规范化、4-邻域、颜色特征、特征选择动机，是“名词＋细节”密集区。</td></tr>
-<tr><td>09</td><td>机器学习</td><td>3</td><td>5</td><td><strong>两卷都考（重复）</strong></td><td>单选 4＋名词 2＋综合 2；监督/无监督/强化、CNN、梯度下降、反向传播、K 均值、决策树——全书第二重。</td></tr>
-<tr><td>10</td><td>自然语言理解</td><td>3</td><td>3</td><td><strong>两卷都考（重复）</strong></td><td>名词 2＋简答 3＋单选 1；NLP/NLU 定义、难点、基本特征、功能模型、语音识别，偏“背条目”。</td></tr>
-<tr><td>11</td><td>AI 方法在目标检测中的应用</td><td>1</td><td>1</td><td><strong>两卷都考（重复）</strong></td><td>简答 1＋名词 1；目标检测应用场景、智能视频监控，题量少但稳定出现。</td></tr>
-<tr><td>12</td><td>云计算、大数据与人工智能</td><td>1</td><td>2</td><td><strong>两卷都考（重复）</strong></td><td>单选 3；云计算概念、服务形式、与大数据/AI 融合，只考单选。</td></tr>
-<tr><td>13</td><td>基于大数据的人工智能应用</td><td>—</td><td>—</td><td>两卷均未考</td><td>两卷 0 题；基于大数据的人工智能应用案例，属阅读型章节。</td></tr>
-<tr><td>14</td><td>基于大数据的智能交通系统</td><td>1</td><td>1</td><td><strong>两卷都考（重复）</strong></td><td>单选 1＋简答 1；自动驾驶分级与关键组件（传感器/摄像机/LIDAR/计算机）。⚠️ 分级也可能在第 7 章“人工智能的未来”一节，本表暂按教材应用章归入第 14 章。</td></tr>
-<tr><td>15</td><td>大数据背景下机器学习算法实验</td><td>—</td><td>—</td><td>两卷均未考</td><td>两卷 0 题；但聚类/回归/分类/决策树实验正是综合题的素材来源，按 P1 对待。</td></tr>
-</tbody>
-</table><p><strong>两卷都命中的章：</strong>第01章 大数据的来源、采集与基本概念、第02章 大数据处理架构 Hadoop、第03章 Hadoop 分布式文件系统 HDFS、第04章 MapReduce 与 Spark、第05章 NoSQL、HBase、云数据库、第06章 大数据的应用与展望、第07章 人工智能的基本概念、第08章 特征提取、第09章 机器学习、第10章 自然语言理解、第11章 AI 方法在目标检测中的应用、第12章 云计算、大数据与人工智能、第14章 基于大数据的智能交通系统（共 13 章，占教材 13/15）。</p><p>本次<strong>没有</strong>“只在一卷出现”的章：两卷覆盖面几乎相同，说明这张卷的命题范围比较稳定；但反过来说，<strong>也不能靠“删章”来缩小范围</strong>，教材里两卷都没碰的章仍要按盲区处理。</p><h2>六、必背清单（按章）</h2><h3>第 1 章　大数据基础</h3>
-<ul><li>大数据 4V：Volume（量大）、Velocity（快）、Variety（杂）、Value（价值密度低）；两卷分别考了“杂”和“快”。</li><li>处理流程：采集 → 导入与预处理 → 统计与分析 → 挖掘。</li><li>采集方法演变：随机采样（工具匮乏时代）→ 传感器/网络爬虫/全量采集。</li><li>大数据应用成功的判据：<strong>是否创造价值</strong>，不是技术先进或覆盖范围。</li></ul><h3>第 2—5 章　Hadoop 生态与 HDFS（合计 23 题）</h3>
-<ul><li>Hadoop 核心：HDFS（存）＋MapReduce（算）；YARN 做资源管理。</li><li>生态组件：Hive（数据仓库、类 SQL、转 MapReduce、延迟高）、HBase（列式、KV、低延迟随机读写）、Pig（脚本）、ZooKeeper（协调、分布式锁）、Sqoop（导入导出）、Flume（日志采集）、Oozie（工作流）。</li><li>Hive 高延迟三原因：数据存 HDFS 且加载不做处理、缺乏有效索引、执行引擎 MapReduce 本身高延迟。</li><li>HDFS：主从结构，1 个 NameNode＋多 DataNode；NameNode 管命名空间/集群配置/块复制；SecondaryNameNode 定期合并 fsimage 与 edits，<strong>不能替代 NameNode</strong>。</li><li>块与副本：默认块 128 MB，默认副本 3；文件块是存储单元，也是副本复制的最小单元（容错/高可用）。</li><li>设计思路“分而治之”：文件太大→分段存储；设计思想：分块存储、备份机制、文件块大小。</li><li>擦除码：用校验数据恢复，降低多副本的存储开销，<strong>主要提高存储利用率</strong>。</li><li>异构存储：按数据“热度”（热/温/冷）放到 SSD/普通盘/廉价介质。</li><li>MapReduce：split 数决定 MapTask 数；ReduceTask 数由用户配置；JobTracker 调度与监控，TaskTracker 通过<strong>心跳</strong>通信；主控节点崩溃→整个作业重启。</li><li>Map 处理的数据：杂乱无章、块间无依赖，适合并行。MapReduce 思想：并行化、抽象化（Map/Reduce）、架构统一隐藏细节。</li><li>Spark 优势：快（内存计算）、灵活易上手、兼容、实时处理强。</li><li>NoSQL：面向海量非结构化/半结构化、高并发读写；CAP 三者不可同时满足；BASE＝基本可用＋软状态＋最终一致。</li></ul><h3>第 7、11、12、14 章　人工智能概念与应用</h3>
-<ul><li>AI 定义：用计算机模拟、延伸、扩展人类智能；观察对象是<strong>人类的智能活动</strong>。</li><li>21 世纪三大尖端技术：基因工程、纳米科学、人工智能。</li><li>图灵测试（行为主义判据）vs 中文屋（塞尔：符号操作≠理解）。</li><li>AI 研究分类：科学的人工智能（观察与模型化/理解）、应用的人工智能、工程学的人工智能、理论的人工智能。</li><li>自动驾驶分级：L2 部分自动驾驶、L3 有条件（需人接管）、L4 高度、L5 完全；关键组件：传感器/雷达、摄像机、LIDAR、计算机。</li><li>目标检测应用：人脸检测、车牌检测、视频监控、目标识别、人机交互、场景分析；智能视频监控＝计算机视觉＋图像处理＋控制。</li><li>云计算：按需、弹性、实用程序式服务；为客户提供高效数据服务模式，让客户专注业务创新。</li></ul><h3>第 8 章　特征提取</h3>
-<ul><li>标准化 vs 规范化：都做缩放；<strong>标准化不改变维数</strong>，规范化按比例缩放消除量纲/大小影响。</li><li>邻域：4-邻域（上下左右）、8-邻域（含对角）、d-邻域（对角）。</li><li>颜色特征：直方图、颜色集、颜色矩、颜色聚合向量；颜色是<strong>全局特征</strong>，不能捕捉局部，对方向/大小不敏感。</li><li>特征选择动机：选相关有用特征、数据缩减、节省资源、提高性能、理解数据；古典统计用<strong>全部训练数据</strong>估计。</li></ul><h3>第 9、15 章　机器学习（综合题主战场）</h3>
-<ul><li>三类学习：监督（有标签，分类/回归）、无监督（无标签，聚类/降维）、强化（与环境交互、奖励反馈）。</li><li>K 均值步骤：定 k → 随机分配 → 算质心 → 重新分配 → 重算质心 → 重复到不再变化。</li><li>决策树：回归型（预测连续值）vs 分类型（预测类别）；根节点/决策节点/叶子节点；剪枝＝删节点减小树规模，<strong>防过拟合、提升泛化</strong>。</li><li>神经网络：CNN 卷积层提特征、池化层降维；梯度下降最小化代价函数；反向传播用梯度下降修正权值。</li></ul><h3>第 10 章　自然语言理解</h3>
-<ul><li>NLP（计算语言学）：从计算角度研究语言，重点是自然语言与计算机交互；NLU 是 NLP 的子主题，把人类语言分解为机器可读格式。</li><li>NLU 三大难点：语言规律难（语法/语义/语用）、思维规律难、内容难（显式＋隐式知识）。</li><li>自然语言三对统一：简约性/复杂性、稳固性/变化性、统一性/差异性。</li><li>功能模型：人们利用自然语言交流思想、表达思维成果。</li><li>语音识别关键问题：语音处理、语音理解、疑问点记忆、新信息处理、排除疑问点、意义一致性判定。</li></ul><h3>易混辨析（本批题目直接暴露的坑）</h3><table class="">
-<thead>
-<tr>
-<th>易混项</th>
-<th>一句话区分</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>标准化 vs 规范化</td><td>标准化（standardization）只做缩放，<strong>不改维数</strong>；规范化（normalization）把数据缩放到统一区间，消除图像大小/量纲影响。</td></tr>
-<tr><td>自然语言处理 vs 自然语言理解</td><td>NLP 是大领域（计算语言学）；NLU 是 NLP 的子主题，强调“理解/机器可读”。</td></tr>
-<tr><td>NameNode vs SecondaryNameNode</td><td>NameNode 管命名空间与块复制；SecondaryNameNode 只定期合并 fsimage＋edits，<strong>不是备份节点、不能接管</strong>。</td></tr>
-<tr><td>文件块是“存储单元”还是“副本单元”</td><td>在容错/高可用语境下，文件块是<strong>副本复制的最小单元</strong>；单选要看清题干问的是哪一层。</td></tr>
-<tr><td>擦除码的作用</td><td>不是提速、不是降延迟，而是<strong>用校验数据替代多副本，提高存储利用率</strong>。</td></tr>
-<tr><td>CAP vs BASE</td><td>CAP：一致性/可用性/分区容错三选二；BASE：基本可用＋软状态＋最终一致（放弃强一致）。</td></tr>
-<tr><td>4V 的“杂” vs “快”</td><td>杂＝Variety（多样性/杂乱）；快＝Velocity（产生和处理速度快）。</td></tr>
-<tr><td>K 均值的目标</td><td>教材/题库解析写成“找局部最大值”，实际算法是<strong>最小化</strong>簇内平方误差；答题按“迭代优化、质心不再变化”表述更稳（⚠️ 解析措辞可疑）。</td></tr>
-</tbody>
-</table><h2>七、复习优先级与时间分配</h2><table class="">
-<thead>
-<tr>
-<th>级别</th>
-<th>章节</th>
-<th>理由（本批题量/题型）</th>
-<th>怎么复习</th>
-</tr>
-</thead>
-<tbody>
-<tr><td><span class="p0">P0</span></td><td>第 3、4、9 章</td><td>34/64 题来自这三章，且综合题第 31/32 题全部落在这里（HDFS/MapReduce/机器学习）。</td><td>做成“三张图”：HDFS 架构图（NN/DN/SNN、块/副本）、MapReduce 流程图（split→map→shuffle→reduce）、机器学习算法卡（K 均值步骤、决策树节点/剪枝）。</td></tr>
-<tr><td><span class="p0">P0</span></td><td>第 8、10 章</td><td>13 题，且简答/名词解释密集（颜色特征、特征选择、NLP 定义/难点/特征）。</td><td>按“条目”背：每种 3—5 点；颜色四法、NLU 三难、语言三对统一必须能默写。</td></tr>
-<tr><td><span class="p1">P1</span></td><td>第 2、5、1 章</td><td>综合题的“另一半”（Hadoop 生态选型）＋4V/CAP/BASE 术语。</td><td>把 Hive/HBase/Pig/ZooKeeper/Sqoop/Flume 做成“需求→组件”对照表；4V/CAP/BASE 各写 30 字定义。</td></tr>
-<tr><td><span class="p1">P1</span></td><td>第 7、12、11、14、6 章</td><td>合计 16 题，几乎全是单选，靠眼熟。</td><td>刷选择题即可；重点记 AI 定义、三大尖端技术、中文屋、自动驾驶分级/组件、云计算服务形式、目标检测场景。</td></tr>
-<tr><td><span class="p2">P2</span></td><td>第 13、15 章</td><td>两卷 0 题，但第 15 章实验内容与综合题同源。</td><td>第 15 章至少看懂聚类/回归/分类/决策树的实验流程；第 13 章当拓展阅读。</td></tr>
-</tbody>
-</table><div class="tip"><strong>两阶段复习法</strong>：第一阶段（拿 70 分）——HDFS、MapReduce、机器学习、特征、NLP 五章＋4V/CAP/BASE 术语，目标是单选不丢、名词解释全中、简答能写 3 点。第二阶段（冲 85＋）——把两道综合题写成模板：①“需求→Hive/HBase/ZooKeeper 选型＋Hive 三原因”；②“K 均值六步＋业务解释”与“决策树回归/分类＋节点＋剪枝”各写一遍。考前只背这两张模板＋术语表。</div><h2>八、盲区、反押题与风险提示</h2><h3>1. 本批题库 0 题的章（≠不考）</h3><table class="">
-<thead>
-<tr>
-<th>章</th>
-<th>章名</th>
-<th>为什么不能删</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>13</td><td>基于大数据的人工智能应用</td><td>两卷 0 题；自动编码器、对抗生成网络、鲁棒性等偏案例，可能出 1 道单选。</td></tr>
-<tr><td>15</td><td>大数据背景下机器学习算法实验</td><td>两卷 0 题，但综合题考 K 均值/决策树，说明命题人会从这一章取素材；<strong>不能跳过</strong>聚类、回归、分类、决策树四节。</td></tr>
-<tr><td>11</td><td>AI 方法在目标检测中的应用</td><td>只有 2 题，但“目标检测应用场景”“智能视频监控”是标准简答/名词解释题。</td></tr>
-<tr><td>14</td><td>基于大数据的智能交通系统</td><td>只有 2 题（自动驾驶分级、组件）；可能与第 7 章 AI 应用合并出题。</td></tr>
-</tbody>
-</table><h3>2. 数据与结论的边界</h3>
-<ul><li><strong>只有 2 套卷</strong>：能看“重复”，不能看“周期”；两卷都考的未必年年考，两卷都没考的也可能轮换到。</li><li><strong>章目是教材映射</strong>：本机无 13011 考纲 OCR；教材 15 章、三篇结构，官方考纲可能删减（尤其第 13—15 章）。</li><li><strong>题库解析存在措辞问题</strong>：如 K 均值“找局部最大值”应为最小化目标；名词解释答案偏短，考试时需按教材定义补全。</li><li><strong>图片题无法核对</strong>：第 15 题（自然语言功能模型）只存图片链接，本机无图；复习时回教材看模型图。</li><li><strong>个别题目的章归属存在解释空间</strong>：自动驾驶分级/组件可能属第 7 章“人工智能的未来”，也可能属第 14 章“智能交通”；本表统一归第 14 章，不影响“自动驾驶是考点”这一结论。</li><li><strong>分值结构是反推</strong>：20×1＋5×4＋5×6＋2×15＝100 与解析中的分值标注吻合，但官方题型分值仍以考纲/样卷为准。</li></ul><hr>
-<h2>附：本报告的生成方式</h2>
-<p>逐题人工归类（题干→主章→考点），统计脚本按「主章」汇总；同一题涉及多章时只在备注里标注关联章，不做重复计数。题型名称沿用题库可辨认的三类/四类分法，<strong>不是</strong>官方题型名称。教材章目由教材 PDF 目录页 OCR 核对（郏东耀主编《大数据与人工智能》，清华大学出版社／北京交通大学出版社（高等院校通识教育课程系列教材））。</p>
-<footer>13011 人工智能与大数据 · 历年真题考点分布 · 样本 2 套 / 64 题 · 生成于 2026-12-02</footer>
-</main>
-</body>
-</html>
+<h1 id="top">13011 人工智能与大数据 · 历年真题考点分布分析<br><span style="font-size:.72em;color:#57606a">（单选 / 名词解释 / 简答 / 综合 分板块版 · 两卷）</span></h1>
+<blockquote>
+<p><strong>统计口径</strong>：只统计本课程目录下的题库文本，共 <strong>2 套卷、64 道题</strong>：<strong>A</strong>＝2026 年 1 月（广东）、<strong>B</strong>＝2026 年 10 月（广东）。<br>
+卷型：<strong>A</strong> 2026 年 1 月（广东）（32 题）；<strong>B</strong> 2026 年 4 月（广东）（32 题）。<br>
+章目依据：广东省高等教育自学考试《人工智能与大数据》课程考试大纲（13 章）；考点桶＝把每道题归到一个<strong>可复用的考点</strong>（不是章，是章下面的具体点），这样才能看出“同一个点被反复考”。</p>
+<p><strong>为什么这次换成分板块</strong>：本课程三种及以上题型的<strong>规律是相反的</strong>——选择题靠“广覆盖＋高频重复”，简答题靠“分类列举模板”，综合题靠“固定步骤模板”。混在一起看平均分布，会把最有价值的信息抹平。</p>
+<p><strong>数据可信度</strong>：题库带题干、选项、答案与解析，但<strong>不是官方原卷</strong>；<strong>未标每题分值</strong>（个别解析有“每点 2 分”）；图片题只有链接，本机无图（E-R 图、关系代数表、表结构无法核对图形本身）。</p>
+</blockquote><h2>零、题型不同，规律相反：这是分板块看的原因</h2><p>下表是本课程两卷的题型结构与“重复度”。<span class="hl">“两卷都考的桶覆盖题数”越高，说明这一板块越靠背；越低，说明越靠临场覆盖。</span></p><table class=""><thead><tr><th>板块</th><th>题量</th><th>考点桶数</th><th>两卷都考的桶</th><th>重复桶覆盖题数</th><th>覆盖章数</th></tr></thead><tbody><tr><td><strong>单项选择题</strong></td><td>40</td><td>23</td><td><strong>12</strong></td><td>28（70%）</td><td>10 章</td></tr><tr><td><strong>名词解释题</strong></td><td>10</td><td>7</td><td><strong>3</strong></td><td>6（60%）</td><td>6 章</td></tr><tr><td><strong>简答题</strong></td><td>10</td><td>7</td><td><strong>2</strong></td><td>5（50%）</td><td>6 章</td></tr><tr><td><strong>综合分析题</strong></td><td>4</td><td>3</td><td><strong>1</strong></td><td>2（50%）</td><td>2 章</td></tr></tbody></table><div class="tip"><strong>逐板块的规律（本课程实测）</strong><ul><li><strong>单项选择题</strong>：40 题落在 <strong>23 个考点桶</strong>上，其中 <strong>12 个桶两卷都考</strong>，覆盖 <strong>28 题（70%）</strong>。<strong>高重复 → 高频桶背死即可拿到大半分数。</strong></li><li><strong>名词解释题</strong>：10 题落在 <strong>7 个考点桶</strong>上，其中 <strong>3 个桶两卷都考</strong>，覆盖 <strong>6 题（60%）</strong>。<strong>高重复 → 高频桶背死即可拿到大半分数。</strong></li><li><strong>简答题</strong>：10 题落在 <strong>7 个考点桶</strong>上，其中 <strong>2 个桶两卷都考</strong>，覆盖 <strong>5 题（50%）</strong>。<strong>高重复 → 高频桶背死即可拿到大半分数。</strong></li><li><strong>综合分析题</strong>：4 题落在 <strong>3 个考点桶</strong>上，其中 <strong>1 个桶两卷都考</strong>，覆盖 <strong>2 题（50%）</strong>。<strong>高重复 → 高频桶背死即可拿到大半分数。</strong></li></ul></div><div class="warn"><strong>题型因课程、因卷而异，不能互相套用。</strong>本课程两卷题型完全一致（单项选择题、名词解释题、简答题、综合分析题），但别的课程不是这样：
+13003 是「单选／填空／解答／算法阅读／算法设计」，08074 是「单选／简答／编程」，13011 是「单选／名词解释／简答／综合分析」。
+<strong>换课程前先确认本课程的题型与号段，再决定背什么。</strong></div><h2>一、卷型与号段（先确认题型位置）</h2><table class=""><thead><tr><th>卷</th><th>考期</th><th>单项选择题</th><th>名词解释题</th><th>简答题</th><th>综合分析题</th><th>合计</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>2026 年 1 月（广东）</td><td>20</td><td>5</td><td>5</td><td>2</td><td><strong>32</strong></td></tr><tr><td><strong>B</strong></td><td>2026 年 4 月（广东）</td><td>20</td><td>5</td><td>5</td><td>2</td><td><strong>32</strong></td></tr><tr><td>—</td><td><strong>合计</strong></td><td><strong>40</strong></td><td><strong>10</strong></td><td><strong>10</strong></td><td><strong>4</strong></td><td><strong>64</strong></td></tr></tbody></table><h3>题号段（本课程两卷一致）</h3><table class=""><thead><tr><th>板块</th><th>题号段</th><th>题量</th></tr></thead><tbody><tr><td><strong>单项选择题</strong></td><td>1—20</td><td>20</td></tr><tr><td><strong>名词解释题</strong></td><td>21—25</td><td>5</td></tr><tr><td><strong>简答题</strong></td><td>26—30</td><td>5</td></tr><tr><td><strong>综合分析题</strong></td><td>31—32</td><td>2</td></tr></tbody></table><p class="tip">两卷号段<strong>完全一致</strong>，所以<strong>看到题号就能预判用什么策略答题</strong>：选择题限时、简答分点写、大题按步骤给分。</p><h2>二、全题型总览（按考纲 13 章）</h2><table class=""><thead><tr><th>章</th><th>章名</th><th>单项选择题</th><th>名词解释题</th><th>简答题</th><th>综合分析题</th><th>合计</th><th>占比</th></tr></thead><tbody><tr><td>01</td><td>大数据的来源、采集与基本概念</td><td>2</td><td>2</td><td>—</td><td>—</td><td><strong>4</strong></td><td>6%</td></tr><tr><td>02</td><td>大数据处理架构 Hadoop</td><td>—</td><td>—</td><td>—</td><td>2</td><td><strong>2</strong></td><td>3%</td></tr><tr><td>03</td><td>Hadoop 分布式文件系统 HDFS</td><td>8</td><td>1</td><td>1</td><td>—</td><td><strong>10</strong></td><td>16%</td></tr><tr><td>04</td><td>MapReduce 与 Spark</td><td>6</td><td>—</td><td>2</td><td>—</td><td><strong>8</strong></td><td>12%</td></tr><tr><td>05</td><td>NoSQL 数据库、分布式数据库 HBase、云数据库</td><td>1</td><td>2</td><td>—</td><td>—</td><td><strong>3</strong></td><td>5%</td></tr><tr><td>06</td><td>大数据的应用与展望</td><td>4</td><td>—</td><td>—</td><td>—</td><td><strong>4</strong></td><td>6%</td></tr><tr><td>07</td><td>人工智能的基本概念</td><td>6</td><td>—</td><td>1</td><td>—</td><td><strong>7</strong></td><td>11%</td></tr><tr><td>08</td><td>特征提取</td><td>5</td><td>—</td><td>2</td><td>—</td><td><strong>7</strong></td><td>11%</td></tr><tr><td>09</td><td>机器学习</td><td>4</td><td>2</td><td>—</td><td>2</td><td><strong>8</strong></td><td>12%</td></tr><tr><td>10</td><td>自然语言理解</td><td>1</td><td>2</td><td>3</td><td>—</td><td><strong>6</strong></td><td>9%</td></tr><tr><td>11</td><td>人工智能方法在目标检测中的应用</td><td>—</td><td>1</td><td>1</td><td>—</td><td><strong>2</strong></td><td>3%</td></tr><tr><td>12</td><td>云计算、大数据与人工智能</td><td>3</td><td>—</td><td>—</td><td>—</td><td><strong>3</strong></td><td>5%</td></tr><tr><td>13</td><td>大数据背景下机器学习算法实验</td><td>—</td><td>—</td><td>—</td><td>—</td><td><strong>0</strong></td><td>0%</td></tr><tr><td>—</td><td><strong>合计</strong></td><td><strong>40</strong></td><td><strong>10</strong></td><td><strong>10</strong></td><td><strong>4</strong></td><td><strong>64</strong></td><td>100%</td></tr></tbody></table><p>前三章：<strong>第 03 章 Hadoop 分布式文件系统 HDFS（10 题）</strong>、<strong>第 04 章 MapReduce 与 Spark（8 题）</strong>、<strong>第 09 章 机器学习（8 题）</strong>，合计 26/64。</p><h2>三、单项选择题板块考点分布（40 题）</h2><p class="tip">20 题 × 2 卷 ＝ 40 题。本板块共 <strong>23 个考点桶</strong>，其中 <strong>12 个两卷都考</strong>、11 个只在一卷出现。</p><h3>1. 这个板块的结论</h3><ul><li><strong>40 道单选落在 23 个考点桶上，其中 12 个桶两卷都考、覆盖 28 题（70%）</strong>——重复率很高，是全卷最容易提分的板块。</li><li><strong>一个超级桶：MapReduce 组成与通信机制（5 题）</strong>：心跳、split→MapTask、JobTracker 职责、Map 数据无依赖、主控崩溃重启——<strong>一个知识点拆成 5 道单选反复考</strong>。</li><li><strong>HDFS 拆成三个桶共 7 题</strong>：节点角色（SNN/NameNode）、块与副本（默认 3、副本单元）、擦除码与异构存储——加上 MapReduce，<strong>第 3、4 章合计 14/40＝35%</strong>。</li><li><strong>没有“计算题”，但有“缩写与数值记忆”</strong>：默认副本数 3、21 世纪三大尖端技术、4V、CAP 三者、L 级别，全靠记。</li><li><strong>单选覆盖 10 章，缺第 2、11、13 章</strong>：Hadoop 生态（Hive/HBase/Pig/ZooKeeper）在单选里 0 题，全部挪到综合题考；第 11 章（目标检测）与第 13 章（算法实验）在单选里也是 0 题。</li><li><strong>两卷“换皮”明显</strong>：A 卷问 SecondaryNameNode 作用、B 卷问 NameNode 职责；A 卷问 MapTask 数由谁决定、B 卷问 Map 输入数据特点——<strong>同一章换角度</strong>。</li></ul><h3>2. 考点桶分布（一个桶一行，按出现卷数排）</h3><table class=""><thead><tr><th>考点桶</th><th>具体考法（挖点）</th><th>出现题号</th><th>卷数</th><th>章</th><th>判定</th></tr></thead><tbody><tr><td>MapReduce 组成与通信机制</td><td>TaskTracker 与 JobTracker 心跳；MapTask 数由 split 数决定；Map 输入数据杂乱无依赖；JobTracker 负责调度与监控；主控崩溃→整个作业重启</td><td>A3、A4、B5、B6、B7</td><td><strong>2</strong></td><td>04</td><td>两卷都考</td></tr><tr><td>云计算概念与服务模式</td><td>客户专注业务创新；为大数据提供高效数据服务；实用程序式弹性服务</td><td>A18、B8、B18</td><td><strong>2</strong></td><td>12</td><td>两卷都考</td></tr><tr><td>大数据处理流程与采集</td><td>采集→导入预处理→统计分析→挖掘；早期用随机采样</td><td>A1、B1</td><td><strong>2</strong></td><td>01</td><td>两卷都考</td></tr><tr><td>HDFS 块与副本机制</td><td>文件块是副本复制的最小单元；默认副本数 3</td><td>A14、B2</td><td><strong>2</strong></td><td>03</td><td>两卷都考</td></tr><tr><td>HDFS 节点角色</td><td>SecondaryNameNode 合并 fsimage 与 edits；NameNode 管命名空间/块复制</td><td>A15、B3</td><td><strong>2</strong></td><td>03</td><td>两卷都考</td></tr><tr><td>HDFS 擦除码与异构存储</td><td>异构存储按数据“热度”分层；擦除码提高存储利用率</td><td>A19、B4</td><td><strong>2</strong></td><td>03</td><td>两卷都考</td></tr><tr><td>大数据应用的价值判断</td><td>“有本质提高”＝商业模式创新；成功指标＝是否创造价值</td><td>A5、B9</td><td><strong>2</strong></td><td>06</td><td>两卷都考</td></tr><tr><td>大数据行业应用案例</td><td>医疗影像训练识别模型；CRM 与大数据融合</td><td>A6、B10</td><td><strong>2</strong></td><td>06</td><td>两卷都考</td></tr><tr><td>人工智能的定位与分类</td><td>科学的人工智能＝观察与模型化；21 世纪三大尖端技术</td><td>A8、B11</td><td><strong>2</strong></td><td>07</td><td>两卷都考</td></tr><tr><td>人工智能的定义与研究对象</td><td>研究人类智慧的机理与实现；观察对象＝人类的智能活动</td><td>A10、B12</td><td><strong>2</strong></td><td>07</td><td>两卷都考</td></tr><tr><td>特征预处理：标准化与规范化</td><td>标准化不改变维数；规范化消除图像大小依赖</td><td>A11、B14</td><td><strong>2</strong></td><td>08</td><td>两卷都考</td></tr><tr><td>机器学习分类</td><td>无监督学习＝聚类与降维；强化学习靠环境交互反馈</td><td>A17、B20</td><td><strong>2</strong></td><td>09</td><td>两卷都考</td></tr><tr><td>神经网络与深度学习</td><td>CNN 卷积层＋池化层提特征；梯度下降最小化代价函数</td><td>B16、B19</td><td><strong>1</strong></td><td>09</td><td>仅一卷</td></tr><tr><td>函数式编程 Map/Reduce</td><td>Map 对每个元素做同一操作</td><td>A2</td><td><strong>1</strong></td><td>04</td><td>仅一卷</td></tr><tr><td>NoSQL 与关系库对比</td><td>海量高并发下读写更优</td><td>A7</td><td><strong>1</strong></td><td>05</td><td>仅一卷</td></tr><tr><td>人工智能的应用形态</td><td>自动驾驶分级：L3 有条件</td><td>A9</td><td><strong>1</strong></td><td>07</td><td>仅一卷</td></tr><tr><td>特征选择方法</td><td>古典统计用全部训练数据</td><td>A12</td><td><strong>1</strong></td><td>08</td><td>仅一卷</td></tr><tr><td>图像邻域关系</td><td>4-邻域＝上下左右</td><td>A13</td><td><strong>1</strong></td><td>08</td><td>仅一卷</td></tr><tr><td>人工智能的思想实验</td><td>中文屋靠规则手册匹配</td><td>B13</td><td><strong>1</strong></td><td>07</td><td>仅一卷</td></tr><tr><td>自然语言处理与理解</td><td>功能模型＝交流思想</td><td>B15</td><td><strong>1</strong></td><td>10</td><td>仅一卷</td></tr><tr><td>HDFS 架构</td><td>主从（Master/Slave）结构</td><td>A16</td><td><strong>1</strong></td><td>03</td><td>仅一卷</td></tr><tr><td>颜色特征提取方法</td><td>颜色特征是全局特征</td><td>B17</td><td><strong>1</strong></td><td>08</td><td>仅一卷</td></tr><tr><td>HDFS 设计思想</td><td>分而治之＝文件过大分段存储</td><td>A20</td><td><strong>1</strong></td><td>03</td><td>仅一卷</td></tr></tbody></table><h3>3. 本板块的按章分布</h3><table class=""><thead><tr><th>章</th><th>章名</th><th>题量</th><th>占本板块</th><th>出现卷</th><th>涉及考点桶</th></tr></thead><tbody><tr><td>01</td><td>大数据的来源、采集与基本概念</td><td>2</td><td>5%</td><td>A、B</td><td>大数据处理流程与采集</td></tr><tr><td>03</td><td>Hadoop 分布式文件系统 HDFS</td><td>8</td><td>20%</td><td>A、B</td><td>HDFS 块与副本机制、HDFS 擦除码与异构存储、HDFS 架构、HDFS 节点角色、HDFS 设计思想</td></tr><tr><td>04</td><td>MapReduce 与 Spark</td><td>6</td><td>15%</td><td>A、B</td><td>MapReduce 组成与通信机制、函数式编程 Map/Reduce</td></tr><tr><td>05</td><td>NoSQL 数据库、分布式数据库 HBase、云数据库</td><td>1</td><td>2%</td><td>A</td><td>NoSQL 与关系库对比</td></tr><tr><td>06</td><td>大数据的应用与展望</td><td>4</td><td>10%</td><td>A、B</td><td>大数据应用的价值判断、大数据行业应用案例</td></tr><tr><td>07</td><td>人工智能的基本概念</td><td>6</td><td>15%</td><td>A、B</td><td>人工智能的定义与研究对象、人工智能的定位与分类、人工智能的应用形态、人工智能的思想实验</td></tr><tr><td>08</td><td>特征提取</td><td>5</td><td>12%</td><td>A、B</td><td>图像邻域关系、特征选择方法、特征预处理：标准化与规范化、颜色特征提取方法</td></tr><tr><td>09</td><td>机器学习</td><td>4</td><td>10%</td><td>A、B</td><td>机器学习分类、神经网络与深度学习</td></tr><tr><td>10</td><td>自然语言理解</td><td>1</td><td>2%</td><td>B</td><td>自然语言处理与理解</td></tr><tr><td>12</td><td>云计算、大数据与人工智能</td><td>3</td><td>8%</td><td>A、B</td><td>云计算概念与服务模式</td></tr></tbody></table><h3>4. 逐卷「重复考点 vs 新增考点」</h3><table class=""><thead><tr><th>卷</th><th>本卷桶数</th><th>与另一卷重复的桶</th><th>本卷独有的桶</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>19</td><td><strong>12</strong>：HDFS 块与副本机制、HDFS 擦除码与异构存储、HDFS 节点角色、MapReduce 组成与通信机制、云计算概念与服务模式、人工智能的定义与研究对象、人工智能的定位与分类、大数据处理流程与采集、大数据应用的价值判断、大数据行业应用案例、机器学习分类、特征预处理：标准化与规范化</td><td>HDFS 架构、HDFS 设计思想、NoSQL 与关系库对比、人工智能的应用形态、函数式编程 Map/Reduce、图像邻域关系、特征选择方法</td></tr><tr><td><strong>B</strong></td><td>16</td><td><strong>12</strong>：HDFS 块与副本机制、HDFS 擦除码与异构存储、HDFS 节点角色、MapReduce 组成与通信机制、云计算概念与服务模式、人工智能的定义与研究对象、人工智能的定位与分类、大数据处理流程与采集、大数据应用的价值判断、大数据行业应用案例、机器学习分类、特征预处理：标准化与规范化</td><td>人工智能的思想实验、神经网络与深度学习、自然语言处理与理解、颜色特征提取方法</td></tr></tbody></table><h3>5. 本板块的复习策略</h3><div class="tip"><strong>单选怎么练（3 小时）</strong>：做三张卡——① <span class="hl">HDFS 卡</span>（NameNode 管命名空间/块复制、DataNode 存数据、SecondaryNameNode 只合并 fsimage+edits、默认块 128MB、默认副本 3、擦除码提高存储利用率、异构存储按热度）；② <span class="hl">MapReduce 卡</span>（split 数决定 MapTask、ReduceTask 由用户配、JobTracker 调度监控、TaskTracker 心跳、主控崩溃整个作业重启、Map 输入杂乱无依赖）；③ <span class="hl">术语数值卡</span>（4V、CAP、BASE、L2—L5、三大尖端技术）。</div><h2>四、名词解释题板块考点分布（10 题）</h2><p class="tip">5 题 × 2 卷 ＝ 10 题。本板块共 <strong>7 个考点桶</strong>，其中 <strong>3 个两卷都考</strong>、4 个只在一卷出现。</p><h3>1. 这个板块的结论</h3><ul><li><strong>10 道名词解释落在 7 个桶上，3 个桶两卷都考、覆盖 6 题（60%）</strong>——重复率不低，因为<strong>术语库本身很小</strong>。</li><li><strong>重复的三个桶</strong>：<span class="hl">大数据的 4V</span>（A 卷考“杂”、B 卷考“快”）、<span class="hl">BASE/CAP</span>（A 卷 BASE、B 卷 CAP）、<span class="hl">NLP/NLU</span>（A 卷 NLU、B 卷 NLP）。<strong>成对考点，考一个必考另一个</strong>。</li><li><strong>全部是教材黑体术语</strong>：4V、擦除码、BASE、狭义机器学习、自然语言理解、CAP、反向传播、自然语言处理、智能视频监控——没有偏题。</li><li><strong>答题只有 1—2 句</strong>：题库参考答案都很短（“4V 之杂——即数据的多样性和杂乱性”），<strong>写多不加分</strong>。</li><li><strong>横跨 6 章</strong>：ch1、ch3、ch5、ch9、ch10、ch11——<strong>每章各取一个</strong>，是典型的“按章铺开”设计。</li><li><strong>下一轮最可能</strong>：ch2（Hive/HBase/Pig/ZooKeeper 的定义）、ch4（RDD、Spark）、ch8（标准化、颜色矩）、ch12（云计算）——这四章两卷都没出过名词解释。</li></ul><h3>2. 考点桶分布（一个桶一行，按出现卷数排）</h3><table class=""><thead><tr><th>考点桶</th><th>具体考法（挖点）</th><th>出现题号</th><th>卷数</th><th>章</th><th>判定</th></tr></thead><tbody><tr><td>大数据的 4V</td><td>“杂”＝多样性/杂乱性；“快”＝产生速度快</td><td>A21、B21</td><td><strong>2</strong></td><td>01</td><td>两卷都考</td></tr><tr><td>分布式理论 BASE/CAP</td><td>BASE＝基本可用＋软状态＋最终一致；CAP 三者不可同时满足</td><td>A23、B22</td><td><strong>2</strong></td><td>05</td><td>两卷都考</td></tr><tr><td>自然语言处理与理解</td><td>NLU 是 NLP 的子主题；NLP＝计算语言学</td><td>A25、B24</td><td><strong>2</strong></td><td>10</td><td>两卷都考</td></tr><tr><td>HDFS 擦除码与异构存储</td><td>擦除码＝用校验数据恢复</td><td>A22</td><td><strong>1</strong></td><td>03</td><td>仅一卷</td></tr><tr><td>神经网络与深度学习</td><td>反向传播＝梯度下降修正权值</td><td>B23</td><td><strong>1</strong></td><td>09</td><td>仅一卷</td></tr><tr><td>机器学习的定义</td><td>狭义机器学习＝系统设计使机器获取知识</td><td>A24</td><td><strong>1</strong></td><td>09</td><td>仅一卷</td></tr><tr><td>人工智能的应用形态</td><td>智能视频监控系统</td><td>B25</td><td><strong>1</strong></td><td>11</td><td>仅一卷</td></tr></tbody></table><h3>3. 本板块的按章分布</h3><table class=""><thead><tr><th>章</th><th>章名</th><th>题量</th><th>占本板块</th><th>出现卷</th><th>涉及考点桶</th></tr></thead><tbody><tr><td>01</td><td>大数据的来源、采集与基本概念</td><td>2</td><td>20%</td><td>A、B</td><td>大数据的 4V</td></tr><tr><td>03</td><td>Hadoop 分布式文件系统 HDFS</td><td>1</td><td>10%</td><td>A</td><td>HDFS 擦除码与异构存储</td></tr><tr><td>05</td><td>NoSQL 数据库、分布式数据库 HBase、云数据库</td><td>2</td><td>20%</td><td>A、B</td><td>分布式理论 BASE/CAP</td></tr><tr><td>09</td><td>机器学习</td><td>2</td><td>20%</td><td>A、B</td><td>机器学习的定义、神经网络与深度学习</td></tr><tr><td>10</td><td>自然语言理解</td><td>2</td><td>20%</td><td>A、B</td><td>自然语言处理与理解</td></tr><tr><td>11</td><td>人工智能方法在目标检测中的应用</td><td>1</td><td>10%</td><td>B</td><td>人工智能的应用形态</td></tr></tbody></table><h3>4. 逐卷「重复考点 vs 新增考点」</h3><table class=""><thead><tr><th>卷</th><th>本卷桶数</th><th>与另一卷重复的桶</th><th>本卷独有的桶</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>5</td><td><strong>3</strong>：分布式理论 BASE/CAP、大数据的 4V、自然语言处理与理解</td><td>HDFS 擦除码与异构存储、机器学习的定义</td></tr><tr><td><strong>B</strong></td><td>5</td><td><strong>3</strong>：分布式理论 BASE/CAP、大数据的 4V、自然语言处理与理解</td><td>人工智能的应用形态、神经网络与深度学习</td></tr></tbody></table><h3>5. 本板块的复习策略</h3><div class="tip"><strong>名词解释怎么练（2 小时）</strong>：做 18 张术语卡（两卷考过的 9 个 + 上面四章各补 2 个）。特别注意三对“成对术语”：4V 的“杂/快”、BASE/CAP、NLP/NLU——<strong>考一个就要能说出另一个</strong>。每题限时 1 分钟、写 2 行。</div><h2>五、简答题板块考点分布（10 题）</h2><p class="tip">5 题 × 2 卷 ＝ 10 题。本板块共 <strong>7 个考点桶</strong>，其中 <strong>2 个两卷都考</strong>、5 个只在一卷出现。</p><h3>1. 这个板块的结论</h3><ul><li><strong>10 道简答落在 7 个桶上，2 个桶两卷都考、覆盖 5 题（50%）</strong>。</li><li><strong>最大的桶是“自然语言理解的关键问题”（3 题）</strong>：A 卷语音识别六问、A 卷自然语言三对统一、B 卷 NLU 三大难点——<strong>第 10 章一章就出了 3 道简答</strong>。</li><li><strong>第二重的是“大数据框架的设计思想”（2 题）</strong>：A 卷 Spark 优势、B 卷 MapReduce 三大思想——<strong>同一个知识点的两面</strong>。</li><li><strong>其余 5 题各 1 道，散在 ch3（HDFS 设计）、ch7（自动驾驶组件）、ch8（颜色特征、特征选择）、ch11（目标检测）</strong>。</li><li><strong>题型全是“列举要点”</strong>：答案标注“答对 1 点得 2 分，答对 3 点及以上得 6 分”，<strong>每题写 3—5 点</strong>即可满分。</li><li><strong>简答只覆盖 6 章</strong>（3、4、7、8、10、11），第 1、2、5、6、9、12、13 章<strong>一道简答都没有</strong>——这些章的简答是空白区。</li></ul><h3>2. 考点桶分布（一个桶一行，按出现卷数排）</h3><table class=""><thead><tr><th>考点桶</th><th>具体考法（挖点）</th><th>出现题号</th><th>卷数</th><th>章</th><th>判定</th></tr></thead><tbody><tr><td>自然语言理解的关键问题</td><td>语音识别六问；自然语言三对统一；NLU 三大难点</td><td>A29、A30、B30</td><td><strong>2</strong></td><td>10</td><td>两卷都考</td></tr><tr><td>大数据框架的设计思想</td><td>Spark 相比 MapReduce 的优势；MapReduce 三大思想</td><td>A26、B26</td><td><strong>2</strong></td><td>04</td><td>两卷都考</td></tr><tr><td>颜色特征提取方法</td><td>直方图/颜色集/颜色矩/聚合向量</td><td>A27</td><td><strong>1</strong></td><td>08</td><td>仅一卷</td></tr><tr><td>人工智能的应用形态</td><td>自动驾驶关键组件</td><td>B27</td><td><strong>1</strong></td><td>07</td><td>仅一卷</td></tr><tr><td>目标检测的应用场景</td><td>人脸/车牌/视频监控/人机交互</td><td>A28</td><td><strong>1</strong></td><td>11</td><td>仅一卷</td></tr><tr><td>特征选择方法</td><td>特征选择五项动机</td><td>B28</td><td><strong>1</strong></td><td>08</td><td>仅一卷</td></tr><tr><td>HDFS 设计思想</td><td>设计思路＋三条设计思想</td><td>B29</td><td><strong>1</strong></td><td>03</td><td>仅一卷</td></tr></tbody></table><h3>3. 本板块的按章分布</h3><table class=""><thead><tr><th>章</th><th>章名</th><th>题量</th><th>占本板块</th><th>出现卷</th><th>涉及考点桶</th></tr></thead><tbody><tr><td>03</td><td>Hadoop 分布式文件系统 HDFS</td><td>1</td><td>10%</td><td>B</td><td>HDFS 设计思想</td></tr><tr><td>04</td><td>MapReduce 与 Spark</td><td>2</td><td>20%</td><td>A、B</td><td>大数据框架的设计思想</td></tr><tr><td>07</td><td>人工智能的基本概念</td><td>1</td><td>10%</td><td>B</td><td>人工智能的应用形态</td></tr><tr><td>08</td><td>特征提取</td><td>2</td><td>20%</td><td>A、B</td><td>特征选择方法、颜色特征提取方法</td></tr><tr><td>10</td><td>自然语言理解</td><td>3</td><td>30%</td><td>A、B</td><td>自然语言理解的关键问题</td></tr><tr><td>11</td><td>人工智能方法在目标检测中的应用</td><td>1</td><td>10%</td><td>A</td><td>目标检测的应用场景</td></tr></tbody></table><h3>4. 逐卷「重复考点 vs 新增考点」</h3><table class=""><thead><tr><th>卷</th><th>本卷桶数</th><th>与另一卷重复的桶</th><th>本卷独有的桶</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>4</td><td><strong>2</strong>：大数据框架的设计思想、自然语言理解的关键问题</td><td>目标检测的应用场景、颜色特征提取方法</td></tr><tr><td><strong>B</strong></td><td>5</td><td><strong>2</strong>：大数据框架的设计思想、自然语言理解的关键问题</td><td>HDFS 设计思想、人工智能的应用形态、特征选择方法</td></tr></tbody></table><h3>5. 本板块的复习策略</h3><div class="tip"><strong>简答怎么练（2.5 小时）</strong>：按“条目”背，不按段落背。① 第 10 章三题必背（语音识别六问、语言三对统一、NLU 三难）；② 大数据框架两题（MapReduce 三思想、Spark 四优势）；③ 其余五题各 3 点（HDFS 设计三思想、颜色四法、特征选择五动机、目标检测场景、自动驾驶四组件）。每张卡只写关键词，考前默写编号。</div><h2>六、综合分析题板块考点分布（4 题）</h2><p class="tip">2 题 × 2 卷 ＝ 4 题。本板块共 <strong>3 个考点桶</strong>，其中 <strong>1 个两卷都考</strong>、2 个只在一卷出现。</p><h3>1. 这个板块的结论</h3><ul><li><strong>4 道综合题落在 3 个桶上，1 个桶重复、覆盖 2 题（50%）</strong>；题量虽少，但每卷两道、每道 15 分左右，<strong>是全卷分值最高的部分</strong>。</li><li><strong>固定搭档一：Hadoop 生态选型（两卷都考）</strong>。A 卷问“引入 Hadoop 是否合理（3 点）+ 可引入哪些生态组件（2 个）”；B 卷问“给 A/B/C 三个需求各选一个组件 + Hive 为什么延迟高（存储/索引/执行引擎三方面）”——<strong>同一个模板，问法升级</strong>。</li><li><strong>固定搭档二：机器学习算法（两卷各一道，但算法不同）</strong>。A 卷考决策树（回归 vs 分类、根/决策/叶节点、剪枝作用）；B 卷考 K 均值（原理、六步流程、客户聚类业务解释）——<strong>这一题会换算法，必须两个都会</strong>。</li><li><strong>综合题必然跨章</strong>：Hadoop 题跨 ch2（生态）＋ch4（MapReduce）＋ch3（HDFS）；算法题跨 ch9（机器学习）＋ch13（算法实验，对应教材第 15 章）＋ch8（特征）。</li><li><strong>答案按小问给分</strong>：7+8 分、6+9 分——<strong>小问必须分开写、标明序号</strong>，混成一段会被扣分。</li><li><strong>“业务解释”是必考点</strong>：两卷的算法题最后一问都是“这个结果对业务有什么用”，只写算法步骤不写应用场景会丢一半分。</li></ul><h3>2. 考点桶分布（一个桶一行，按出现卷数排）</h3><table class=""><thead><tr><th>考点桶</th><th>具体考法（挖点）</th><th>出现题号</th><th>卷数</th><th>章</th><th>判定</th></tr></thead><tbody><tr><td>Hadoop 生态组件选型</td><td>Hive/HBase/Pig/ZooKeeper 作用；组件选型＋Hive 高延迟三原因</td><td>A31、B31</td><td><strong>2</strong></td><td>02</td><td>两卷都考</td></tr><tr><td>机器学习算法：决策树</td><td>回归 vs 分类、节点定义、剪枝</td><td>A32</td><td><strong>1</strong></td><td>09</td><td>仅一卷</td></tr><tr><td>机器学习算法：K 均值</td><td>原理/步骤/业务解释</td><td>B32</td><td><strong>1</strong></td><td>09</td><td>仅一卷</td></tr></tbody></table><h3>3. 本板块的按章分布</h3><table class=""><thead><tr><th>章</th><th>章名</th><th>题量</th><th>占本板块</th><th>出现卷</th><th>涉及考点桶</th></tr></thead><tbody><tr><td>02</td><td>大数据处理架构 Hadoop</td><td>2</td><td>50%</td><td>A、B</td><td>Hadoop 生态组件选型</td></tr><tr><td>09</td><td>机器学习</td><td>2</td><td>50%</td><td>A、B</td><td>机器学习算法：K 均值、机器学习算法：决策树</td></tr></tbody></table><h3>4. 逐卷「重复考点 vs 新增考点」</h3><table class=""><thead><tr><th>卷</th><th>本卷桶数</th><th>与另一卷重复的桶</th><th>本卷独有的桶</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>2</td><td><strong>1</strong>：Hadoop 生态组件选型</td><td>机器学习算法：决策树</td></tr><tr><td><strong>B</strong></td><td>2</td><td><strong>1</strong>：Hadoop 生态组件选型</td><td>机器学习算法：K 均值</td></tr></tbody></table><h3>5. 本板块的复习策略</h3><div class="tip"><strong>综合怎么练（3 小时）</strong>：① Hadoop 题写成模板：先判断“是否合理”给 3 理由（规模大／离线分析／低成本硬件），再按“需求→组件”对照（离线统计→Hive、KV 随机读写→HBase、协调锁→ZooKeeper、日志采集→Flume、导入导出→Sqoop、脚本→Pig），最后背“Hive 慢三原因”（存 HDFS 加载不处理、缺索引、MapReduce 引擎延迟高）；② 算法题两套都要背：<strong>决策树</strong>（回归/分类定义、三类节点、剪枝＝防过拟合）与 <strong>K 均值</strong>（六步：定 k→随机分配→算质心→重分配→重算质心→迭代至不变），每套都准备一句“业务解释”。</div><h2>七、题型 × 章节 交叉表（看“哪一章出什么题”）</h2><table class="matrix"><thead><tr><th>章</th><th>章名</th><th>单项</th><th>名词</th><th>简答</th><th>综合</th><th>合计</th></tr></thead><tbody><tr><td>01</td><td>大数据的来源、采集与基本概念</td><td><strong>2</strong></td><td><strong>2</strong></td><td>·</td><td>·</td><td>4</td></tr><tr><td>02</td><td>大数据处理架构 Hadoop</td><td>·</td><td>·</td><td>·</td><td><strong>2</strong></td><td>2</td></tr><tr><td>03</td><td>Hadoop 分布式文件系统 HDFS</td><td><strong>8</strong></td><td><strong>1</strong></td><td><strong>1</strong></td><td>·</td><td>10</td></tr><tr><td>04</td><td>MapReduce 与 Spark</td><td><strong>6</strong></td><td>·</td><td><strong>2</strong></td><td>·</td><td>8</td></tr><tr><td>05</td><td>NoSQL 数据库、分布式数据库 HBase、云数据库</td><td><strong>1</strong></td><td><strong>2</strong></td><td>·</td><td>·</td><td>3</td></tr><tr><td>06</td><td>大数据的应用与展望</td><td><strong>4</strong></td><td>·</td><td>·</td><td>·</td><td>4</td></tr><tr><td>07</td><td>人工智能的基本概念</td><td><strong>6</strong></td><td>·</td><td><strong>1</strong></td><td>·</td><td>7</td></tr><tr><td>08</td><td>特征提取</td><td><strong>5</strong></td><td>·</td><td><strong>2</strong></td><td>·</td><td>7</td></tr><tr><td>09</td><td>机器学习</td><td><strong>4</strong></td><td><strong>2</strong></td><td>·</td><td><strong>2</strong></td><td>8</td></tr><tr><td>10</td><td>自然语言理解</td><td><strong>1</strong></td><td><strong>2</strong></td><td><strong>3</strong></td><td>·</td><td>6</td></tr><tr><td>11</td><td>人工智能方法在目标检测中的应用</td><td>·</td><td><strong>1</strong></td><td><strong>1</strong></td><td>·</td><td>2</td></tr><tr><td>12</td><td>云计算、大数据与人工智能</td><td><strong>3</strong></td><td>·</td><td>·</td><td>·</td><td>3</td></tr></tbody></table><p>读法：某一章如果<strong>只有“单选”一列有数字</strong>，说明这章只需要认关键词；如果<strong>“综合”列有数字</strong>，说明这章必须能写整段过程。</p><h2>八、复习优先级</h2><table class=""><thead><tr><th>级别</th><th>板块 × 章节</th><th>依据</th><th>怎么练</th></tr></thead><tbody><tr><td>P0</td><td>单选 × 第 3、4 章</td><td>HDFS 7 题 + MapReduce 6 题 = 13/40；MapReduce 一个桶就 5 题。</td><td>HDFS 卡 + MapReduce 卡，各背到能默写。</td></tr><tr><td>P0</td><td>综合 × Hadoop 生态</td><td>两卷必考一道 15 分题，模板完全固定（选型 + Hive 慢三原因）。</td><td>写成“需求→组件”对照表 + 三原因。</td></tr><tr><td>P0</td><td>综合 × 机器学习算法</td><td>两卷各一道，但算法会换（决策树 / K 均值），两套都要会。</td><td>决策树与 K 均值各写一遍，含业务解释。</td></tr><tr><td>P1</td><td>名词解释 × 术语库</td><td>10 题 7 桶、3 对成对术语反复考。</td><td>18 张术语卡，重点 4V/BASE-CAP/NLP-NLU。</td></tr><tr><td>P1</td><td>简答 × 第 10 章</td><td>第 10 章一章出 3 道简答，是全卷最集中的简答来源。</td><td>语音识别六问、三对统一、NLU 三难。</td></tr><tr><td>P2</td><td>单选 × 第 6、7、12 章</td><td>大数据应用价值判断 4 题、AI 概念 6 题、云计算 3 题，全是记忆。</td><td>一张“数值与结论卡”。</td></tr></tbody></table><div class="tip"><strong>总体节奏（约 12 小时）</strong>：① HDFS + MapReduce 两张卡（3 小时，单选 1/3 的分）→ ② Hadoop 综合题模板（2 小时，15 分）→ ③ 决策树 + K 均值两套算法（3 小时，15 分）→ ④ 第 10 章简答三题 + NLU/NLP 名词（2 小时）→ ⑤ 术语卡与数值卡（2 小时）。</div><h2>九、盲区、反押题与可信度</h2><h3>1. 本批 0—1 题但考纲要求的点（不能删）</h3><ul><li><strong>第 13 章（大数据背景下机器学习算法实验）两卷 0 题</strong>：但综合题的 K 均值/决策树素材正好来自这一章，<strong>不能按“0 题”跳过</strong>。</li><li><strong>第 4 章「Spark 与 RDD」</strong>：只考了 1 道“Spark 优势”简答，<span class="hl">RDD 两卷 0 题</span>——考纲 4.8 单列一节，属明显空白。</li><li><strong>第 2 章「Hive / HBase / Pig / ZooKeeper」</strong>：只以综合题“选型”的方式间接考，<strong>没有一个单选/名词解释单独考它们的定义</strong>。</li><li><strong>第 9 章「推荐系统」</strong>：考纲 9.3 一节，两卷 0 题（只考了监督/无监督/强化、CNN、梯度下降、反向传播）。</li><li><strong>第 10 章「语言认知模型、计算机识字和理解」</strong>：考纲 10.2、10.7 两节，两卷 0 题。</li><li><strong>第 11 章「人脸识别系统」</strong>：只考了目标检测场景与智能视频监控，<span class="hl">人脸识别 0 题</span>。</li><li><strong>章目已按官方考纲 13 章重排</strong>：教材第 14 章（智能交通）不在考纲内，其中“自动驾驶分级/组件”3 题按内容并入<b>考纲第 7 章“人工智能的基本概念”</b>；教材第 13 章（基于大数据的人工智能应用）不在考纲内，本批 0 题。</li></ul><h3>2. 数据与结论的边界</h3><ul><li><strong>只有 2 套卷</strong>：能看“重复”，看不出“周期”；本课综合题的算法（决策树/K 均值）已经证明会换，不能只押一个。</li><li><strong>题库不是官方原卷</strong>：题干与选项经整理，个别解析与答案可能不一致。</li><li><strong>未标分值</strong>：题型权重按题量与解析中的分值提示推断（如“7 分+8 分”“6 分+9 分”“每点 2 分”），不是官方数字。</li><li><strong>图片题无法核对</strong>：A 卷 B15（自然语言功能模型图）只存图片链接，本机无图。</li><li><strong>章目映射有解释空间</strong>：自动驾驶相关内容按考纲并入第 7 章，但教材里它也可能出现在第 11 章“目标检测应用”附近；不影响“自动驾驶是考点”这一结论。</li></ul><h2>附、逐题索引（题号 → 章 → 考点桶，供核对与自测）</h2><p>做题时先遮住右侧两列，只看题号与题型，回忆“这一题考哪个桶、属于哪一章”，回忆不出来就回对应板块重看。</p><h3>A 卷　2026 年 1 月（广东）（32 题）</h3><table class=""><thead><tr><th>题号</th><th>题型</th><th>章</th><th>考点桶</th><th>具体考法</th></tr></thead><tbody><tr><td>1</td><td>单项选择题</td><td>01</td><td>大数据处理流程与采集</td><td>采集→导入预处理→统计分析→挖掘</td></tr><tr><td>2</td><td>单项选择题</td><td>04</td><td>函数式编程 Map/Reduce</td><td>Map 对每个元素做同一操作</td></tr><tr><td>3</td><td>单项选择题</td><td>04</td><td>MapReduce 组成与通信机制</td><td>TaskTracker 与 JobTracker 心跳</td></tr><tr><td>4</td><td>单项选择题</td><td>04</td><td>MapReduce 组成与通信机制</td><td>MapTask 数由 split 数决定</td></tr><tr><td>5</td><td>单项选择题</td><td>06</td><td>大数据应用的价值判断</td><td>“有本质提高”＝商业模式创新</td></tr><tr><td>6</td><td>单项选择题</td><td>06</td><td>大数据行业应用案例</td><td>医疗影像训练识别模型</td></tr><tr><td>7</td><td>单项选择题</td><td>05</td><td>NoSQL 与关系库对比</td><td>海量高并发下读写更优</td></tr><tr><td>8</td><td>单项选择题</td><td>07</td><td>人工智能的定位与分类</td><td>科学的人工智能＝观察与模型化</td></tr><tr><td>9</td><td>单项选择题</td><td>07</td><td>人工智能的应用形态</td><td>自动驾驶分级：L3 有条件</td></tr><tr><td>10</td><td>单项选择题</td><td>07</td><td>人工智能的定义与研究对象</td><td>研究人类智慧的机理与实现</td></tr><tr><td>11</td><td>单项选择题</td><td>08</td><td>特征预处理：标准化与规范化</td><td>标准化不改变维数</td></tr><tr><td>12</td><td>单项选择题</td><td>08</td><td>特征选择方法</td><td>古典统计用全部训练数据</td></tr><tr><td>13</td><td>单项选择题</td><td>08</td><td>图像邻域关系</td><td>4-邻域＝上下左右</td></tr><tr><td>14</td><td>单项选择题</td><td>03</td><td>HDFS 块与副本机制</td><td>文件块是副本复制的最小单元</td></tr><tr><td>15</td><td>单项选择题</td><td>03</td><td>HDFS 节点角色</td><td>SecondaryNameNode 合并 fsimage 与 edits</td></tr><tr><td>16</td><td>单项选择题</td><td>03</td><td>HDFS 架构</td><td>主从（Master/Slave）结构</td></tr><tr><td>17</td><td>单项选择题</td><td>09</td><td>机器学习分类</td><td>无监督学习＝聚类与降维</td></tr><tr><td>18</td><td>单项选择题</td><td>12</td><td>云计算概念与服务模式</td><td>客户专注业务创新</td></tr><tr><td>19</td><td>单项选择题</td><td>03</td><td>HDFS 擦除码与异构存储</td><td>异构存储按数据“热度”分层</td></tr><tr><td>20</td><td>单项选择题</td><td>03</td><td>HDFS 设计思想</td><td>分而治之＝文件过大分段存储</td></tr><tr><td>21</td><td>名词解释题</td><td>01</td><td>大数据的 4V</td><td>“杂”＝多样性/杂乱性</td></tr><tr><td>22</td><td>名词解释题</td><td>03</td><td>HDFS 擦除码与异构存储</td><td>擦除码＝用校验数据恢复</td></tr><tr><td>23</td><td>名词解释题</td><td>05</td><td>分布式理论 BASE/CAP</td><td>BASE＝基本可用＋软状态＋最终一致</td></tr><tr><td>24</td><td>名词解释题</td><td>09</td><td>机器学习的定义</td><td>狭义机器学习＝系统设计使机器获取知识</td></tr><tr><td>25</td><td>名词解释题</td><td>10</td><td>自然语言处理与理解</td><td>NLU 是 NLP 的子主题</td></tr><tr><td>26</td><td>简答题</td><td>04</td><td>大数据框架的设计思想</td><td>Spark 相比 MapReduce 的优势</td></tr><tr><td>27</td><td>简答题</td><td>08</td><td>颜色特征提取方法</td><td>直方图/颜色集/颜色矩/聚合向量</td></tr><tr><td>28</td><td>简答题</td><td>11</td><td>目标检测的应用场景</td><td>人脸/车牌/视频监控/人机交互</td></tr><tr><td>29</td><td>简答题</td><td>10</td><td>自然语言理解的关键问题</td><td>语音识别六问</td></tr><tr><td>30</td><td>简答题</td><td>10</td><td>自然语言理解的关键问题</td><td>自然语言三对统一</td></tr><tr><td>31</td><td>综合分析题</td><td>02</td><td>Hadoop 生态组件选型</td><td>Hive/HBase/Pig/ZooKeeper 作用</td></tr><tr><td>32</td><td>综合分析题</td><td>09</td><td>机器学习算法：决策树</td><td>回归 vs 分类、节点定义、剪枝</td></tr></tbody></table><h3>B 卷　2026 年 4 月（广东）（32 题）</h3><table class=""><thead><tr><th>题号</th><th>题型</th><th>章</th><th>考点桶</th><th>具体考法</th></tr></thead><tbody><tr><td>1</td><td>单项选择题</td><td>01</td><td>大数据处理流程与采集</td><td>早期用随机采样</td></tr><tr><td>2</td><td>单项选择题</td><td>03</td><td>HDFS 块与副本机制</td><td>默认副本数 3</td></tr><tr><td>3</td><td>单项选择题</td><td>03</td><td>HDFS 节点角色</td><td>NameNode 管命名空间/块复制</td></tr><tr><td>4</td><td>单项选择题</td><td>03</td><td>HDFS 擦除码与异构存储</td><td>擦除码提高存储利用率</td></tr><tr><td>5</td><td>单项选择题</td><td>04</td><td>MapReduce 组成与通信机制</td><td>Map 输入数据杂乱无依赖</td></tr><tr><td>6</td><td>单项选择题</td><td>04</td><td>MapReduce 组成与通信机制</td><td>JobTracker 负责调度与监控</td></tr><tr><td>7</td><td>单项选择题</td><td>04</td><td>MapReduce 组成与通信机制</td><td>主控崩溃→整个作业重启</td></tr><tr><td>8</td><td>单项选择题</td><td>12</td><td>云计算概念与服务模式</td><td>为大数据提供高效数据服务</td></tr><tr><td>9</td><td>单项选择题</td><td>06</td><td>大数据应用的价值判断</td><td>成功指标＝是否创造价值</td></tr><tr><td>10</td><td>单项选择题</td><td>06</td><td>大数据行业应用案例</td><td>CRM 与大数据融合</td></tr><tr><td>11</td><td>单项选择题</td><td>07</td><td>人工智能的定位与分类</td><td>21 世纪三大尖端技术</td></tr><tr><td>12</td><td>单项选择题</td><td>07</td><td>人工智能的定义与研究对象</td><td>观察对象＝人类的智能活动</td></tr><tr><td>13</td><td>单项选择题</td><td>07</td><td>人工智能的思想实验</td><td>中文屋靠规则手册匹配</td></tr><tr><td>14</td><td>单项选择题</td><td>08</td><td>特征预处理：标准化与规范化</td><td>规范化消除图像大小依赖</td></tr><tr><td>15</td><td>单项选择题</td><td>10</td><td>自然语言处理与理解</td><td>功能模型＝交流思想</td></tr><tr><td>16</td><td>单项选择题</td><td>09</td><td>神经网络与深度学习</td><td>CNN 卷积层＋池化层提特征</td></tr><tr><td>17</td><td>单项选择题</td><td>08</td><td>颜色特征提取方法</td><td>颜色特征是全局特征</td></tr><tr><td>18</td><td>单项选择题</td><td>12</td><td>云计算概念与服务模式</td><td>实用程序式弹性服务</td></tr><tr><td>19</td><td>单项选择题</td><td>09</td><td>神经网络与深度学习</td><td>梯度下降最小化代价函数</td></tr><tr><td>20</td><td>单项选择题</td><td>09</td><td>机器学习分类</td><td>强化学习靠环境交互反馈</td></tr><tr><td>21</td><td>名词解释题</td><td>01</td><td>大数据的 4V</td><td>“快”＝产生速度快</td></tr><tr><td>22</td><td>名词解释题</td><td>05</td><td>分布式理论 BASE/CAP</td><td>CAP 三者不可同时满足</td></tr><tr><td>23</td><td>名词解释题</td><td>09</td><td>神经网络与深度学习</td><td>反向传播＝梯度下降修正权值</td></tr><tr><td>24</td><td>名词解释题</td><td>10</td><td>自然语言处理与理解</td><td>NLP＝计算语言学</td></tr><tr><td>25</td><td>名词解释题</td><td>11</td><td>人工智能的应用形态</td><td>智能视频监控系统</td></tr><tr><td>26</td><td>简答题</td><td>04</td><td>大数据框架的设计思想</td><td>MapReduce 三大思想</td></tr><tr><td>27</td><td>简答题</td><td>07</td><td>人工智能的应用形态</td><td>自动驾驶关键组件</td></tr><tr><td>28</td><td>简答题</td><td>08</td><td>特征选择方法</td><td>特征选择五项动机</td></tr><tr><td>29</td><td>简答题</td><td>03</td><td>HDFS 设计思想</td><td>设计思路＋三条设计思想</td></tr><tr><td>30</td><td>简答题</td><td>10</td><td>自然语言理解的关键问题</td><td>NLU 三大难点</td></tr><tr><td>31</td><td>综合分析题</td><td>02</td><td>Hadoop 生态组件选型</td><td>组件选型＋Hive 高延迟三原因</td></tr><tr><td>32</td><td>综合分析题</td><td>09</td><td>机器学习算法：K 均值</td><td>原理/步骤/业务解释</td></tr></tbody></table><hr><footer>13011 人工智能与大数据 · 两卷 64 题 · 分板块统计 · 章目按官方考纲 · 生成于 2026-12-07</footer></main></body></html>

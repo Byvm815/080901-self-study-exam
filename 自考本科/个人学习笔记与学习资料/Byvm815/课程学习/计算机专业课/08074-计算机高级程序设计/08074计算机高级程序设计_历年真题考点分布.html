@@ -1,275 +1,56 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>08074 计算机高级程序设计 · 历年真题考点分布分析</title>
+<title>08074 计算机高级程序设计 · 历年真题考点分布（分板块版）</title>
 <style>
-:root{--fg:#24292f;--muted:#57606a;--line:#d0d7de;--accent:#0969da;--code:#f6f8fa;--soft:#fafbfc}
+:root{--fg:#24292f;--muted:#57606a;--line:#d0d7de;--accent:#0969da;--code:#f6f8fa;--soft:#fafbfc;--warn:#b42318}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--fg);
-  font:16px/1.78 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC",sans-serif}
-main{max-width:1000px;margin:0 auto;padding:26px 22px 72px}
-h1{font-size:1.72em;line-height:1.35;border-bottom:3px solid var(--accent);padding-bottom:.28em;margin:1.1em 0 .7em}
-h2{font-size:1.34em;line-height:1.4;border-bottom:1px solid var(--line);padding-bottom:.22em;margin:1.6em 0 .6em}
-h3{font-size:1.12em;margin:1.25em 0 .45em}
+  font:16px/1.78 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:1020px;margin:0 auto;padding:26px 22px 72px}
+h1{font-size:1.7em;line-height:1.35;border-bottom:3px solid var(--accent);padding-bottom:.28em;margin:1.1em 0 .7em}
+h2{font-size:1.32em;border-bottom:1px solid var(--line);padding-bottom:.22em;margin:1.6em 0 .6em}
+h3{font-size:1.12em;margin:1.3em 0 .45em}
+h4{font-size:1em;margin:1em 0 .3em;color:var(--muted)}
 p{margin:.5em 0}
 ul,ol{margin:.45em 0;padding-left:1.5em}
-li{margin:.22em 0}
-strong{color:#000}
+li{margin:.2em 0}
 code{background:var(--code);border-radius:4px;padding:.12em .34em;
-  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:.92em}
+  font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
 table{border-collapse:collapse;width:100%;margin:.75em 0;font-size:.93em;display:block;overflow-x:auto}
 th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
 th{background:var(--code);font-weight:600;white-space:nowrap}
 tbody tr:nth-child(even){background:var(--soft)}
 blockquote{margin:.8em 0;padding:.55em 1em;border-left:4px solid var(--accent);background:var(--code);color:var(--muted)}
-blockquote p{margin:.25em 0}
-hr{border:0;border-top:1px solid var(--line);margin:1.8em 0}
-a{color:var(--accent);text-decoration:none}
-.topnav{position:sticky;top:0;z-index:20;display:flex;gap:10px;flex-wrap:wrap;align-items:center;
-  padding:10px 22px;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);font-size:.9em}
-.topnav .brand{font-weight:600;color:var(--fg)}
-.topnav .muted{color:var(--muted)}
-footer{max-width:1000px;margin:0 auto;padding:18px 22px 60px;border-top:1px solid var(--line);color:var(--muted);font-size:.86em}
+hr{border:0;border-top:1px solid var(--line);margin:1.9em 0}
+.topnav{position:sticky;top:0;z-index:20;padding:10px 22px;background:rgba(255,255,255,.96);
+  border-bottom:1px solid var(--line);font-size:.9em;display:flex;gap:10px;flex-wrap:wrap}
+.topnav b{color:var(--fg)} .topnav span{color:var(--muted)}
+footer{max-width:1020px;margin:0 auto;padding:18px 22px 60px;border-top:1px solid var(--line);color:var(--muted);font-size:.86em}
+.lv{display:inline-block;border-radius:999px;padding:0 .5em;font-size:.78em;font-weight:600;border:1px solid;white-space:nowrap}
+.lv-sj{color:#8250df;border-color:#d8c4f5;background:#faf5ff}
+.lv-lh{color:#0969da;border-color:#bcd6f5;background:#f2f8ff}
+.lv-jd{color:#9a6700;border-color:#f0dcb0;background:#fffaeb}
+.lv-zh{color:#b42318;border-color:#f5c2c0;background:#fff5f5}
 .tip{border:1px dashed var(--accent);border-radius:10px;padding:10px 14px;background:#f6faff;margin:1em 0;font-size:.94em}
-.warn{border-left:4px solid #d1242f;background:#fff5f5;padding:.6em 1em;margin:.9em 0}
-.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:0 .5em;font-size:.8em;color:var(--muted);background:#fff}
-.p0{color:#b42318;font-weight:700}.p1{color:#9a6700;font-weight:700}.p2{color:var(--muted);font-weight:600}
-.matrix td,.matrix th{text-align:center}
-.matrix td:first-child,.matrix th:first-child{text-align:left}
-@media (max-width:640px){main{padding:18px 14px 60px}h1{font-size:1.45em}}
+.warn{border-left:4px solid var(--warn);background:#fff5f5;padding:.6em 1em;margin:.9em 0}
+.hl{background:#fff3cd;padding:0 .2em;border-radius:3px}
+.nowrap{white-space:nowrap}
+@media (max-width:640px){main{padding:18px 14px 60px}h1{font-size:1.4em}}
 @media print{
   body{font-size:11.5pt;line-height:1.6}
-  .topnav{display:none}
-  main{max-width:none;padding:0}
-  h1{page-break-before:always}
-  body>main>h1:first-child{page-break-before:avoid}
-  pre,table,blockquote,li{page-break-inside:avoid}
-  footer{display:none}
+  .topnav{display:none} main{max-width:none;padding:0}
+  h1{page-break-before:always} body>main>h1:first-child{page-break-before:avoid}
+  table,blockquote,li{page-break-inside:avoid} footer{display:none}
 }
-</style>
-</head>
-<body>
-<nav class="topnav"><span class="brand">08074 计算机高级程序设计</span><span class="muted">历年真题考点分布 · 统计日期 2026-12-02</span></nav>
+</style></head><body><nav class="topnav"><b>08074 计算机高级程序设计</b><span>历年真题考点分布 · 分题型分板块 · 两卷 · 统计于 2026-12-07</span></nav>
 <main>
-<h1 id="top">08074 计算机高级程序设计 · 历年真题考点分布分析</h1><blockquote>
-<p><strong>数据来源与统计口径</strong>：本报告只统计本机 <code>自考历年真题/计算机专业课/08074-计算机高级程序设计/</code> 下<strong>带参考答案原文的题库文本</strong>，共 <strong>2 套卷、61 道题</strong>（A＝2026 年 1 月（广东）；B＝2026 年 4 月（广东））。</p>
-<p><strong>教材依据</strong>：傅清平、李雪斌、徐文胜编著《Python 语言程序设计基础教程》，清华大学出版社，2022 年 1 月第 1 版。章目按该书<strong>目录</strong>映射；本机<strong>没有</strong>本课程考试大纲 OCR，因此这里的分章是<strong>教材章节映射</strong>，不等于官方考纲章节，考核层次（识记/领会/应用）无法逐条核对。</p>
-<p><strong>可信度</strong>：题库文本含题干、选项、答案与解析，但<strong>未标注每题分值</strong>（个别解析里能看到分值提示），也<strong>不是官方原卷</strong>；图片题只在题库里留有图片链接，本机未存图。</p>
-</blockquote><div class="tip"><strong>两卷样本说明</strong>：2 套卷可以看“<strong>跨卷重复</strong>”，但仍不足以推断“每年必考”。下表把考点分成「两卷都考（稳定）／只在一卷出现（轮换或偶然）」两类，重复项优先背，单卷项也要会。</div><h2>一、先看结论</h2>
-<ul><li><strong>两卷 61 题，题型三分</strong>：单选 39、简答 10、编程 12。每卷都是“20 道左右单选＋5 道简答＋6 道编程”，结构稳定。</li><li><strong>第 2 章（数据类型、表达式、内置函数）是绝对核心</strong>：21/61＝34%，两卷都考了 int() 进制转换、复合赋值、运算符优先级、input 返回类型、format。</li><li><strong>编程题模板高度固定</strong>：循环数值题、函数/递归题、字符串处理题、文件按行统计题、类与继承题——两卷各 6 题，几乎一一对应。</li><li><strong>文件题两卷都考，且只考“按行读＋统计字符＋输出/写文件”</strong>：T2601 统计大写并写 result.txt，T2604 统计小写并打印。这是性价比最高的编程模板。</li><li><strong>类与继承两卷都考</strong>：T2601 书籍类继承体系，T2604 类设计（图片题）。构造方法、实例属性、方法、继承、信息输出是固定骨架。</li><li><strong>第 6 章只考了字符串，正则表达式两卷 0 题</strong>；第 9 章只考了 numpy 的 shape/ones/randint，pandas/matplotlib 0 题——这是明显的“题库偏科”，不能当考纲。</li><li><strong>第 1 章＋第 2 章合计 31/61＝51%</strong>：语言分类、运行方式、模块/包、标识符，加上数据类型、运算符、内置函数——一半分数是基础语法，基础不牢后面全塌。</li></ul><h2>二、卷型、题量与题型分工</h2><table class="">
-<thead>
-<tr>
-<th>套</th>
-<th>卷目</th>
-<th>单选</th>
-<th>简答</th>
-<th>编程</th>
-<th>合计</th>
-</tr>
-</thead>
-<tbody>
-<tr><td><strong>A</strong></td><td>2026 年 1 月（广东）</td><td>20</td><td>5</td><td>6</td><td><strong>31</strong></td></tr>
-<tr><td><strong>B</strong></td><td>2026 年 4 月（广东）</td><td>19</td><td>5</td><td>6</td><td><strong>30</strong></td></tr>
-<tr><td>—</td><td><strong>合计</strong></td><td><strong>39</strong></td><td><strong>10</strong></td><td><strong>12</strong></td><td><strong>61</strong></td></tr>
-</tbody>
-</table><p>两卷的题量略有差异：<strong>T2601＝31 题（20 单选＋5 简答＋6 编程）</strong>，<strong>T2604＝30 题（19 单选＋5 简答＋6 编程）</strong>。T2604 少 1 道单选，<strong>疑为题库缺题</strong>，不代表官方卷只有 19 道单选。</p>
-<p>题库未标分值；从答案里的“每个类型 2 分，最高 6 分”等提示看，简答按点给分（常见 6 分），编程按“逻辑正确＋结果满足”给分。<strong>编程题不写注释也得分，但逻辑错、边界错会扣分</strong>。</p><h2>三、按章考点分布</h2><table class="">
-<thead>
-<tr>
-<th>章</th>
-<th>章名</th>
-<th>单选</th>
-<th>简答</th>
-<th>编程</th>
-<th>合计</th>
-<th>占比</th>
-<th>出现卷</th>
-<th>命题特征</th>
-</tr>
-</thead>
-<tbody>
-<tr><td><strong>01</strong></td><td>Python 概述</td><td>9</td><td>1</td><td>—</td><td><strong>10</strong></td><td>16%</td><td>A、B</td><td>单选 9＋简答 1；语言层次、运行方式、标识符/关键字、模块与第三方包，纯记忆。</td></tr>
-<tr><td><strong>02</strong></td><td>基本数据类型、表达式和内置函数</td><td>19</td><td>2</td><td>—</td><td><strong>21</strong></td><td>34%</td><td>A、B</td><td>单选 19＋简答 2，全书第一；进制转换、复数、运算符优先级/结合性、input/print/format/eval/map。</td></tr>
-<tr><td><strong>03</strong></td><td>程序控制结构</td><td>8</td><td>—</td><td>3</td><td><strong>11</strong></td><td>18%</td><td>A、B</td><td>单选 8＋编程 3；while/for、break/continue、循环 else、if-elif、流程图，编程考循环数值。</td></tr>
-<tr><td><strong>04</strong></td><td>组合数据类型</td><td>2</td><td>—</td><td>1</td><td><strong>3</strong></td><td>5%</td><td>A、B</td><td>单选 2＋编程 1；列表/元组/字典/集合的特性与操作，编程考列表切片移位。</td></tr>
-<tr><td><strong>05</strong></td><td>函数</td><td>—</td><td>3</td><td>2</td><td><strong>5</strong></td><td>8%</td><td>A、B</td><td>简答 3＋编程 2；实参/形参、全局/局部、递归、lambda，编程考函数封装。</td></tr>
-<tr><td><strong>06</strong></td><td>字符串和正则表达式</td><td>1</td><td>—</td><td>2</td><td><strong>3</strong></td><td>5%</td><td>A、B</td><td>单选 1＋编程 2；len、字符串遍历与替换、子串查找；<strong>正则表达式 0 题</strong>。</td></tr>
-<tr><td><strong>07</strong></td><td>文件</td><td>—</td><td>—</td><td>2</td><td><strong>2</strong></td><td>3%</td><td>A、B</td><td>编程 2；按行读文件、字符统计、写文件，两卷都考同一模板。</td></tr>
-<tr><td><strong>08</strong></td><td>Python 面向对象编程</td><td>—</td><td>2</td><td>2</td><td><strong>4</strong></td><td>7%</td><td>A、B</td><td>简答 2＋编程 2；OOP 三特性、self、类继承体系，编程必考类设计。</td></tr>
-<tr><td><strong>09</strong></td><td>科学计算与可视化</td><td>—</td><td>2</td><td>—</td><td><strong>2</strong></td><td>3%</td><td>A、B</td><td>简答 2；numpy 的 shape/元素个数/randint，只考概念，不考 pandas/matplotlib 编程。</td></tr>
-</tbody>
-</table><p>教材共 <strong>9 章</strong>，本批题库命中 <strong>9 章</strong>，未命中 <strong>0 章</strong>。两卷合计题量最多的三块是：<strong>基本数据类型、表达式和内置函数（21 题）</strong>、<strong>程序控制结构（11 题）</strong>、<strong>Python 概述（10 题）</strong>。</p><h2>四、逐题考点明细</h2><p>这一节是整份报告的地基：每一道题都标了<strong>主章</strong>和<strong>具体考点</strong>。跨章题只记主章（备注里写关联章），所以第三章的合计数＝题量，不会重复计数。</p><h3>A　2026 年 1 月（广东）（31 题）</h3><table class="">
-<thead>
-<tr>
-<th>题号</th>
-<th>题型</th>
-<th>章</th>
-<th>考点</th>
-<th>备注 / 易错点</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>1</td><td>单选</td><td>01</td><td>能被计算机直接执行的语言：机器语言</td><td>汇编/高级语言都需翻译</td></tr>
-<tr><td>2</td><td>单选</td><td>01</td><td>Python 运行方式：交互式＋程序文件</td><td>不支持“仅编译执行”</td></tr>
-<tr><td>3</td><td>单选</td><td>01</td><td>续行符 \</td><td>/ ; : 都不是续行符</td></tr>
-<tr><td>4</td><td>单选</td><td>01</td><td>关键字与内置函数（sum 不是关键字）</td><td>return/while/if 是关键字</td></tr>
-<tr><td>5</td><td>单选</td><td>01</td><td>math.floor(12.7189)=12（向下取整）</td><td>floor 向下、ceil 向上</td></tr>
-<tr><td>6</td><td>单选</td><td>02</td><td>合法数字表示（0o12f 非法）</td><td>进制前缀 0b/0o/0x</td></tr>
-<tr><td>7</td><td>单选</td><td>02</td><td>复数 .real 取实部（1.0）</td><td>实部浮点化；.imag 取虚部</td></tr>
-<tr><td>8</td><td>单选</td><td>02</td><td>元组解包赋值 name,age='富田',19</td><td>类型随值而定</td></tr>
-<tr><td>9</td><td>单选</td><td>02</td><td>int('1101',2)=13（二进制转十进制）</td><td>第二参数是进制</td></tr>
-<tr><td>10</td><td>单选</td><td>02</td><td>int(16**0.5)=4</td><td>** 优先级高于函数调用内的参数？实际先算 16**0.5</td></tr>
-<tr><td>11</td><td>单选</td><td>02</td><td>字符串/输出语句（图片题）</td><td>题库原答案为 B，题干为图片，需回原卷核对</td></tr>
-<tr><td>12</td><td>单选</td><td>02</td><td>input() 返回字符串（"12"）</td><td>输入数字仍是 str</td></tr>
-<tr><td>13</td><td>单选</td><td>06</td><td>len(" a t c ")=3（空格不计？题干有争议）</td><td>⚠️ 题库解析称字符串为 "atc"，与原题空格不一致，按“字符个数”作答</td></tr>
-<tr><td>14</td><td>单选</td><td>02</td><td>整除运算符 //</td><td>/ 得浮点、% 取余、** 幂</td></tr>
-<tr><td>15</td><td>单选</td><td>02</td><td>复合赋值与优先级 x*=3+5%2 → 4</td><td>先 % 再 + 再 *= </td></tr>
-<tr><td>16</td><td>单选</td><td>03</td><td>while k 循环执行次数（k=10 起，共 10 次）</td><td>k 为 0 时退出</td></tr>
-<tr><td>17</td><td>单选</td><td>03</td><td>break 结束整个循环、continue 结束本次</td><td>两者 for/while 都能用</td></tr>
-<tr><td>18</td><td>单选</td><td>03</td><td>循环 else：正常结束才执行，break 退出不执行</td><td>高频易错</td></tr>
-<tr><td>19</td><td>单选</td><td>04</td><td>唯一的映射类型：字典</td><td>列表/元组是序列，集合是散列容器</td></tr>
-<tr><td>20</td><td>单选</td><td>04</td><td>集合特性：无序且元素唯一</td><td>元素可为不可变类型，不限于数字</td></tr>
-<tr><td>21</td><td>简答</td><td>02</td><td>Python 数值数据类型：整型、浮点型、布尔型、复数型</td><td>每个类型 2 分，最高 6 分</td></tr>
-<tr><td>22</td><td>简答</td><td>05</td><td>实参的含义与数据形式（常量/变量/表达式/函数调用/函数名）</td><td>与形参区分</td></tr>
-<tr><td>23</td><td>简答</td><td>05</td><td>全局变量与局部变量的含义、区别</td><td>作用域与生命周期</td></tr>
-<tr><td>24</td><td>简答</td><td>08</td><td>实例方法第一个形参 self 的作用</td><td>代表实例本身，访问属性/方法</td></tr>
-<tr><td>25</td><td>简答</td><td>09</td><td>len(np.random.randint(1,100,10))=10</td><td>randint 第三参数是 size</td></tr>
-<tr><td>26</td><td>编程</td><td>03</td><td>200 以内能被 9 整除的最大整数</td><td>range 倒序或取模判断</td></tr>
-<tr><td>27</td><td>编程</td><td>03</td><td>s=0!+1!+…+n!（循环＋累乘）</td><td>0!=1，边界</td></tr>
-<tr><td>28</td><td>编程</td><td>06</td><td>日期字符串数字转中文数字（"2025年5月2日"→"二零二五年五月二日"）</td><td>字符串遍历＋映射表</td></tr>
-<tr><td>29</td><td>编程</td><td>05</td><td>求整数 n 的倒序数（函数）</td><td>取余/整除拼接</td></tr>
-<tr><td>30</td><td>编程</td><td>07</td><td>按行读文件、统计大写字母数并写入 result.txt</td><td>open 编码、with、写模式</td></tr>
-<tr><td>31</td><td>编程</td><td>08</td><td>书籍类继承体系：基类＋小说/教材子类＋信息输出</td><td>构造方法与继承</td></tr>
-</tbody>
-</table><h3>B　2026 年 4 月（广东）（30 题）</h3><table class="">
-<thead>
-<tr>
-<th>题号</th>
-<th>题型</th>
-<th>章</th>
-<th>考点</th>
-<th>备注 / 易错点</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>1</td><td>单选</td><td>01</td><td>Python 支持命令式/函数式/面向对象，可与其他语言集成</td><td>“不支持自定义模块”等为错项</td></tr>
-<tr><td>2</td><td>单选</td><td>01</td><td>程序设计语言按层次：机器、汇编、高级</td><td>三类划分</td></tr>
-<tr><td>3</td><td>单选</td><td>01</td><td>合法变量名（sum2）</td><td>不能数字开头、不能关键字、不能含运算符</td></tr>
-<tr><td>4</td><td>单选</td><td>01</td><td>第三方包：需下载安装后使用，可含函数/类</td><td>扩展名 .pyc 不是包</td></tr>
-<tr><td>5</td><td>单选</td><td>02</td><td>布尔型取值：True 和 False</td><td>None 不是布尔值</td></tr>
-<tr><td>6</td><td>单选</td><td>02</td><td>input() 返回字符串</td><td>无论输入什么</td></tr>
-<tr><td>7</td><td>单选</td><td>02</td><td>x*=y-6：x=3,y=10 → 12</td><td>先算 y-6</td></tr>
-<tr><td>8</td><td>单选</td><td>02</td><td>int("103",8)=67（八进制转十进制）</td><td>1×64+0×8+3</td></tr>
-<tr><td>9</td><td>单选</td><td>02</td><td>abs(3+4j)=5.0（复数模）</td><td>结果浮点</td></tr>
-<tr><td>10</td><td>单选</td><td>02</td><td>连续比较 13&lt;15&gt;0 → True</td><td>等价于 13&lt;15 and 15&gt;0</td></tr>
-<tr><td>11</td><td>单选</td><td>02</td><td>and 短路：x-3 and y+5，x=3 → 0</td><td>0 为假，返回 0</td></tr>
-<tr><td>12</td><td>单选</td><td>02</td><td>map(int, [...]) 解包赋值 → a-b=11</td><td>map 返回迭代器</td></tr>
-<tr><td>13</td><td>单选</td><td>02</td><td>print 与 format 格式化输出等价写法</td><td>{0}{1}{2} 按位置</td></tr>
-<tr><td>14</td><td>单选</td><td>02</td><td>eval("2+4/5")=2.8</td><td>eval 执行表达式</td></tr>
-<tr><td>15</td><td>单选</td><td>03</td><td>not E 等价于 E==0</td><td>E 为整数时的逻辑等价</td></tr>
-<tr><td>16</td><td>单选</td><td>03</td><td>条件表达式真值判断（非 0 为真，输出 Hi）</td><td>图片题</td></tr>
-<tr><td>17</td><td>单选</td><td>03</td><td>if-elif-else 只执行一个分支</td><td>互斥；elif 不是 elseif</td></tr>
-<tr><td>18</td><td>单选</td><td>03</td><td>流程图菱形＝判断框</td><td>矩形处理、平行四边形输入输出</td></tr>
-<tr><td>19</td><td>单选</td><td>03</td><td>for 与 while 可互相改写；break 只跳出当前层</td><td>多重循环 break 的层级</td></tr>
-<tr><td>20</td><td>简答</td><td>01</td><td>高级语言程序的执行原理与三种翻译方式</td><td>编译、解释、虚拟机</td></tr>
-<tr><td>21</td><td>简答</td><td>02</td><td>运算符结合性：左结合、右结合（2**3**2=512）</td><td>幂运算右结合</td></tr>
-<tr><td>22</td><td>简答</td><td>05</td><td>def 与 lambda 两种保留字及参数/函数体区别</td><td>lambda 只能一个表达式</td></tr>
-<tr><td>23</td><td>简答</td><td>08</td><td>面向对象三大特性：封装、继承、多态</td><td>每个特性的定义与作用</td></tr>
-<tr><td>24</td><td>简答</td><td>09</td><td>np.ones((5,4)) 的元素个数 20（shape 各维乘积）</td><td>5×4</td></tr>
-<tr><td>25</td><td>编程</td><td>03</td><td>四叶玫瑰数（4 位自幂数），用 for 并以分号分隔输出</td><td>每位 4 次方之和等于本身</td></tr>
-<tr><td>26</td><td>编程</td><td>05</td><td>递归函数 sub(n)=1+2+…+n，调用 sub(5)</td><td>递归出口 n==1</td></tr>
-<tr><td>27</td><td>编程</td><td>06</td><td>find_positions(main_str,sub_str) 返回所有起始索引</td><td>find 循环＋起点偏移，防重叠/死循环</td></tr>
-<tr><td>28</td><td>编程</td><td>04</td><td>列表前 n 个元素移到末尾，format 输出</td><td>切片拼接；输入校验</td></tr>
-<tr><td>29</td><td>编程</td><td>07</td><td>按行读文件，统计每行小写字母数（函数实现）</td><td>逐行、计数、函数封装</td></tr>
-<tr><td>30</td><td>编程</td><td>08</td><td>类设计题（图片）：属性/方法定义完整</td><td>题库仅存图片，需回原卷看题干</td></tr>
-</tbody>
-</table><h2>五、跨卷对比：哪些是“稳定考点”</h2><table class="">
-<thead>
-<tr>
-<th>章</th>
-<th>章名</th>
-<th>A 卷</th>
-<th>B 卷</th>
-<th>判定</th>
-<th>说明</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>01</td><td>Python 概述</td><td>5</td><td>5</td><td><strong>两卷都考（重复）</strong></td><td>单选 9＋简答 1；语言层次、运行方式、标识符/关键字、模块与第三方包，纯记忆。</td></tr>
-<tr><td>02</td><td>基本数据类型、表达式和内置函数</td><td>10</td><td>11</td><td><strong>两卷都考（重复）</strong></td><td>单选 19＋简答 2，全书第一；进制转换、复数、运算符优先级/结合性、input/print/format/eval/map。</td></tr>
-<tr><td>03</td><td>程序控制结构</td><td>5</td><td>6</td><td><strong>两卷都考（重复）</strong></td><td>单选 8＋编程 3；while/for、break/continue、循环 else、if-elif、流程图，编程考循环数值。</td></tr>
-<tr><td>04</td><td>组合数据类型</td><td>2</td><td>1</td><td><strong>两卷都考（重复）</strong></td><td>单选 2＋编程 1；列表/元组/字典/集合的特性与操作，编程考列表切片移位。</td></tr>
-<tr><td>05</td><td>函数</td><td>3</td><td>2</td><td><strong>两卷都考（重复）</strong></td><td>简答 3＋编程 2；实参/形参、全局/局部、递归、lambda，编程考函数封装。</td></tr>
-<tr><td>06</td><td>字符串和正则表达式</td><td>2</td><td>1</td><td><strong>两卷都考（重复）</strong></td><td>单选 1＋编程 2；len、字符串遍历与替换、子串查找；<strong>正则表达式 0 题</strong>。</td></tr>
-<tr><td>07</td><td>文件</td><td>1</td><td>1</td><td><strong>两卷都考（重复）</strong></td><td>编程 2；按行读文件、字符统计、写文件，两卷都考同一模板。</td></tr>
-<tr><td>08</td><td>Python 面向对象编程</td><td>2</td><td>2</td><td><strong>两卷都考（重复）</strong></td><td>简答 2＋编程 2；OOP 三特性、self、类继承体系，编程必考类设计。</td></tr>
-<tr><td>09</td><td>科学计算与可视化</td><td>1</td><td>1</td><td><strong>两卷都考（重复）</strong></td><td>简答 2；numpy 的 shape/元素个数/randint，只考概念，不考 pandas/matplotlib 编程。</td></tr>
-</tbody>
-</table><p><strong>两卷都命中的章：</strong>第01章 Python 概述、第02章 基本数据类型、表达式和内置函数、第03章 程序控制结构、第04章 组合数据类型、第05章 函数、第06章 字符串和正则表达式、第07章 文件、第08章 Python 面向对象编程、第09章 科学计算与可视化（共 9 章，占教材 9/9）。</p><p>本次<strong>没有</strong>“只在一卷出现”的章：两卷覆盖面几乎相同，说明这张卷的命题范围比较稳定；但反过来说，<strong>也不能靠“删章”来缩小范围</strong>，教材里两卷都没碰的章仍要按盲区处理。</p><h2>六、必背清单（按章）</h2><h3>第 1 章　Python 概述</h3>
-<ul><li>程序设计语言三层次：机器语言（直接执行）→汇编语言（汇编器）→高级语言（编译/解释/虚拟机）。</li><li>Python 两种运行方式：交互式、程序文件；IDLE 的下载安装与使用。</li><li>基本语法：缩进、注释（#、三引号）、续行符 <code>\</code>、标识符规则（字母/下划线开头、非关键字、区分大小写）。</li><li>关键字 vs 内置函数：<code>sum</code> 是内置函数不是关键字；<code>if/while/return</code> 是关键字。</li><li>模块：import / from…import；第三方包需 pip 安装，可包含函数、类、变量。</li></ul><h3>第 2 章　数据类型、表达式、内置函数（21 题）</h3>
-<ul><li>数值类型：int、float、bool（True/False）、complex（<code>a+bj</code>，<code>.real/.imag</code>）。</li><li>进制：0b 二进制、0o 八进制、0x 十六进制；<code>int("1101",2)=13</code>、<code>int("103",8)=67</code>。</li><li>运算符：<code>/</code> 真除、<code>//</code> 整除、<code>%</code> 取余、<code>**</code> 幂（右结合）；复合赋值 <code>x*=y-6</code> 先算右边。</li><li>优先级：幂 > 正负号 > 乘除余 > 加减 > 比较 > not > and > or；连续比较 <code>13<15>0</code> 等价于 and。</li><li>短路求值：<code>x-3 and y+5</code>，左边为 0 时直接返回 0。</li><li>内置函数：<code>abs()</code>（复数模，返回 float）、<code>int()</code>、<code>float()</code>、<code>round()</code>、<code>len()</code>、<code>max/min/sum/sorted</code>、<code>map()</code>、<code>eval()</code>。</li><li>输入输出：<code>input()</code> 永远返回 str；<code>print(a,b,sep=,end=)</code>；<code>format</code> 用 <code>{0}{1}</code> 按位置。</li><li>常见坑：<code>math.floor</code> 向下取整、<code>int()</code> 截断取整；布尔是 int 的子类（True==1）。</li></ul><h3>第 3 章　程序控制结构（11 题）</h3>
-<ul><li>三种结构：顺序、选择、循环；流程图符号：矩形处理、菱形判断、平行四边形输入输出。</li><li>选择：单分支/双分支/多分支/嵌套；<code>if-elif-else</code> 互斥，只执行一个分支。</li><li>循环：<code>while</code> 条件循环、<code>for</code> 遍历可迭代对象；<code>range(start,stop,step)</code> 左闭右开。</li><li><code>break</code> 结束整个循环、<code>continue</code> 结束本次；二者 for/while 通用；多重循环 break 只跳出当前层。</li><li>循环 <code>else</code>：<strong>正常结束才执行，break 退出不执行</strong>。</li><li>异常：try…except…else…finally；常见异常类型（ZeroDivisionError、ValueError、IndexError、KeyError、FileNotFoundError）。</li></ul><h3>第 4 章　组合数据类型</h3>
-<ul><li>列表：可变、有序，创建/索引/切片 <code>[start:stop:step]</code>/增删改查/排序。</li><li>元组：不可变、有序，可解包赋值；单元素元组要写 <code>(1,)</code>。</li><li>字典：唯一映射类型，键值对，键必须可哈希；<code>get/keys/values/items/update</code>。</li><li>集合：无序、元素唯一、可变；交并差对称差；空集合是 <code>set()</code> 不是 <code>{}</code>。</li></ul><h3>第 5 章　函数</h3>
-<ul><li>定义/调用/返回；无 return 返回 None；函数嵌套与递归（必须有出口）。</li><li>参数：位置参数、关键字参数、默认值参数、可变长 <code>*args/**kwargs</code>、实参解包。</li><li>作用域：局部（函数内）、全局（模块级，函数内修改要 <code>global</code>）、非局部 <code>nonlocal</code>。</li><li><code>lambda 参数: 表达式</code>：匿名函数，只能一个表达式，不用写 return。</li><li>递归模板：<code>def sub(n): return 1 if n==1 else n+sub(n-1)</code>。</li></ul><h3>第 6—7 章　字符串、文件</h3>
-<ul><li>字符串：不可变、有序；切片、<code>+ * in</code>、<code>len</code>、<code>find/rfind/index/count</code>、<code>split/join/replace/strip</code>、大小写转换、<code>format/f-string</code>。</li><li>正则：<code>re.match/search/findall/sub/split</code>；元字符 <code>. ^ $ * + ? {m,n} [] () \d \w \s</code>；贪婪 vs 非贪婪。<strong>本批 0 题，但仍需掌握</strong>。</li><li>文件：<code>open(path, mode, encoding)</code>；r/w/a/b；<code>read/readline/readlines/write/writelines</code>；<code>with</code> 自动关闭。</li><li>按行统计模板：<code>with open(...) as f: for line in f: ...</code>；写文件注意换行与编码。</li></ul><h3>第 8 章　面向对象</h3>
-<ul><li>类与实例：<code>class 类名:</code>、<code>__init__(self,...)</code>、实例属性、实例方法、类属性、类方法、静态方法。</li><li>三大特性：封装（隐藏实现、暴露接口）、继承（复用、子类扩展）、多态（同一操作不同表现）。</li><li><code>self</code> 代表实例本身，必须是实例方法的第一个形参。</li><li>继承：<code>class 子类(父类):</code>、<code>super().__init__()</code>、方法重写、特殊方法重载（<code>__str__</code> 等）。</li></ul><h3>第 9 章　科学计算与可视化</h3>
-<ul><li>numpy：<code>np.array</code>、<code>np.ones((m,n))</code>、<code>np.zeros</code>、<code>np.arange</code>、<code>np.random.randint(low,high,size)</code>；<code>shape</code> 各维乘积＝元素个数。</li><li>pandas：Series（一维带索引）、DataFrame（二维表格），读写 CSV/Excel、筛选、分组。</li><li>matplotlib：<code>plot/scatter/bar</code>、标题/坐标轴/图例、<code>show()</code>。</li></ul><h3>易混辨析（本批题目直接暴露的坑）</h3><table class="">
-<thead>
-<tr>
-<th>易混项</th>
-<th>一句话区分</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>/ 与 //</td><td><code>/</code> 真除法返回 float（4/2=2.0）；<code>//</code> 整除向下取整。</td></tr>
-<tr><td>input() 的返回类型</td><td>永远返回 <strong>str</strong>；要数字必须 <code>int(input())</code>。</td></tr>
-<tr><td>循环 else 的执行条件</td><td>正常结束才执行；<strong>break 退出不执行</strong>。</td></tr>
-<tr><td>break vs continue</td><td>break 结束整个循环；continue 只跳过本次剩余语句。</td></tr>
-<tr><td>列表/元组/字典/集合</td><td>列表有序可变；元组有序不可变；字典键值映射（唯一映射类型）；集合无序唯一。</td></tr>
-<tr><td>全局变量 vs 局部变量</td><td>函数内赋值默认创建局部变量；要改全局必须 <code>global</code>。</td></tr>
-<tr><td>def vs lambda</td><td>def 可多语句、需 return；lambda 只能一个表达式、自带返回。</td></tr>
-<tr><td>format 的索引</td><td><code>{0}{1}</code> 按位置；<code>{1}</code> 不会自动跳到第二个参数之外。</td></tr>
-<tr><td>集合的空值</td><td><code>{}</code> 是空字典，空集合必须 <code>set()</code>。</td></tr>
-<tr><td>字符串不可变</td><td><code>s[0]='x'</code> 报错；所有“修改”都返回新字符串。</td></tr>
-</tbody>
-</table><h2>七、复习优先级与时间分配</h2><table class="">
-<thead>
-<tr>
-<th>级别</th>
-<th>章节</th>
-<th>理由（本批题量/题型）</th>
-<th>怎么复习</th>
-</tr>
-</thead>
-<tbody>
-<tr><td><span class="p0">P0</span></td><td>第 2 章</td><td>21 题（34%），单选＋简答都从这里出；进制转换、运算符、input/format 是必拿分。</td><td>做一张“表达式求值”清单：int 进制、//、%、**、复合赋值、短路、连续比较；每天 10 道手算。</td></tr>
-<tr><td><span class="p0">P0</span></td><td>第 3、5、6、7、8 章</td><td>编程 12 题全部落在这五章；文件、类、函数、字符串、循环是固定模板。</td><td>每类模板手写 2 遍：①按行统计字符（读/写文件）②类继承＋信息输出③递归求和④字符串替换/查找⑤循环数值。</td></tr>
-<tr><td><span class="p1">P1</span></td><td>第 1、4 章</td><td>第 1 章 10 题纯记忆；第 4 章 3 题但列表切片是编程基础。</td><td>背第 1 章概念表；掌握列表切片、字典 get/items、集合运算。</td></tr>
-<tr><td><span class="p2">P2</span></td><td>第 9 章</td><td>只考 2 道简答（np.ones/randint），不考 pandas/matplotlib 编程。</td><td>记 shape/元素个数、ones/zeros/arange/randint 的语义即可；pandas/matplotlib 留到有余力再看。</td></tr>
-<tr><td><span class="p2">P2</span></td><td>第 6 章正则部分</td><td>两卷 0 题，但教材单列一节，不能完全放弃。</td><td>掌握 re.findall/search/sub 与常用元字符，能读懂简单正则即可。</td></tr>
-</tbody>
-</table><div class="tip"><strong>编程题拿分顺序</strong>：先把“文件按行统计”和“类继承”两个模板练到能默写（两卷都考，合计约 20 分）；再练“递归/函数”和“字符串处理”；最后练“循环数值题”。<strong>每题写完必须自测边界</strong>：n=0/1、空文件、找不到子串、列表长度不足 n——题库的评分说明明确写“结果不满足题目要求要酌情扣分”。</div><h2>八、盲区、反押题与风险提示</h2><h3>1. 本批题库 0 题的章（≠不考）</h3><table class="">
-<thead>
-<tr>
-<th>章</th>
-<th>章名</th>
-<th>为什么不能删</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>06</td><td>字符串和正则表达式（正则部分）</td><td>两卷都只考字符串，<strong>正则表达式 0 题</strong>；但教材 6.3 整节讲正则，属于典型“题库没覆盖但可能考”的盲区。</td></tr>
-<tr><td>09</td><td>科学计算与可视化（pandas/matplotlib）</td><td>只考了 numpy 的两道简答；pandas 的 Series/DataFrame、matplotlib 绘图完全没考，不能据此判断不考。</td></tr>
-<tr><td>07</td><td>文件（文件管理与数据维度）</td><td>只考“按行读＋统计”，没考 CSV/JSON、目录操作、一二维数据存储；编程题可能换皮。</td></tr>
-<tr><td>04</td><td>组合数据类型</td><td>只考 3 题，但列表/字典是编程题的基础，实际重要性远高于题量。</td></tr>
-</tbody>
-</table><h3>2. 数据与结论的边界</h3>
-<ul><li><strong>只有 2 套卷，且 T2604 少 1 道单选</strong>：题型数量可能有缺漏，不能据此断定官方卷只有 19 道单选。</li><li><strong>章目是教材映射</strong>：本机无 08074 考纲 OCR；教材 9 章，官方考纲的考核层次与删减情况未知。</li><li><strong>题库有图片题</strong>：T2601 第 11 题（语句输出）、T2604 第 16 题（代码输出）、第 30 题（类设计）题干/答案均为图片，本机无图，无法核对；复习时要回原卷。</li><li><strong>题库解析有可疑处</strong>：T2601 第 13 题 <code>len(" a t c ")</code> 解析把字符串当成 <code>"atc"</code>，与原题空格不符；按“字符个数（含空格）”理解更稳，考试遇到以原题为准。</li><li><strong>不要用“没考”做减法</strong>：正则、pandas、matplotlib 都是教材正式章节，单卷/两卷没考不等于不考。</li></ul><hr>
-<h2>附：本报告的生成方式</h2>
-<p>逐题人工归类（题干→主章→考点），统计脚本按「主章」汇总；同一题涉及多章时只在备注里标注关联章，不做重复计数。题型名称沿用题库可辨认的三类/四类分法，<strong>不是</strong>官方题型名称。教材章目由教材 PDF 目录页 OCR 核对（傅清平、李雪斌、徐文胜编著《Python 语言程序设计基础教程》，清华大学出版社，2022 年 1 月第 1 版）。</p>
-<footer>08074 计算机高级程序设计 · 历年真题考点分布 · 样本 2 套 / 61 题 · 生成于 2026-12-02</footer>
-</main>
-</body>
-</html>
+<h1 id="top">08074 计算机高级程序设计 · 历年真题考点分布分析<br><span style="font-size:.72em;color:#57606a">（单选 / 简答 / 编程 分板块版 · 两卷）</span></h1>
+<blockquote>
+<p><strong>统计口径</strong>：只统计本课程目录下的题库文本，共 <strong>2 套卷、61 道题</strong>：<strong>A</strong>＝2026 年 1 月（广东）、<strong>B</strong>＝2026 年 10 月（广东）。<br>
+卷型：<strong>A</strong> 2026 年 1 月（广东）（31 题）；<strong>B</strong> 2026 年 4 月（广东）（30 题）。<br>
+章目依据：广东省高等教育自学考试《计算机高级程序设计》课程考试大纲（9 章）；考点桶＝把每道题归到一个<strong>可复用的考点</strong>（不是章，是章下面的具体点），这样才能看出“同一个点被反复考”。</p>
+<p><strong>为什么这次换成分板块</strong>：本课程三种及以上题型的<strong>规律是相反的</strong>——选择题靠“广覆盖＋高频重复”，简答题靠“分类列举模板”，综合题靠“固定步骤模板”。混在一起看平均分布，会把最有价值的信息抹平。</p>
+<p><strong>数据可信度</strong>：题库带题干、选项、答案与解析，但<strong>不是官方原卷</strong>；<strong>未标每题分值</strong>（个别解析有“每点 2 分”）；图片题只有链接，本机无图（E-R 图、关系代数表、表结构无法核对图形本身）。</p>
+</blockquote><h2>零、题型不同，规律相反：这是分板块看的原因</h2><p>下表是本课程两卷的题型结构与“重复度”。<span class="hl">“两卷都考的桶覆盖题数”越高，说明这一板块越靠背；越低，说明越靠临场覆盖。</span></p><table class=""><thead><tr><th>板块</th><th>题量</th><th>考点桶数</th><th>两卷都考的桶</th><th>重复桶覆盖题数</th><th>覆盖章数</th></tr></thead><tbody><tr><td><strong>单项选择题</strong></td><td>39</td><td>28</td><td><strong>8</strong></td><td>16（41%）</td><td>5 章</td></tr><tr><td><strong>简答题</strong></td><td>10</td><td>9</td><td><strong>1</strong></td><td>2（20%）</td><td>5 章</td></tr><tr><td><strong>程序设计题</strong></td><td>12</td><td>7</td><td><strong>5</strong></td><td>10（83%）</td><td>6 章</td></tr></tbody></table><div class="tip"><strong>逐板块的规律（本课程实测）</strong><ul><li><strong>单项选择题</strong>：39 题落在 <strong>28 个考点桶</strong>上，其中 <strong>8 个桶两卷都考</strong>，覆盖 <strong>16 题（41%）</strong>。<strong>中等重复 → 高频桶背死，长尾桶靠广度覆盖。</strong></li><li><strong>简答题</strong>：10 题落在 <strong>9 个考点桶</strong>上，其中 <strong>1 个桶两卷都考</strong>，覆盖 <strong>2 题（20%）</strong>。<strong>低重复 → 只能靠“术语库/题型库”广度覆盖，不要指望押题。</strong></li><li><strong>程序设计题</strong>：12 题落在 <strong>7 个考点桶</strong>上，其中 <strong>5 个桶两卷都考</strong>，覆盖 <strong>10 题（83%）</strong>。<strong>极高重复 → 这一板块可以“押中”，必须按桶逐个拿下。</strong></li></ul></div><div class="warn"><strong>题型因课程、因卷而异，不能互相套用。</strong>本课程两卷题型完全一致（单项选择题、简答题、程序设计题），但别的课程不是这样：
+13003 是「单选／填空／解答／算法阅读／算法设计」，08074 是「单选／简答／编程」，13011 是「单选／名词解释／简答／综合分析」。
+<strong>换课程前先确认本课程的题型与号段，再决定背什么。</strong></div><h2>一、卷型与号段（先确认题型位置）</h2><table class=""><thead><tr><th>卷</th><th>考期</th><th>单项选择题</th><th>简答题</th><th>程序设计题</th><th>合计</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>2026 年 1 月（广东）</td><td>20</td><td>5</td><td>6</td><td><strong>31</strong></td></tr><tr><td><strong>B</strong></td><td>2026 年 4 月（广东）</td><td>19</td><td>5</td><td>6</td><td><strong>30</strong></td></tr><tr><td>—</td><td><strong>合计</strong></td><td><strong>39</strong></td><td><strong>10</strong></td><td><strong>12</strong></td><td><strong>61</strong></td></tr></tbody></table><h3>题号段（本课程两卷一致）</h3><table class=""><thead><tr><th>板块</th><th>题号段</th><th>题量</th></tr></thead><tbody><tr><td><strong>单项选择题</strong></td><td>1—20</td><td>20</td></tr><tr><td><strong>简答题</strong></td><td>21—25</td><td>5</td></tr><tr><td><strong>程序设计题</strong></td><td>26—31</td><td>6</td></tr></tbody></table><p class="tip">两卷号段<strong>基本一致</strong>（个别卷题量差 1 题，后续题号整体前移，仍以小题标题定位），所以<strong>看到题号就能预判用什么策略答题</strong>：选择题限时、简答分点写、大题按步骤给分。</p><h2>二、全题型总览（按考纲 9 章）</h2><table class=""><thead><tr><th>章</th><th>章名</th><th>单项选择题</th><th>简答题</th><th>程序设计题</th><th>合计</th><th>占比</th></tr></thead><tbody><tr><td>01</td><td>Python 概述</td><td>9</td><td>1</td><td>—</td><td><strong>10</strong></td><td>16%</td></tr><tr><td>02</td><td>基本数据类型、表达式和内置函数</td><td>19</td><td>2</td><td>—</td><td><strong>21</strong></td><td>34%</td></tr><tr><td>03</td><td>程序控制结构</td><td>8</td><td>—</td><td>3</td><td><strong>11</strong></td><td>18%</td></tr><tr><td>04</td><td>组合数据类型</td><td>2</td><td>—</td><td>1</td><td><strong>3</strong></td><td>5%</td></tr><tr><td>05</td><td>函数</td><td>—</td><td>3</td><td>2</td><td><strong>5</strong></td><td>8%</td></tr><tr><td>06</td><td>字符串和正则表达式</td><td>1</td><td>—</td><td>2</td><td><strong>3</strong></td><td>5%</td></tr><tr><td>07</td><td>文件</td><td>—</td><td>—</td><td>2</td><td><strong>2</strong></td><td>3%</td></tr><tr><td>08</td><td>Python 面向对象编程</td><td>—</td><td>2</td><td>2</td><td><strong>4</strong></td><td>7%</td></tr><tr><td>09</td><td>科学计算与可视化</td><td>—</td><td>2</td><td>—</td><td><strong>2</strong></td><td>3%</td></tr><tr><td>—</td><td><strong>合计</strong></td><td><strong>39</strong></td><td><strong>10</strong></td><td><strong>12</strong></td><td><strong>61</strong></td><td>100%</td></tr></tbody></table><p>前三章：<strong>第 02 章 基本数据类型、表达式和内置函数（21 题）</strong>、<strong>第 03 章 程序控制结构（11 题）</strong>、<strong>第 01 章 Python 概述（10 题）</strong>，合计 42/61。</p><h2>三、单项选择题板块考点分布（39 题）</h2><p class="tip">T2601 20 题 ＋ T2604 19 题 ＝ 39 题（B 卷疑缺 1 题）。本板块共 <strong>28 个考点桶</strong>，其中 <strong>8 个两卷都考</strong>、20 个只在一卷出现。</p><h3>1. 这个板块的结论</h3><ul><li><strong>39 道单选落在 28 个考点桶上，只有 8 个桶两卷都考、覆盖 16 题（41%）</strong>——重复率中等，但<strong>覆盖面极窄：只涉及 5 章</strong>（第 1、2、3、4、6 章），第 5、7、8、9 章<b>一道单选都没有</b>。</li><li><strong>第 2 章独占 19 题（49%）</strong>：进制转换、复数、运算符优先级/结合性、input、format、eval、map、短路求值——<strong>单选的一半是“表达式求值”，全是算出来再选</strong>。</li><li><strong>重复的 8 个桶各 2 题，两卷一一对应</strong>：语言层次与可执行性、Python 运行方式与特性、标识符与关键字、复数的属性、元组解包、int() 进制转换、input() 返回类型、复合赋值与优先级。</li><li><strong>“算题”比例很高</strong>：39 题里约 20 题要手算出结果（int/floor/len//ab/复合赋值/短路），不是纯背概念——<strong>这是本课程单选与其他课最大的不同</strong>。</li><li><strong>第 1 章 9 题几乎全是“记忆型”</strong>（语言三层次、运行方式、续行符、关键字、第三方包），是本板块最容易拿到的一档。</li><li><strong>两卷的“换皮”很明显</strong>：A 卷考 <code>int('1101',2)</code>，B 卷考 <code>int("103",8)</code>；A 卷 <code>x*=3+5%2</code>，B 卷 <code>x*=y-6</code>——<strong>同一个桶换数字</strong>。</li></ul><h3>2. 考点桶分布（一个桶一行，按出现卷数排）</h3><table class=""><thead><tr><th>考点桶</th><th>具体考法（挖点）</th><th>出现题号</th><th>卷数</th><th>章</th><th>判定</th></tr></thead><tbody><tr><td>语言层次与可执行性</td><td>机器语言可被计算机直接执行；机器/汇编/高级三类</td><td>A1、B2</td><td><strong>2</strong></td><td>01</td><td>两卷都考</td></tr><tr><td>Python 运行方式与语言特性</td><td>交互式＋程序文件两种运行方式；支持多范式、可与其他语言集成</td><td>A2、B1</td><td><strong>2</strong></td><td>01</td><td>两卷都考</td></tr><tr><td>标识符与关键字</td><td>sum 是内置函数不是关键字；合法变量名 sum2</td><td>A4、B3</td><td><strong>2</strong></td><td>01</td><td>两卷都考</td></tr><tr><td>input() 的返回类型</td><td>永远返回 str；返回值是字符串</td><td>A12、B6</td><td><strong>2</strong></td><td>02</td><td>两卷都考</td></tr><tr><td>复数的属性与方法</td><td>.real 取实部；abs(3+4j)=5.0 复数模</td><td>A7、B9</td><td><strong>2</strong></td><td>02</td><td>两卷都考</td></tr><tr><td>复合赋值与优先级</td><td>x*=3+5%2 → 4；x*=y-6 → 12</td><td>A15、B7</td><td><strong>2</strong></td><td>02</td><td>两卷都考</td></tr><tr><td>元组解包与多变量赋值</td><td>name,age='富田',19 同时赋值；map(int,[...]) 解包</td><td>A8、B12</td><td><strong>2</strong></td><td>02</td><td>两卷都考</td></tr><tr><td>类型转换 int() 与进制</td><td>int('1101',2)=13；int("103",8)=67</td><td>A9、B8</td><td><strong>2</strong></td><td>02</td><td>两卷都考</td></tr><tr><td>布尔值与真值判断</td><td>True / False 两个取值；not E 等价于 E==0；非 0 为真，执行 print</td><td>B5、B15、B16</td><td><strong>1</strong></td><td>02、03</td><td>仅一卷</td></tr><tr><td>比较运算与短路求值</td><td>连续比较 13&lt;15&gt;0；and 短路返回 0</td><td>B10、B11</td><td><strong>1</strong></td><td>02</td><td>仅一卷</td></tr><tr><td>基本语法规则（续行/缩进/注释）</td><td>续行符 \</td><td>A3</td><td><strong>1</strong></td><td>01</td><td>仅一卷</td></tr><tr><td>模块与第三方包</td><td>需 pip 安装后使用</td><td>B4</td><td><strong>1</strong></td><td>01</td><td>仅一卷</td></tr><tr><td>常用模块 math</td><td>math.floor 向下取整</td><td>A5</td><td><strong>1</strong></td><td>01</td><td>仅一卷</td></tr><tr><td>数字表示与进制常量</td><td>0b/0o/0x 前缀，0o12f 非法</td><td>A6</td><td><strong>1</strong></td><td>02</td><td>仅一卷</td></tr><tr><td>内置函数与运算符组合</td><td>int(16**0.5)=4</td><td>A10</td><td><strong>1</strong></td><td>02</td><td>仅一卷</td></tr><tr><td>字符串与输出语句（图片题）</td><td>⚠️ 题干为图片，需回原卷核对</td><td>A11</td><td><strong>1</strong></td><td>02</td><td>仅一卷</td></tr><tr><td>len() 与字符串长度</td><td>len(" a t c ") 空格是否计入（⚠️ 题库解析与题干不一致）</td><td>A13</td><td><strong>1</strong></td><td>06</td><td>仅一卷</td></tr><tr><td>格式化输出 format</td><td>按位置索引占位</td><td>B13</td><td><strong>1</strong></td><td>02</td><td>仅一卷</td></tr><tr><td>算术运算符 / // % **</td><td>// 是整除</td><td>A14</td><td><strong>1</strong></td><td>02</td><td>仅一卷</td></tr><tr><td>内置函数 eval</td><td>eval("2+4/5")=2.8</td><td>B14</td><td><strong>1</strong></td><td>02</td><td>仅一卷</td></tr><tr><td>while 循环执行次数</td><td>while k 从 10 到 1 共 10 次</td><td>A16</td><td><strong>1</strong></td><td>03</td><td>仅一卷</td></tr><tr><td>break 与 continue</td><td>break 结束整个循环</td><td>A17</td><td><strong>1</strong></td><td>03</td><td>仅一卷</td></tr><tr><td>选择结构 if-elif-else</td><td>互斥，只执行一个分支</td><td>B17</td><td><strong>1</strong></td><td>03</td><td>仅一卷</td></tr><tr><td>循环 else 的执行条件</td><td>正常结束才执行，break 退出不执行</td><td>A18</td><td><strong>1</strong></td><td>03</td><td>仅一卷</td></tr><tr><td>流程图符号</td><td>菱形＝判断框</td><td>B18</td><td><strong>1</strong></td><td>03</td><td>仅一卷</td></tr><tr><td>字典——唯一映射类型</td><td>键值对容器</td><td>A19</td><td><strong>1</strong></td><td>04</td><td>仅一卷</td></tr><tr><td>循环结构比较与嵌套</td><td>for 与 while 可互改，break 只跳一层</td><td>B19</td><td><strong>1</strong></td><td>03</td><td>仅一卷</td></tr><tr><td>集合的特性</td><td>无序且元素唯一</td><td>A20</td><td><strong>1</strong></td><td>04</td><td>仅一卷</td></tr></tbody></table><h3>3. 本板块的按章分布</h3><table class=""><thead><tr><th>章</th><th>章名</th><th>题量</th><th>占本板块</th><th>出现卷</th><th>涉及考点桶</th></tr></thead><tbody><tr><td>01</td><td>Python 概述</td><td>9</td><td>23%</td><td>A、B</td><td>Python 运行方式与语言特性、基本语法规则（续行/缩进/注释）、常用模块 math、标识符与关键字、模块与第三方包、语言层次与可执行性</td></tr><tr><td>02</td><td>基本数据类型、表达式和内置函数</td><td>19</td><td>49%</td><td>A、B</td><td>input() 的返回类型、元组解包与多变量赋值、内置函数 eval、内置函数与运算符组合、复合赋值与优先级、复数的属性与方法、字符串与输出语句（图片题）、布尔值与真值判断、数字表示与进制常量、格式化输出 format、比较运算与短路求值、算术运算符 / // % **、类型转换 int() 与进制</td></tr><tr><td>03</td><td>程序控制结构</td><td>8</td><td>21%</td><td>A、B</td><td>break 与 continue、while 循环执行次数、布尔值与真值判断、循环 else 的执行条件、循环结构比较与嵌套、流程图符号、选择结构 if-elif-else</td></tr><tr><td>04</td><td>组合数据类型</td><td>2</td><td>5%</td><td>A</td><td>字典——唯一映射类型、集合的特性</td></tr><tr><td>06</td><td>字符串和正则表达式</td><td>1</td><td>3%</td><td>A</td><td>len() 与字符串长度</td></tr></tbody></table><h3>4. 逐卷「重复考点 vs 新增考点」</h3><table class=""><thead><tr><th>卷</th><th>本卷桶数</th><th>与另一卷重复的桶</th><th>本卷独有的桶</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>20</td><td><strong>8</strong>：Python 运行方式与语言特性、input() 的返回类型、元组解包与多变量赋值、复合赋值与优先级、复数的属性与方法、标识符与关键字、类型转换 int() 与进制、语言层次与可执行性</td><td>break 与 continue、len() 与字符串长度、while 循环执行次数、内置函数与运算符组合、基本语法规则（续行/缩进/注释）、字典——唯一映射类型、字符串与输出语句（图片题）、常用模块 math、循环 else 的执行条件、数字表示与进制常量、算术运算符 / // % **、集合的特性</td></tr><tr><td><strong>B</strong></td><td>16</td><td><strong>8</strong>：Python 运行方式与语言特性、input() 的返回类型、元组解包与多变量赋值、复合赋值与优先级、复数的属性与方法、标识符与关键字、类型转换 int() 与进制、语言层次与可执行性</td><td>内置函数 eval、布尔值与真值判断、循环结构比较与嵌套、格式化输出 format、模块与第三方包、比较运算与短路求值、流程图符号、选择结构 if-elif-else</td></tr></tbody></table><h3>5. 本板块的复习策略</h3><div class="tip"><strong>单选怎么练（2 小时一轮）</strong>：① 先做一张“表达式速算卡”：进制前缀 0b/0o/0x、<code>int(s,base)</code>、<code>//</code> 与 <code>/</code>、<code>%</code>、<code>**</code>（右结合）、复合赋值先算右边；② 再背第 1 章的五张记忆点（机器语言可直接执行、两种运行方式、续行符 <code>\</code>、sum 不是关键字、第三方包需安装）；③ 最后过 input/format/eval/map 四个函数。<strong>这 8 个重复桶拿下，39 题稳 16 题</strong>，再把第 2 章长尾（复数、布尔、比较、短路、数字表示）补上就接近满分。</div><h2>四、简答题板块考点分布（10 题）</h2><p class="tip">5 题 × 2 卷 ＝ 10 题。本板块共 <strong>9 个考点桶</strong>，其中 <strong>1 个两卷都考</strong>、8 个只在一卷出现。</p><h3>1. 这个板块的结论</h3><ul><li><strong>10 道简答落在 9 个桶上，只有 numpy 一个桶重复（覆盖 2 题，20%）——这是全卷最不可押题的板块</strong>：两卷的 10 道题几乎没有重样。</li><li><strong>但题型高度同质</strong>：全部是“<span class="hl">概念解释 + 两者区别 + 列举要点</span>”三种，没有一道要求写代码或算数。</li><li><strong>分布集中在第 5 章（函数）与第 8/9 章</strong>：函数 3 题（实参、作用域、def vs lambda）、面向对象 2 题（self、三大特性）、科学计算 2 题（numpy 两个函数）。</li><li><strong>第 1、2 章各 1 题</strong>：B20 考“高级语言执行原理与三种翻译方式”，B21 考“运算符结合性”——<strong>都是考纲里明确要求“领会”的点</strong>。</li><li><strong>唯一重复的是 numpy</strong>：A25 问 <code>np.random.randint(1,100,10)</code> 的长度，B24 问 <code>np.ones((5,4))</code> 的元素个数——<strong>本质都是“shape 各维乘积”</strong>。</li><li><strong>答题要点都很短</strong>：题库参考答案普遍 3—5 行，按点给分（“每个类型 2 分，最高 6 分”），<strong>写满点数即可，不要扩写</strong>。</li></ul><h3>2. 考点桶分布（一个桶一行，按出现卷数排）</h3><table class=""><thead><tr><th>考点桶</th><th>具体考法（挖点）</th><th>出现题号</th><th>卷数</th><th>章</th><th>判定</th></tr></thead><tbody><tr><td>numpy 数组与 shape</td><td>len(np.random.randint(1,100,10))=10；np.ones((5,4)) 共 20 个元素</td><td>A25、B24</td><td><strong>2</strong></td><td>09</td><td>两卷都考</td></tr><tr><td>程序的执行与翻译方式</td><td>编译/解释/虚拟机三种</td><td>B20</td><td><strong>1</strong></td><td>01</td><td>仅一卷</td></tr><tr><td>数值数据类型组成</td><td>整型/浮点/布尔/复数四类</td><td>A21</td><td><strong>1</strong></td><td>02</td><td>仅一卷</td></tr><tr><td>运算符结合性</td><td>左结合、右结合（2**3**2=512）</td><td>B21</td><td><strong>1</strong></td><td>02</td><td>仅一卷</td></tr><tr><td>函数实参的含义与形式</td><td>常量/变量/表达式/函数调用/函数名</td><td>A22</td><td><strong>1</strong></td><td>05</td><td>仅一卷</td></tr><tr><td>def 与 lambda</td><td>两种函数定义保留字</td><td>B22</td><td><strong>1</strong></td><td>05</td><td>仅一卷</td></tr><tr><td>变量作用域：全局与局部</td><td>作用域与生命周期</td><td>A23</td><td><strong>1</strong></td><td>05</td><td>仅一卷</td></tr><tr><td>面向对象三大特性</td><td>封装/继承/多态</td><td>B23</td><td><strong>1</strong></td><td>08</td><td>仅一卷</td></tr><tr><td>实例方法与 self</td><td>self 代表实例本身</td><td>A24</td><td><strong>1</strong></td><td>08</td><td>仅一卷</td></tr></tbody></table><h3>3. 本板块的按章分布</h3><table class=""><thead><tr><th>章</th><th>章名</th><th>题量</th><th>占本板块</th><th>出现卷</th><th>涉及考点桶</th></tr></thead><tbody><tr><td>01</td><td>Python 概述</td><td>1</td><td>10%</td><td>B</td><td>程序的执行与翻译方式</td></tr><tr><td>02</td><td>基本数据类型、表达式和内置函数</td><td>2</td><td>20%</td><td>A、B</td><td>数值数据类型组成、运算符结合性</td></tr><tr><td>05</td><td>函数</td><td>3</td><td>30%</td><td>A、B</td><td>def 与 lambda、函数实参的含义与形式、变量作用域：全局与局部</td></tr><tr><td>08</td><td>Python 面向对象编程</td><td>2</td><td>20%</td><td>A、B</td><td>实例方法与 self、面向对象三大特性</td></tr><tr><td>09</td><td>科学计算与可视化</td><td>2</td><td>20%</td><td>A、B</td><td>numpy 数组与 shape</td></tr></tbody></table><h3>4. 逐卷「重复考点 vs 新增考点」</h3><table class=""><thead><tr><th>卷</th><th>本卷桶数</th><th>与另一卷重复的桶</th><th>本卷独有的桶</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>5</td><td><strong>1</strong>：numpy 数组与 shape</td><td>函数实参的含义与形式、变量作用域：全局与局部、实例方法与 self、数值数据类型组成</td></tr><tr><td><strong>B</strong></td><td>5</td><td><strong>1</strong>：numpy 数组与 shape</td><td>def 与 lambda、程序的执行与翻译方式、运算符结合性、面向对象三大特性</td></tr></tbody></table><h3>5. 本板块的复习策略</h3><div class="tip"><strong>简答怎么练</strong>：准备 9 张“要点卡”（实参 5 种形式、全局 vs 局部 2 点区别、self 2 个作用、OOP 三特性各一句、def vs lambda 3 点、结合性 2 种＋例子、三种翻译方式、数值类型 4 类、numpy shape）。<strong>重点押 numpy 与函数相关</strong>：numpy 已两卷重复，函数是简答第一大来源（3 题）。</div><h2>五、程序设计题板块考点分布（12 题）</h2><p class="tip">6 题 × 2 卷 ＝ 12 题。本板块共 <strong>7 个考点桶</strong>，其中 <strong>5 个两卷都考</strong>、2 个只在一卷出现。</p><h3>1. 这个板块的结论</h3><ul><li><strong>12 道编程题落在 7 个桶上，其中 5 个桶两卷都考、覆盖 10 题（83%）——这是全卷最可准备、也最值钱的板块</strong>。</li><li><strong>六类固定模板</strong>：① <span class="hl">循环枚举＋条件判断</span>（200 内能被 9 整除 / 四叶玫瑰数）② <span class="hl">累加累乘（含递归）</span>（阶乘和 / sub(n) 递归求和）③ <span class="hl">字符串遍历与替换</span>（数字转中文 / find_positions）④ <span class="hl">文件按行统计</span>（大写写文件 / 小写打印）⑤ <span class="hl">类与继承</span>（书籍体系 / 类设计）⑥ 列表切片移位（仅 B 卷）。</li><li><strong>两卷几乎逐题对应</strong>：A26↔B25（循环枚举）、A27↔B26（累加）、A28↔B27（字符串）、A30↔B29（文件）、A31↔B30（类）——<strong>只有 A29（倒序数）与 B28（列表移位）是各自独有</strong>。</li><li><strong>“文件按行统计”两卷都考，且只考同一个骨架</strong>：<code>with open(...) as f: for line in f:</code> + 逐字符判断 + 输出/写文件。这是性价比最高的模板。</li><li><strong>“类与继承”两卷都考</strong>：基类＋构造方法＋子类扩展＋信息输出方法，B 卷题干是图片。</li><li><strong>评分说明写得很松</strong>：「只要逻辑正确、结果满足题目要求，均可以得分」——<strong>不要求最优解，能跑对就给分</strong>；但「结果不满足要求要酌情扣分」，所以边界必须自测。</li><li><strong>与考纲题型的对应</strong>：考纲附录四类题型是“单项选择／简答／<b>简单设计题</b>／<b>综合设计题</b>”，题库统一记作“编程题”。从题目规模看，单函数小题≈简单设计题，整段程序/类设计≈综合设计题；<strong>题库未标分值，仅按规模推断</strong>。</li></ul><h3>2. 考点桶分布（一个桶一行，按出现卷数排）</h3><table class=""><thead><tr><th>考点桶</th><th>具体考法（挖点）</th><th>出现题号</th><th>卷数</th><th>章</th><th>判定</th></tr></thead><tbody><tr><td>循环枚举＋条件判断</td><td>200 以内能被 9 整除的最大整数；四叶玫瑰数（4 位自幂数）</td><td>A26、B25</td><td><strong>2</strong></td><td>03</td><td>两卷都考</td></tr><tr><td>累加/累乘（含阶乘）</td><td>0!+1!+…+n!；递归 sub(n)=1+2+…+n</td><td>A27、B26</td><td><strong>2</strong></td><td>03、05</td><td>两卷都考</td></tr><tr><td>字符串遍历与字符替换</td><td>日期字符串数字→中文数字；find_positions 返回所有起始索引</td><td>A28、B27</td><td><strong>2</strong></td><td>06</td><td>两卷都考</td></tr><tr><td>文件按行读取＋字符统计</td><td>统计大写字母写入 result.txt；统计每行小写字母数</td><td>A30、B29</td><td><strong>2</strong></td><td>07</td><td>两卷都考</td></tr><tr><td>类与继承体系设计</td><td>书籍基类＋小说/教材子类；类设计题（图片）</td><td>A31、B30</td><td><strong>2</strong></td><td>08</td><td>两卷都考</td></tr><tr><td>列表切片与元素移动</td><td>前 n 个元素移到末尾</td><td>B28</td><td><strong>1</strong></td><td>04</td><td>仅一卷</td></tr><tr><td>函数封装（数值处理）</td><td>求整数 n 的倒序数</td><td>A29</td><td><strong>1</strong></td><td>05</td><td>仅一卷</td></tr></tbody></table><h3>3. 本板块的按章分布</h3><table class=""><thead><tr><th>章</th><th>章名</th><th>题量</th><th>占本板块</th><th>出现卷</th><th>涉及考点桶</th></tr></thead><tbody><tr><td>03</td><td>程序控制结构</td><td>3</td><td>25%</td><td>A、B</td><td>循环枚举＋条件判断、累加/累乘（含阶乘）</td></tr><tr><td>04</td><td>组合数据类型</td><td>1</td><td>8%</td><td>B</td><td>列表切片与元素移动</td></tr><tr><td>05</td><td>函数</td><td>2</td><td>17%</td><td>A、B</td><td>函数封装（数值处理）、累加/累乘（含阶乘）</td></tr><tr><td>06</td><td>字符串和正则表达式</td><td>2</td><td>17%</td><td>A、B</td><td>字符串遍历与字符替换</td></tr><tr><td>07</td><td>文件</td><td>2</td><td>17%</td><td>A、B</td><td>文件按行读取＋字符统计</td></tr><tr><td>08</td><td>Python 面向对象编程</td><td>2</td><td>17%</td><td>A、B</td><td>类与继承体系设计</td></tr></tbody></table><h3>4. 逐卷「重复考点 vs 新增考点」</h3><table class=""><thead><tr><th>卷</th><th>本卷桶数</th><th>与另一卷重复的桶</th><th>本卷独有的桶</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>6</td><td><strong>5</strong>：字符串遍历与字符替换、循环枚举＋条件判断、文件按行读取＋字符统计、类与继承体系设计、累加/累乘（含阶乘）</td><td>函数封装（数值处理）</td></tr><tr><td><strong>B</strong></td><td>6</td><td><strong>5</strong>：字符串遍历与字符替换、循环枚举＋条件判断、文件按行读取＋字符统计、类与继承体系设计、累加/累乘（含阶乘）</td><td>列表切片与元素移动</td></tr></tbody></table><h3>5. 本板块的复习策略</h3><div class="tip"><strong>编程怎么练（按模板，不按题；约 4 小时）</strong>：每个模板手写 2 遍，写完必测边界。① 文件模板：<code>with open('data.txt', encoding='utf-8') as f:</code> 逐行、<code>line.isupper()</code> 或 <code>'A'&lt;=c&lt;='Z'</code> 判断、写入 <code>open('result.txt','w')</code>；② 类模板：<code>class 基类: __init__(self,...)</code> + 子类 <code>super().__init__()</code> + <code>def show(self)</code>；③ 递归模板：出口 <code>if n==1: return 1</code>；④ 循环枚举：<code>for i in range(...)</code> + 条件；⑤ 字符串：遍历＋映射字典＋<code>find</code> 循环（注意起点偏移，避免死循环）；⑥ 列表切片：<code>lst[n:]+lst[:n]</code>。</div><h2>六、题型 × 章节 交叉表（看“哪一章出什么题”）</h2><table class="matrix"><thead><tr><th>章</th><th>章名</th><th>单项</th><th>简答</th><th>程序</th><th>合计</th></tr></thead><tbody><tr><td>01</td><td>Python 概述</td><td><strong>9</strong></td><td><strong>1</strong></td><td>·</td><td>10</td></tr><tr><td>02</td><td>基本数据类型、表达式和内置函数</td><td><strong>19</strong></td><td><strong>2</strong></td><td>·</td><td>21</td></tr><tr><td>03</td><td>程序控制结构</td><td><strong>8</strong></td><td>·</td><td><strong>3</strong></td><td>11</td></tr><tr><td>04</td><td>组合数据类型</td><td><strong>2</strong></td><td>·</td><td><strong>1</strong></td><td>3</td></tr><tr><td>05</td><td>函数</td><td>·</td><td><strong>3</strong></td><td><strong>2</strong></td><td>5</td></tr><tr><td>06</td><td>字符串和正则表达式</td><td><strong>1</strong></td><td>·</td><td><strong>2</strong></td><td>3</td></tr><tr><td>07</td><td>文件</td><td>·</td><td>·</td><td><strong>2</strong></td><td>2</td></tr><tr><td>08</td><td>Python 面向对象编程</td><td>·</td><td><strong>2</strong></td><td><strong>2</strong></td><td>4</td></tr><tr><td>09</td><td>科学计算与可视化</td><td>·</td><td><strong>2</strong></td><td>·</td><td>2</td></tr></tbody></table><p>读法：某一章如果<strong>只有“单选”一列有数字</strong>，说明这章只需要认关键词；如果<strong>“综合”列有数字</strong>，说明这章必须能写整段过程。</p><h2>七、复习优先级</h2><table class=""><thead><tr><th>级别</th><th>板块 × 章节</th><th>依据</th><th>怎么练</th></tr></thead><tbody><tr><td>P0</td><td>编程 × 文件/类/递归/循环/字符串</td><td>12 题中 10 题落在两卷都考的 5 个桶上，重复率 83%。</td><td>5 个模板各手写 2 遍，测边界（n=0/1、空文件、找不到子串）。</td></tr><tr><td>P0</td><td>单选 × 第 2 章</td><td>19/39 题来自第 2 章，且多为“算出结果再选”。</td><td>表达式速算卡 + 每天 10 道手算。</td></tr><tr><td>P1</td><td>单选 × 第 1、3 章</td><td>第 1 章 9 题（记忆型）、第 3 章 8 题（循环/分支/流程图）。</td><td>五张记忆点 + 循环执行次数与 break/else 判定。</td></tr><tr><td>P1</td><td>简答 × 第 5、8、9 章</td><td>简答 10 题中有 7 题来自这三章（函数 3、OOP 2、numpy 2）。</td><td>9 张要点卡，重点背 numpy 与函数。</td></tr><tr><td>P2</td><td>单选 × 第 4、6 章</td><td>只有 3 题（字典/集合/len），但列表切片是编程基础。</td><td>掌握四类容器特性 + 切片语法。</td></tr><tr><td>P2</td><td>第 6 章正则、第 9 章 pandas/matplotlib</td><td>两卷 0 题，但考纲要求。</td><td>只求能读懂：re.findall/sub、Series/DataFrame、plot/show。</td></tr></tbody></table><div class="tip"><strong>总体节奏（约 10 小时）</strong>：① 5 个编程模板手写（4 小时，占分最重，重复率 83%）→ ② 第 2 章表达式速算（3 小时，单选一半的分）→ ③ 第 1 章记忆点 + 第 3 章循环分支（1.5 小时）→ ④ 简答 9 张要点卡（1.5 小时）→ ⑤ 盲区（异常处理、正则、pandas）快速过。</div><h2>八、盲区、反押题与可信度</h2><h3>1. 本批 0—1 题但考纲要求的点（不能删）</h3><ul><li><strong>第 3 章「异常处理」两卷 0 题</strong>：考纲明确要求 <code>try…except…else…finally</code> 与异常分类，真题一道没考——这是最可能被补考的点。</li><li><strong>第 6 章「正则表达式」两卷 0 题</strong>：考纲单列 6.3 整节（模式设计 + 常用函数），真题只考了字符串方法（len/find）。</li><li><strong>第 9 章「pandas / matplotlib」两卷 0 题</strong>：只考了 numpy 的两个函数（ones/randint），Series/DataFrame/绘图完全没考。</li><li><strong>第 7 章「数据维度与文件管理」0 题</strong>：只考了“按行读文件”，CSV/JSON、目录操作、一二维数据表示都没考。</li><li><strong>第 8 章「类方法/静态方法/特殊方法重载」0 题</strong>：只考了继承与 <code>self</code>、OOP 三特性。</li><li><strong>第 2 章「位运算符、身份运算符、成员测试运算符」0 题</strong>：考纲 2.2.5—2.2.7 三节，真题未涉及。</li><li><strong>结论</strong>：单卷/两卷 0 题 ≠ 不考。本课程考纲 9 章全部覆盖到了（每章至少有题），但<strong>上述 6 个知识点属“章内空白”</strong>，是需要回教材补的具体位置。</li></ul><h3>2. 数据与结论的边界</h3><ul><li><strong>只有 2 套卷</strong>：能看“重复”，看不出“周期”；编程题 5 个桶两卷都考，只能说明“高度稳定”，不等于每年必考同题。</li><li><strong>题库不是官方原卷</strong>：T2604 比 T2601 少 1 道单选（19 vs 20），<strong>疑为题库缺题</strong>，不能据此推断官方卷题量。</li><li><strong>未标分值</strong>：题型权重按题量推断；考纲只给能力层次比例（识记 20／领会 30／简单应用 30／综合应用 20）与难度比例（2:3:3:1）。</li><li><strong>题库解析有两处可疑</strong>：T2601 第 13 题 <code>len(" a t c ")</code> 解析把字符串当成 <code>"atc"</code>（忽略空格），与题干不符，考试以原题为准；T2601 第 11 题题干与选项均为图片、原答案标 B 但解析说“无对应正确输出选项”。</li><li><strong>图片题无法核对</strong>：T2601 第 11 题、T2604 第 16 题、T2604 第 30 题（类设计）的题干或答案都是图片，本机无图。</li></ul><h2>附、逐题索引（题号 → 章 → 考点桶，供核对与自测）</h2><p>做题时先遮住右侧两列，只看题号与题型，回忆“这一题考哪个桶、属于哪一章”，回忆不出来就回对应板块重看。</p><h3>A 卷　2026 年 1 月（广东）（31 题）</h3><table class=""><thead><tr><th>题号</th><th>题型</th><th>章</th><th>考点桶</th><th>具体考法</th></tr></thead><tbody><tr><td>1</td><td>单项选择题</td><td>01</td><td>语言层次与可执行性</td><td>机器语言可被计算机直接执行</td></tr><tr><td>2</td><td>单项选择题</td><td>01</td><td>Python 运行方式与语言特性</td><td>交互式＋程序文件两种运行方式</td></tr><tr><td>3</td><td>单项选择题</td><td>01</td><td>基本语法规则（续行/缩进/注释）</td><td>续行符 \</td></tr><tr><td>4</td><td>单项选择题</td><td>01</td><td>标识符与关键字</td><td>sum 是内置函数不是关键字</td></tr><tr><td>5</td><td>单项选择题</td><td>01</td><td>常用模块 math</td><td>math.floor 向下取整</td></tr><tr><td>6</td><td>单项选择题</td><td>02</td><td>数字表示与进制常量</td><td>0b/0o/0x 前缀，0o12f 非法</td></tr><tr><td>7</td><td>单项选择题</td><td>02</td><td>复数的属性与方法</td><td>.real 取实部</td></tr><tr><td>8</td><td>单项选择题</td><td>02</td><td>元组解包与多变量赋值</td><td>name,age='富田',19 同时赋值</td></tr><tr><td>9</td><td>单项选择题</td><td>02</td><td>类型转换 int() 与进制</td><td>int('1101',2)=13</td></tr><tr><td>10</td><td>单项选择题</td><td>02</td><td>内置函数与运算符组合</td><td>int(16**0.5)=4</td></tr><tr><td>11</td><td>单项选择题</td><td>02</td><td>字符串与输出语句（图片题）</td><td>⚠️ 题干为图片，需回原卷核对</td></tr><tr><td>12</td><td>单项选择题</td><td>02</td><td>input() 的返回类型</td><td>永远返回 str</td></tr><tr><td>13</td><td>单项选择题</td><td>06</td><td>len() 与字符串长度</td><td>len(" a t c ") 空格是否计入（⚠️ 题库解析与题干不一致）</td></tr><tr><td>14</td><td>单项选择题</td><td>02</td><td>算术运算符 / // % **</td><td>// 是整除</td></tr><tr><td>15</td><td>单项选择题</td><td>02</td><td>复合赋值与优先级</td><td>x*=3+5%2 → 4</td></tr><tr><td>16</td><td>单项选择题</td><td>03</td><td>while 循环执行次数</td><td>while k 从 10 到 1 共 10 次</td></tr><tr><td>17</td><td>单项选择题</td><td>03</td><td>break 与 continue</td><td>break 结束整个循环</td></tr><tr><td>18</td><td>单项选择题</td><td>03</td><td>循环 else 的执行条件</td><td>正常结束才执行，break 退出不执行</td></tr><tr><td>19</td><td>单项选择题</td><td>04</td><td>字典——唯一映射类型</td><td>键值对容器</td></tr><tr><td>20</td><td>单项选择题</td><td>04</td><td>集合的特性</td><td>无序且元素唯一</td></tr><tr><td>21</td><td>简答题</td><td>02</td><td>数值数据类型组成</td><td>整型/浮点/布尔/复数四类</td></tr><tr><td>22</td><td>简答题</td><td>05</td><td>函数实参的含义与形式</td><td>常量/变量/表达式/函数调用/函数名</td></tr><tr><td>23</td><td>简答题</td><td>05</td><td>变量作用域：全局与局部</td><td>作用域与生命周期</td></tr><tr><td>24</td><td>简答题</td><td>08</td><td>实例方法与 self</td><td>self 代表实例本身</td></tr><tr><td>25</td><td>简答题</td><td>09</td><td>numpy 数组与 shape</td><td>len(np.random.randint(1,100,10))=10</td></tr><tr><td>26</td><td>程序设计题</td><td>03</td><td>循环枚举＋条件判断</td><td>200 以内能被 9 整除的最大整数</td></tr><tr><td>27</td><td>程序设计题</td><td>03</td><td>累加/累乘（含阶乘）</td><td>0!+1!+…+n!</td></tr><tr><td>28</td><td>程序设计题</td><td>06</td><td>字符串遍历与字符替换</td><td>日期字符串数字→中文数字</td></tr><tr><td>29</td><td>程序设计题</td><td>05</td><td>函数封装（数值处理）</td><td>求整数 n 的倒序数</td></tr><tr><td>30</td><td>程序设计题</td><td>07</td><td>文件按行读取＋字符统计</td><td>统计大写字母写入 result.txt</td></tr><tr><td>31</td><td>程序设计题</td><td>08</td><td>类与继承体系设计</td><td>书籍基类＋小说/教材子类</td></tr></tbody></table><h3>B 卷　2026 年 4 月（广东）（30 题）</h3><table class=""><thead><tr><th>题号</th><th>题型</th><th>章</th><th>考点桶</th><th>具体考法</th></tr></thead><tbody><tr><td>1</td><td>单项选择题</td><td>01</td><td>Python 运行方式与语言特性</td><td>支持多范式、可与其他语言集成</td></tr><tr><td>2</td><td>单项选择题</td><td>01</td><td>语言层次与可执行性</td><td>机器/汇编/高级三类</td></tr><tr><td>3</td><td>单项选择题</td><td>01</td><td>标识符与关键字</td><td>合法变量名 sum2</td></tr><tr><td>4</td><td>单项选择题</td><td>01</td><td>模块与第三方包</td><td>需 pip 安装后使用</td></tr><tr><td>5</td><td>单项选择题</td><td>02</td><td>布尔值与真值判断</td><td>True / False 两个取值</td></tr><tr><td>6</td><td>单项选择题</td><td>02</td><td>input() 的返回类型</td><td>返回值是字符串</td></tr><tr><td>7</td><td>单项选择题</td><td>02</td><td>复合赋值与优先级</td><td>x*=y-6 → 12</td></tr><tr><td>8</td><td>单项选择题</td><td>02</td><td>类型转换 int() 与进制</td><td>int("103",8)=67</td></tr><tr><td>9</td><td>单项选择题</td><td>02</td><td>复数的属性与方法</td><td>abs(3+4j)=5.0 复数模</td></tr><tr><td>10</td><td>单项选择题</td><td>02</td><td>比较运算与短路求值</td><td>连续比较 13&lt;15&gt;0</td></tr><tr><td>11</td><td>单项选择题</td><td>02</td><td>比较运算与短路求值</td><td>and 短路返回 0</td></tr><tr><td>12</td><td>单项选择题</td><td>02</td><td>元组解包与多变量赋值</td><td>map(int,[...]) 解包</td></tr><tr><td>13</td><td>单项选择题</td><td>02</td><td>格式化输出 format</td><td>按位置索引占位</td></tr><tr><td>14</td><td>单项选择题</td><td>02</td><td>内置函数 eval</td><td>eval("2+4/5")=2.8</td></tr><tr><td>15</td><td>单项选择题</td><td>03</td><td>布尔值与真值判断</td><td>not E 等价于 E==0</td></tr><tr><td>16</td><td>单项选择题</td><td>03</td><td>布尔值与真值判断</td><td>非 0 为真，执行 print</td></tr><tr><td>17</td><td>单项选择题</td><td>03</td><td>选择结构 if-elif-else</td><td>互斥，只执行一个分支</td></tr><tr><td>18</td><td>单项选择题</td><td>03</td><td>流程图符号</td><td>菱形＝判断框</td></tr><tr><td>19</td><td>单项选择题</td><td>03</td><td>循环结构比较与嵌套</td><td>for 与 while 可互改，break 只跳一层</td></tr><tr><td>20</td><td>简答题</td><td>01</td><td>程序的执行与翻译方式</td><td>编译/解释/虚拟机三种</td></tr><tr><td>21</td><td>简答题</td><td>02</td><td>运算符结合性</td><td>左结合、右结合（2**3**2=512）</td></tr><tr><td>22</td><td>简答题</td><td>05</td><td>def 与 lambda</td><td>两种函数定义保留字</td></tr><tr><td>23</td><td>简答题</td><td>08</td><td>面向对象三大特性</td><td>封装/继承/多态</td></tr><tr><td>24</td><td>简答题</td><td>09</td><td>numpy 数组与 shape</td><td>np.ones((5,4)) 共 20 个元素</td></tr><tr><td>25</td><td>程序设计题</td><td>03</td><td>循环枚举＋条件判断</td><td>四叶玫瑰数（4 位自幂数）</td></tr><tr><td>26</td><td>程序设计题</td><td>05</td><td>累加/累乘（含阶乘）</td><td>递归 sub(n)=1+2+…+n</td></tr><tr><td>27</td><td>程序设计题</td><td>06</td><td>字符串遍历与字符替换</td><td>find_positions 返回所有起始索引</td></tr><tr><td>28</td><td>程序设计题</td><td>04</td><td>列表切片与元素移动</td><td>前 n 个元素移到末尾</td></tr><tr><td>29</td><td>程序设计题</td><td>07</td><td>文件按行读取＋字符统计</td><td>统计每行小写字母数</td></tr><tr><td>30</td><td>程序设计题</td><td>08</td><td>类与继承体系设计</td><td>类设计题（图片）</td></tr></tbody></table><hr><footer>08074 计算机高级程序设计 · 两卷 61 题 · 分板块统计 · 章目按官方考纲 · 生成于 2026-12-07</footer></main></body></html>
