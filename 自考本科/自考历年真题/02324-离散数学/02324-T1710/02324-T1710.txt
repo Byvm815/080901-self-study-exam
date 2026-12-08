@@ -1,0 +1,70 @@
+令P：他怕困难，q：他战胜困难，命题“他战胜困难是因为他不怕困难”的符号化形式为（）。（A）A.<img src="https://img.chen666.top/cnb/img/519/1609125462PsejbQ.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125462FSqIfQ.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125462zbgVAJ.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125462OAXYQH.jpg" /> 解析：“他不怕困难”是“他怕困难”的否定式，命题“他战胜困难是因为他不怕困难”化成基本结构为“因为他不怕困难，所以他战胜困难”，典型的蕴涵式。因此，符号化形式为 ，选A。
+
+令F(x)：x为苹果，H(x,y)：x与y完全相同，L(x,y):x=y，则命题“没有完全相同的苹果”的符号化形式为（）。（B）A.<img src="https://img.chen666.top/cnb/img/519/1609125463yDPsKG.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125464ZtKFQw.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125464zIaYpD.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125464rfmedW.jpg" /> 解析：本题命题“没有完全相同的苹果”中，没有指明个体域，因而采用全总个体域。其中“相同的苹果”需要任意两个苹果进行比较，即是“两个苹果”同时“非同一个苹果”且“完全相同”，符号化为“<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127663mzGbFK.jpg" /> ”；“没有”为否定词；则“没有完全相同的苹果”符号化为“<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127663QYSahN.jpg" /> ”，因此选B。
+
+一棵树有2个4度结点，3个3度结点，其余为树叶，则该树中树叶个数是（）。（C）A.7B.8C.9D.10 解析：根据无向树的定义，2个4度结点可以组成“艹”树状，3个3度节点可以通过“艹”6个结点中选择任意3个结点上分别悬挂2片树叶即可。这样树叶总个数为9。故选C。
+
+设集合A={a,b,c,d}，现有A上的二元关系R={＜a,b>,＜b,c>,＜c,b>,＜b,a>,}，则A是（）。（B）A.自反的B.对称的C.反对称的D.传递的 解析：二元关系R中典型满足<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127664jlriue.jpg" /> 即满足对称的关系的定义。故选B。
+
+下图中为欧拉图的是（）。（C）A.<img src="https://img.chen666.top/cnb/img/519/1609125465xiFuWw.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125465eXQRHO.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125466GzwdVx.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125466uEbCGe.jpg" /> 解析：根据欧拉图的定义，具有欧拉回路的图为欧拉图，其充分必要条件是连通的且不含有奇度顶点。而ABD三个选项中均有奇度顶点，故选C。
+
+下列谓词公式中，不是前束范式的为（）。（D）A.<img src="https://img.chen666.top/cnb/img/519/1609125467WkhMFj.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125467VOixIN.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125467tibLuk.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125468AlnmpN.jpg" /> 解析：根据一阶逻辑前束范式的定义，所有约束量词只能在公式最前面，后面公式不能出现量词，排除选项ABC，故选D。
+
+表示集合之间关系的图是（）。（A）A.文氏图B.哈斯图C.欧拉图D.树 解析：根据集合代数理论，表示集合之间关系与运算的图为文氏图，故选A。
+
+无向完全图 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124523HdWQYN.jpg" />的边的条数为（）。（B）A.10B.15C.20D.30 解析：根据无向完全图的定义，可以6结点中每一个都与其余5个相邻接，其边数计算公式为n(n-1)/2，带入n=6，则为15，故选B。
+
+设T是n阶树(n≥2)，则T不具有的性质是（）。（B）A.连通图B.哈密顿图C.有n－1条边D.至少有两片树叶 解析：根据树的定义及等价命题，n阶树一定是连通的，且有n-1条边，至少有两片树叶，但不会有回路，因此不是哈密顿图（具有哈密顿回路的图），故选B。
+
+设R、S均为集合A上的二元关系，下面命题正确的是（）。（A）A.若R与S是自反的，则<img src="https://img.chen666.top/cnb/img/519/1609125469LENfxQ.jpg" /> 也是自反的B.若R与S是反自反的，则 <img src="https://img.chen666.top/cnb/img/519/1609125469wPFsUL.jpg" />也是反自反的C.若R与S是对称的，则<img src="https://img.chen666.top/cnb/img/519/1609125469VCrEvF.jpg" /> 也是对称的D.若R与S是传递的，则<img src="https://img.chen666.top/cnb/img/519/1609125469SZsmYK.jpg" /> 也是传递的 解析：根据二元关系的运算规律，两个二元关系的右复合只有自反性保持不变，故选A。
+
+以下关于图的矩阵的描述，正确的是（）。（C）A.邻接矩阵即关系矩阵B.可达矩阵是针对无向图的C.无向图有邻接矩阵D.可达矩阵是针对有向图的 解析：根据图的矩阵的描述理论，邻接矩阵与关系矩阵是不同的，无向图与有向图都有关系矩阵，邻接矩阵仅应用于有向图，故选C。
+
+一个6阶连通图的边数至少为（）。（B）A.4B.5C.6D.7 解析：根据连通图的概念，必须存在6个顶点至少经过一次的通路，最简单的通路就是6个点用5条线连接而没有圈的情况，故选B。
+
+下列关于反函数的命题，正确的是（）。（D）A.单射函数有反函数B.任意函数均有反函数C.满射函数有反函数D.双射函数有反函数 解析：根据反函数的定义，双射函数有反函数，双射函数的反函数也是双射函数，故选D。
+
+一个6阶图，其各结点度数之和不可能为（）。（C）A.10B.12C.15D.20 解析：根据欧拉握手定理，无向图的各结点度数之和等于边数的2倍，因此总度数不会是奇数，故选C。
+
+在整数集合Z上定义*运算如下：a、b∈Z，a*b=a+b－10，则代数系统＜Z,*>是（）。（D）A.格B.环C.域D.群 解析：根据运算规律a*b=a+b－10，可以看到具有单位元：由a*e=a推出e=10，同时具有逆元：由a*a<sup>-1</sup>=e推出a<sup>-1</sup>=20-a，既有单位元又有逆元，恰为群的定义，故选D。
+
+设Σ={a,b}是字母表，Σ*表示由Σ上的字符构成的有限长度的串的集合（包含长度为0的串，即空串在内），A={a,b,aa,bb,aaa,bbb}，B={ω∣ω∈Σ*∧│ω│≥2}，C={ω∣ω∈Σ*∧│ω│≤2}，则A－(B∩C) =________。 答：{a,b,aaa,bbb}
+
+在整数域中，命题公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124523RaDlAG.jpg" /> 的真值为________，命题公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124524moWDwh.jpg" /> 的真值为________。 答：T，F
+
+设A为非空有限集合，P(A)为A的幂集，∪为集合的并运算，群＜P(A)，∪>中，单位元是________，零元是________。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127665vaqFxL.jpg" /> ，A
+
+一个手镯等距离地镶嵌着5颗彩珠，每颗彩珠可以从红、白、蓝、绿、黄5种颜色中挑选。如果要求手镯上的彩珠颜色都不相同，则可以构成________种不同颜色彩珠分布的手镯。 答：120
+
+某连通平面图有6个顶点，其平面表示中共有8个面，则其边有________条。 答：12
+
+设有集合A={a,b,c,d}上的二元关系R={＜a,b>,＜b,a>,＜c,c>,＜d,d>}，则R2=______，R3=______。 答：{＜a,a>,＜b,b>,＜c,c>,＜d,d>} ，{＜a,b>,＜b,a>,＜c,c>,＜d,d>}
+
+为了从无向完全图K6中得到其生成树，至少需要删除_______条边 答：10
+
+设有集合A={a,b,c}上的二元关系<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124524LliNIr.jpg" />则R1的自反闭包r(R1)=_______，R1的对称闭包s(R1)=_______。 答：{＜a,b>,＜a,c>,＜c,b>,＜a,a>,＜b,b>,＜c,c>}，{＜a,b>,＜a,c>,＜c,b>,＜b,a>,＜c,a>,＜b,c>}
+
+一个无向图有21条边，有3个4度结点，其余结点均为3度，则其结点共有________个。 答：13
+
+设集合A={1,2,3}，集合B={a,b,c,d,e}，则│A&times;B│=________，而│P(A)&times;B│=________。 答：15，40
+
+用列真值表的方法说明下列逻辑等价式成立 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124525NQJGWx.jpg" /> 答：解：分别列出两个命题公式的真值表如下：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127666DHKTrN.jpg" />
+
+用等值演算法推导命题公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124526ljfxYQ.jpg" /> 的主析取范式。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127666FmPYTd.jpg" />
+
+设解释Ⅰ为：个体域D={a,b}，F(x)与G(x)为2个一元谓词，且F(a)=0，F(b)=1，G(a)=1，G(b)=0。在Ⅰ下，求命题公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124527hwFaLK.jpg" /> 的真值。 答：解：在解释I下<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127667yqhWUV.jpg" />
+
+设集合S={1,2,3}，题29图为S上的二元关系R的关系图 <img style="max-width:100%;" data-cke-saved-src="https://img.chen666.top/cnb/img/519/1609124528bXZyuI.jpg" src="https://img.chen666.top/cnb/img/519/1609124528bXZyuI.jpg"> <br>（1）写出R的集合表达式；<br>（2）写出R的关系矩阵。 答：（1）由题29图二元关系R的关系图可得，R={〈1，1〉，〈2，2〉，〈3，3〉，〈1，2〉，〈2，1〉，〈2，3〉，〈3，1〉}<br>（2）R的关系矩阵为 <img style="max-width:100%;" data-cke-saved-src="https://img.chen666.top/cnb/img/519/1609127668JGFNdv.jpg" src="https://img.chen666.top/cnb/img/519/1609127668JGFNdv.jpg">
+
+求下述集合等式成立的充要条件，并证明结论<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124530owfxUV.jpg" />。 答：（1） 成立的充要条件是 。（2）现在证明以上结论.证明：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127669fqZxuI.jpg" />
+
+设n阶无向简单图G=＜V,E>，其中边数满足：│E│>(n－1)(n－2)/2，证明G是连通图。 答：证明：假设G不是连通图，不妨设G有两个连通分支G1＜V1,E1>和G2＜V2,E2>，且│V1│=n1，│V2│=n2，易见n1+n2=n，由于n1≥1，n2≥1，所以n1*n2-( n1+n2)+1≥0 （*）而│E1│≤n1(n1-1)/2, │E2│≤n2(n2-1)/2，从而│E│=│E1│+│E2│≤n1(n1-1)/2+ n2(n2-1)/2由式（*）可得，n1(n1-1)/2+ n2(n2-1)/2≤[(n1+n2)2-3(n1+n2)+2]/2=(n-1)(n-2)/2，即│E│≤(n－1)(n－2)/2这与题设条件│E│>(n－1)(n－2)/2矛盾，故G 是连通图。
+
+证明下列谓词公式为永真式：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124531hMvIaQ.jpg" />。 答：证明：利用谓词等值式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127670XnYAOD.jpg" /> ，可得<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127670TgsUzC.jpg" />易见，这是一个永真式。所以， <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127670vbTxgG.jpg" />为永真式。
+
+设a、b、c均为奇数，证明一元二次方程ax2+bx+c=0无有理数根。 答：证明：设ax<sup>2</sup>+bx+c=0有有理数根，不失一般性，设根为p/q，这里p，q均为整数，且q≠0，并且p，q不能同时为偶数，于是a(p/q)<sup>2</sup>+b(p/q)+c=0 ap<sup>2</sup>+bpq+cq<sup>2</sup>=0p，q的奇偶性有四种情况，而a、b、c均为奇数，于是可得下表：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127671AuMEUc.jpg" />由此可见，ap<sup>2</sup>+bpq+cq<sup>2</sup>均为奇数，ap<sup>2</sup>+bpq+cq<sup>2</sup>=0不成立。所以，一元二次方程ax<sup>2</sup>+bx+c=0无有理数根。
+
+无向树T有8片树叶，2个3度分支点，其余的分支点都是4度，求T的阶数，并画出全部非同构的这种树。 答：解：设4度结点有x个，由握手定理可得2(8+2+x-1)=5*1+3*2+4x解方程得x=2，即T为12阶，全部的非同构树共有6棵，如下所示：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127672YOywGl.jpg" />
+
+设＜A,∣>为偏序关系，其中∣为整除关系，即ab当且仅当a整除b。已知A={1,2,3,5,6,15,30}，画出这个偏序关系的哈斯图，并判断其是否为格。 答：解：根据各元素的关系，可以画出哈斯图如下：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127673BeRDAi.jpg" />从图上可见，任意两个元素都有上确界和下确界存在，故为格。
+

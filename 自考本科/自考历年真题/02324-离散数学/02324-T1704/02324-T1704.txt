@@ -1,0 +1,70 @@
+下列命题公式为重言式的是（D）A.(P→Q)∧Q∧RB.(P→&not;P)→&not;QC.&not;(Q→R)∧RD.((P→Q)∧(Q→R))→(P→R) 解析：在各种赋值下均为真的命题公式为重言式，或者称为永真式。可以通过列出每个选项的真值表来进行判断。也可以用否定法来判断，对A选项，只要Q与R有一个为假，命题即是假，排除A；对B选项，P为假，Q为真，命题即为假，排除B；对C选项，R为假时，命题即为假，排除C；所以选D。
+
+命题公式A中含n个命题变项，A为矛盾式的条件是A的主合取范式含（A）A.2<sup>n</sup>个极大项B.1个极大项C.2<sup>n</sup>个极小项D.1个极小项 解析：矛盾式没有成真赋值。每个极大项有一种成假赋值组合，因为命题公式A中含n个命题变项，当其主合取范式恰好拥有2<sup>n</sup>个极大项时，恰好穷尽了所有赋值组合，即对A来说，所有赋值组合都是成假的，A即是矛盾式。
+
+下列关于整数集合上的整除关系描述不正确的是（A）A.对称的B.自反的C.反对称的D.传递的 解析：本题选项都有误，因为整数集合上的整除关系既不是对称的也不是反对称的，比如-1/1，1/(-1)，但是-1不等于1。
+
+设F(x)：x是在美国的留学生，G(y):y是亚洲人。命题“并不是所有在美国的留学生都是亚洲人”可符号化为（A）A.&not;∀x(F(x)→G(x))B.&not;∀x(F(x)∧G(x))C.&not;∃x(F(x)→G(x))D.&not;∃x(F<sub>(x) </sub>→∀yG(y)) 解析：先把“所有在美国的留学生都是亚洲人”符号化为∀x(F(x)→G(x))，然后再否定即可。
+
+关于笛卡尔积，下列陈述不正确的是（C）A.&times;(B∪C) = (A&times;B)∪(A&times;C)B.&times;(B∩C) = (A&times;B)∩(A&times;C)C.P(A) &times;P(A) = P(A&times;A)D.(A∪B) &times;C= (A&times;C) ∪ (B&times;C) 解析：A、B、D选项为笛卡尔积的分配律。C选项与笛卡儿积无关。
+
+设A-B = A,则有（A）A.∩B=<img src="https://img.chen666.top/cnb/img/519/1609125470djnYaI.jpg" />B.β=AC.⊆AD.⊆B 解析：A-B表示元素x在A中同时在B中，但是运算之后还是A，说明B没有起到限制作用，即A与B没有交集。
+
+对任意集合A、B关于其幂集的下列叙述不正确的是（D）A.|P(A)|=2<sup>|A|</sup>B.|P(B)|=2<sup>|B|</sup>C.P(A)∩P(B)=P(A∩B)D.P(A)∪P(B)=P(A∪B) 解析：A、B都是集合的幂集元素个数的计算公式。集合幂集的交集等于交集的幂集，所以C正确。D不正确，可以验证如下。设 A=｛1｝，B=｛2，3｝，则 A 的幂集是｛Φ，｛1｝｝，B 的幂集是｛Φ，｛2｝，｛3｝，｛2，3｝｝，它们的并集为 ｛Φ，｛1｝，｛2｝，｛3｝，｛2，3｝｝。A 与 B 的并集为｛1，2，3｝，它的幂集为｛Φ，｛1｝，｛2｝，｛3｝，｛1，2｝，｛1，3｝，｛2，3｝，｛1，2，3｝｝。明显两者不相等。
+
+下列一阶逻辑等效变换不正确的是（C）A.<img src="https://img.chen666.top/cnb/img/519/1609125472hBwHJn.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125472akyeRX.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125473DdzMyP.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125473drFCJL.jpg" /> 解析：A、B、D为量词辖域收缩与扩张等值式，C的正确形式应该为∀x(A(x)→B)⇔∃xA(x)→B。
+
+在整数集Z上，下列定义的运算*能构成一个群的是（A）A.a*b=a+b-2B.a*b=a-bC.a*b=min⁡{a,b}D.a*b=ab 解析：群的定义要求，必须存在单位元，同时每个元素都有逆元。A选项存在单位元为2，a逆元为4-a。其他选项都不满足。
+
+设<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124531kXdMbo.jpg" /> 都是双射函数，则下列性质不正确的是（A）A.<img src="https://img.chen666.top/cnb/img/519/1609125474YHkLBV.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125474kFydqg.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125474EtLnAp.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125475WELyog.jpg" /> 解析：A选项考核函数复合原理：两个双射函数复合的反函数等于反函数反向复合，因此应为<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127673cZTsnA.jpg" />.其他选项都是反函数基本运算。
+
+下列的度数列，可以简单图化的是（D）A.5,5,4,4,2,1B.5,4,3,2,2C.3,3,3,1D.4,4,3,3,2,2 解析：可图化的度数列需要满足模除2为0，即能够整除2，故排除A。B选项最大度为5，不满足最大度小于阶数n-1的要求，C不能构成简单图。因此只能选D。
+
+一颗无向树有5片树叶，有3个2度结点，其余都是3度结点，那么这颗树的结点数是（B）A.10B.11C.12D.13 解析：根据无向树的定义， 3个2度结点可以写成三点连一线， 组成小树A，5片叶子再与A相连则需要3个3度点，这样需要11点即可完成。
+
+设R1，R2是A上的两个二元关系，则下列描述不正确的是（C）A.<img src="https://img.chen666.top/cnb/img/519/1609125476gClYAd.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125476wrJsUZ.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125476sAXISd.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125477yRKMXV.jpg" /> 解析：根据二元关系闭包的运算性质可得C为错误。
+
+下列关于欧拉图的描述正确的是（D）A.完全图都是欧拉图B.K<sub>6</sub>是欧拉图C.K<sub>4</sub>是欧拉图D.K<sub>5</sub>是欧拉图 解析：根据欧拉图判断方法即得K<sub>5</sub>是欧拉图，欧拉图需要每个结点度数都为偶数。
+
+设X ={1,2,3,6}，D是X上的整除运算，下列关于代数系统＜X，D>的描述正确的是（A）A.格B.半群C.群D.二元关系 解析：格首先需要具有偏序关系，在X上的整除只能是偏序。
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124532sFQewn.jpg" /> 答：{〈1，2〉，〈3，1〉，〈2，1〉}，{〈4，5〉，〈5，4〉，〈2，5〉}
+
+命题公式(p→(Q∧R))的成真指派为_____________，成假指派为_______________。 答：000，001，010，011，111；100，101，110
+
+公式 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124533NuhdBe.jpg" />的约束变元为___________，自由变元为________________。 答：x，z；y
+
+集合A={1，2，3}上的划分共有___________种,其中划分S={{1},{2，3}}中有序对的个数为______________。 答：5；5
+
+完全图K4是平面图，其面数r为__________，记节点数为n,边数为m，则n-m+r=______________________。 答：4；2
+
+实数集R中的运算*定义如下: a*b=a+b-5ab，则*运算的单位元为________________，*运算的零元为________________。 答：0；1/5
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124534UOJiTR.jpg" /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124535ZzUVlA.jpg" />中，1的阶为____________，9阶为____________。 答：10；10
+
+一个简单无向连通图，有n个结点，m条边，则边数m的最大值为____________，边数m的最小值为____________。 答：n(n-1)/2；n-1
+
+下题24图的格中， b的补元是____________， c的补元是___________。 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124535AQtUZe.jpg" /> 答：a，c，d； b，d
+
+一颗n阶(n＞2)无向树T， 其最大度数 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124537qulske.jpg" />的最小值为____________， 的最大值为____________。 答：2；n-1
+
+1000以内既不能被5或6整除，也不能被8整除的正整数有多少个。 答：【解】S={x|x∈Z∧1≤x≤1000}A={x|x∈Z∧x可被5整除}B={x|x∈Z∧x可被6整除}C={x|x∈Z∧x可被8整除} (2分)易得|A|=200（1000/5=200），|B|=166（1000/6=166.666…），|C|=125(1000/8=125)，且|A∩B|=33，|C∩B|=41，|C∩A|=25，|C∩B∩A |=8 (2分)则根据文氏图可得，不能被5、6和8整除的数有1000-[|A| +|B| +|C| -|A∩B| -|C∩B| -|C∩A| +|C∩B∩A | ]=1000-(200+166+125-33-41-25+8）=1000-400=600个 (2分)
+
+构造命题P→（P∨Q∨R）公式的真值表。 答：解：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127674BAKUWT.jpg" />
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124537dYktEy.jpg" /> 答：解：(1)关系图:<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127675TxKuFR.jpg" />(2) 关系矩阵为<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127675fFsqWO.jpg" />（3）R具有反自反性和反对称性，但是不具有自反性和对称性。
+
+求公式(P→Q) Λ(Q→R)的主析取范式和主合取范式。 答：解：（1）主析取范式（3分）<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127676FAtUPR.jpg" />（2）主合取范式（3分）由主析取范式和主合取范式之间的关系可得<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127676QpMbvh.jpg" />
+
+下面是某偏序集〈A，R〉的哈斯图写出集合A和偏序关系R的表达式。 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124540AWtxgZ.jpg" /> 答：解：（1）由图得出A=｛1，2，3，4，5｝（2）根据偏序关系的自反性、反对称性和传递性，可以得出R=｛＜1，3>，＜3，5>，＜1，5>,＜2，4>，＜4，5>,＜2，5>，＜1，1>，＜2，2>，＜3，3>，＜4，4>，＜5，5>｝=｛＜1，3>，＜3，5>，＜1，5>,＜2，4>，＜4，5>,＜2，5>｝∪IA
+
+设<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124541HXzsfr.jpg" />证明G关于矩阵乘法构成一个群。 答：证明：（1） 对矩阵乘法来说，任意矩阵<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127677vrWKaS.jpg" /> ，因此<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127677gjCbtX.jpg" /> 为单位元e。 （2分）（2） 剩下三个矩阵分别记作b，c，d，利用矩阵乘法可以验证bb=cc=dd=e，bd=db=c，cd=dc=b，bc=cb=d，可见G对矩阵乘法是封闭的。 （2分）（3）由bb=cc=dd=e可得b，c，d有逆元，其逆元都是本身。（2分）综合（1）（2）（3），得G关于矩阵乘法满足群定义，构成一个群。（1分）
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124542bZnPgC.jpg" /> 答：证明：（1）因为对∀x，y∈R，f（〈x，y〉）=〈（x+y）/2，（x-y）/2〉，设有存在〈x1，y1〉也使得f（〈x1，y1〉）=〈（x+y）/2，（x-y）/2〉，而根据f计算公式f（〈x1，y1〉）=〈（x1+y1）/2，（x1-y1）/2〉 f（〈x，y〉），则有方程组：（x+y）/2=（x1+y1）/2，（x-y）/2=（x1-y1）/2可解得，x1=x，y1=y。可见每个象具有唯一的原象，f为单射。 （3分）（2）对于R&times;R上的任意〈a，b〉，可设f（〈x，y〉）=〈a，b〉，由定义f（〈x，y〉）=〈（x+y）/2，（x-y）/2〉有方程组：（x+y）/2=a ，（x-y）/2=b可解得，x=a+b，y=a-b。根据实数的封闭性，a+b∈R，a-b∈R。即可见，值域中每个元素都有原象，f为满射。（3分）综合（1）、（2）得出，f是一个双射函数。 （1分）
+
+设图G有n个结点，n + 1条边。证明：图G中至少有一个结点度数≥ 3。 答：证明：由于图G有n+1条，故G的n个结点度数之和为2（n+1）条。2（n+1）/n=2+2/n，所以G中至少有一个结点的度数不小于3。由此可见，图G中至少有一个结点度数≥3。(基本正确5分，完整7分)
+
+有向图D如图所示。 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124543FbnguQ.jpg" /> 求2到5的长度为2的通路数； 求5到5的长度为4的回路数； 求D中长度为4的通路数； 求D中长度为4的回路数。 答：解：有向图D的邻接矩阵如下<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127678Ngaoce.jpg" /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127678HhPozk.jpg" />于是，（1）由M<sup>2</sup>得到：2到5的长度为2的通路数为2；（2）由M<sup>4</sup>得到：5到5的长度为4的通路数为0；（3）由M<sup>4</sup>得到：长度为4的通路数为32；（4）由M<sup>4</sup>得到：长度为4的回路数为0。
+
+今有a,b,c,d,e,f共6人，已知下列事实: a会讲德语、英语、法语和汉语; b会讲德语、朝鲜 语和意大利语;c会讲俄语、意大利语、西班牙语和葡萄牙语; d会讲俄语、日语和法语,e会讲葡萄牙语、日语和英语; f会讲汉语、朝鲜语和西班牙语。试问这6个人应如何排座位，才能使每个人和他身边的人用同语言交谈?列出所有可能的排座方案。 答：解：利用图论来解决，以每个人为结点V，边为E={〈u，v〉|u，v∈V且u和v有共同语言}，可以画出图G如下图所示。<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127679JDXTrh.jpg" />该图为哈密顿图，存在以下4个哈密顿回路：aedcfba，aedcbfa， adecfba， adecbfa。将此6人按照上述次序围桌排座，就使得每个人都能与两侧的人用同种语言交流。
+

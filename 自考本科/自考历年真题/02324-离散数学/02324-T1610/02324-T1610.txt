@@ -1,0 +1,70 @@
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124545cIpVny.jpg" />（C）A.<img src="https://img.chen666.top/cnb/img/519/1609125478smVqtx.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125478JXKAgF.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125479pPtYab.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125479kTWwmq.jpg" /> 解析：给定一个谓词公式A，其中有一部分公式形如<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127680SPOjlt.jpg" />，则称它为A的x约束部分，称B(x)为相应量词的作用域或辖域。
+
+设无向树T有3个度数为4的结点，其余结点都为树叶，则T的结点数为（B）A.10B.11C.13D.12 解析：设无向树T的结点个数为x，则其树叶数为x-3。由握手定理及树的性质得方程：3&times;4+（x-3）=2e=2(x-1)，解得x=11.
+
+设集合A有3个元素，则A中的划分有（C）A.6个B.9个C.5个D.3个 解析：3个元素的集合可能产生的所有划分有如下几种情况：（1）划分块数为1的划分数有1个；（2）划分块数为2的划分数有3个；（3）划分块数为3的划分数有1个。所以共有5种不同的划分。
+
+下列关系不可能是相容关系的是（B）A.恒等关系B.拟序关系C.等价关系D.全域关系 解析：满足自反性和对称性的关系称为相容关系。恒等关系、全域关系、等价关系均满足自反性、对称性和传递性。满足反自反和传递性的关系称为拟序关系。所以，拟序关系可能是相容关系。
+
+设论域为整数集，下列命题中真值为假的是（C）A.<img src="https://img.chen666.top/cnb/img/519/1609125480dCkIPM.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125480uAlZHm.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125480cixOGF.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125481BSQHCN.jpg" /> 解析：选项A、D中，令x=0,y=0,则x+y=0，所以A为真，D也为真。选项B中令y=-x，则B为真。故真值为假的是C。
+
+4个结点的非同构的无向树的数目是（B）A.5B.2C.4D.3 解析：根据无向树的性质，4个结点的无向树有3条边。4个结点构成的无向树中的树叶数（即度数为1的结点）可能有2个或3个两种情形。故其非同构的无向树的数目只能是2个。
+
+下列命题公式是永真式的为（B）A.<img src="https://img.chen666.top/cnb/img/519/1609125482Hmdpcl.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125482HJpBTh.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125482fDIZiK.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125481elqsFK.jpg" /> 解析：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127681rZtVjA.jpg" />
+
+下列语句是原子命题的为（D）A.x +y>xyB.请给我来点掌声吧C.小明既爱唱歌又爱跳舞D.火星上有生物 解析：不能再分解成更简单的命题，称为原子命题。A中含有项，不是谓词逻辑中的原子命题；B不是命题；C是复合命题； D是命题逻辑中的原子命题。
+
+设Z为整数集合，则下列集合关于数的加法运算不能构成独异点的是（C）A.<img src="https://img.chen666.top/cnb/img/519/1609125483LOixbP.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125483lqDKWP.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125484XZVTOY.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125484lSMFAv.jpg" /> 解析：独异点是满足封闭、可结合、有幺元的代数系统。由于C中无幺元，故C不是独异点。
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124545PMQahT.jpg" />则既是S的元素又是S的子集的为（B）A.<img src="https://img.chen666.top/cnb/img/519/1609125484FnGYdR.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125485GsjCna.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125485cdMCaj.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125485pCMGJx.jpg" /> 解析：A中的{1}只是S的元素，而不是子集；C中的{Ф}既不是S的元素，也不是其子集；D中的{1,2}只是S的元素。
+
+设p：他怕困难；q:他获得成功。命题“除非他不怕困难，否则他不会获得成功”可符号化为（D）A.<img src="https://img.chen666.top/cnb/img/519/1609125487tNoiaO.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125486GXUvbB.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125486wmAthp.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125486pRLgaS.jpg" /> 解析：原命题可翻译为“如果他获得成功，则他一定不怕困难”。
+
+在整数集Z上，下列运算满足结合律的是（D）A.<img src="https://img.chen666.top/cnb/img/519/1609125487zrbxkj.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125488VZuPvB.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125488lKavUD.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125488AQBbVO.jpg" /> 解析：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127681JQFdiI.jpg" />
+
+下列图对应的格是有补格的为（D）A.<img src="https://img.chen666.top/cnb/img/519/1609125489YFZJRN.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125489zVgHjW.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125490jswnxQ.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125491pNewXB.jpg" /> 解析：设＜L,∧,∨,0,1>是有界格, a∈L, 若存在 b∈L 使得a∧b = 0 和 a∨b =1成立, 则称 b 是 a 的补元。4个选项均为有界格，1为全上界，0为全下界。但A中，b、c均没有补元。B中b没有补元。C中d没有补元。D中a、b互为补元；c、d互为补元，所以D是有补格。
+
+设G为连通的无向简单图。若G恰有2个奇度结点，则G一定具有（A）A.欧拉通路B.哈密尔顿通路C.欧拉回路D.哈密尔顿回路 解析：图中行遍所有顶点且恰好经过每条边一次的通路称为欧拉通路。无向图G 是半欧拉图（即有欧拉通路）当且仅当G 连通且恰有两个奇度顶点。
+
+设F（x）：x是火车；G（y）：y是汽车；H（x，y）：x比y快；则下列语句可以表示成公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124546ZTJGkS.jpg" />的是（D）A.每列火车郡比某些汽车快B.每列火车都比所有汽车快C.某些火车比某些汽车快D.某些火车比所有汽车快 解析：存在量词表示“存在一个（些）”、“某些”。
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124547KpkRwA.jpg" /> 答：{＜4,2>}
+
+设G是一个有11个顶点的简单无向图。如果G恰有一个回路，则G的边数最大是 ______________ 答：11
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124553LKEWiw.jpg" /> 答：{1,3,4}，{a,c,d}
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124556SkGgFe.jpg" /> 答：M<sub>100</sub>
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124557xJthag.jpg" /> 答：{＜a,b>,＜b,a>,＜b,c>,＜c,b>}；{＜a,b>,＜b,c>,＜a,c>}
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124558aEtTNs.jpg" /> 答：{1,4}, {1,4,a,c}
+
+若连通平面图G有8条边，3个面，则G有___________个结点。 答：7
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124559frOqTH.jpg" /> 答：2,16
+
+设论域是全体人类，F（x）：x能呼吸，要求只能使用存在量词，命题“所有人都能呼吸”可符号化为___________________。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127682dHIcLs.jpg" />
+
+含有n个命题变元的命题公式，共有_________________组指派 答：2<sup>n</sup>
+
+构造命题公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124560nkNCBT.jpg" /> 的真值表。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127683qweJNL.jpg" />
+
+利用等值演算法求命题公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124560gYehGX.jpg" /> 的主析取范式。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127684AKkuRG.jpg" />
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124561PQyzrx.jpg" /> 答：（1）R的哈斯图为：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127685aeBovy.jpg" />（2）B的极大元{a,b}、{a,c}；极小元是{a}；上界是{a,b,c}；下界是{a}、Ф
+
+设图G如题29图所示。（1）写出图G的邻接矩阵；（2）G中长度为4的通路有几条？（3）上问中有几条回路 ？ <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124562GdOZDn.jpg" /> 答：（1）<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127686tyALNT.jpg" />（2）G中长度为4的通路有15条。（3）G中长度为4的回路有3条。
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124563JMSkXu.jpg" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127687gOWsSa.jpg" />
+
+设无向图G有7个顶点，每个顶点的度数不是4就是5。证明：G中至少有5个度数为4的顶点或至少有4个度数为5的顶点。 答：设图G中度数为4的顶点有x个，则度数为5的顶点有7-x个。又设图G的边数为e。由握手定理，得方程：4x+5(7-x)=2e即35-x=2ex=35-2e由此可见，x必为1到7之间的奇数。下表列出了所有的可能。<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127689fkHEYb.jpg" />由表可以看出，G中至少有5个度数为4的顶点或至少有4个度数为5的顶点。
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124623DkdpMW.jpg" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127690kfjyzv.jpg" />
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124623ZgJhrN.jpg" /> 证明：H关于矩阵乘法构成一个群。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127692BhOSar.jpg" />
+
+今有a、b、c、d、e、f、g共7个球类运动爱好者，已知下列事实：a喜欢篮球运动；b喜欢篮球运动和足球运动；c喜欢篮球、排球和乒乓球运动；d喜欢网球和足球运动；e喜欢羽毛球和排球运动；f喜欢棒球、网球和乒乓球运动；g喜欢棒球和羽毛球运动。试问：这7个人应如何围圆桌排座位，才能使每个人和他身边的人有共同球类爱好话题。须写出所有可能方案。 答：如果两个人爱好同一种球类，则用无向边连接它们，得到图34-1为按题意构造的关系图。<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127693PZiHnU.jpg" />求该图所有的哈密顿回路，即为所求得的方案。如图34-2所示。<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127693ocHZXW.jpg" />
+
+符号化下列命题，并构造推理证明。任何人如果他是素食者，他就不喜欢吃肉；每一个人或者喜欢吃肉或者喜欢吃蔬菜；有的人不爱吃蔬菜。因而不是所有的人都是素食者。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127694StoGsk.jpg" />
+

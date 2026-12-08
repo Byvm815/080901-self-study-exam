@@ -1,0 +1,70 @@
+<br><img src="https://img.chen666.top/cnb/img/519/1609124624anBhmU.jpg" style="max-width:100%;"/>（B）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+偏序关系一定不是（A）A.反自反的B.反对称的C.自反的D.传递的
+
+下列语句为复合命题的是（B）A.x+y> 16B.今天天气炎热，有雷阵雨C.今天天气多好呀，外面景色多美呀D.今天天气凉爽
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124625jTtDwh.jpg" style="max-width:100%;"/>（A）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+下列集合关于数的加法和乘法运算不能构成环的是（C）A.整数集合B.实数集合C.自然数集合D.有理数集合
+
+5个结点的非同构的无向树的数目是（B）A.2B.3C.5D.4
+
+设A ={1，2，3，4，5，6}，≤为A上的整除关系，则A的最小元为（C）A.4B.6C.1D.3
+
+一颗树有2个3度结点，其余结点都是叶子，则叶子数是（D）A.6B.7C.5D.4
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124627KzeYak.jpg" style="max-width:100%;"/>（D）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124628ArjWEV.jpg" style="max-width:100%;"/>（C）A.约束变元B.自由变元C.既是自由变元，也是约束变元D.既不是自由变元，也不是约束变元
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124629SonDkO.jpg" style="max-width:100%;"/>（A）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+在整数集Z上，下列运算满足结合律的是（B）A.a*b = 2a+bB.a*b= a+b+1C.a*b =ab+ 1D.a*b= | a-bl
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124630ZCgbjT.jpg" style="max-width:100%;"/>（B）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+设S ={1，{1}，{1，2}}，则既是S的元素又是s的子集的为（D）A.φB.1C.{1，2}D.{1}
+
+设简单无向图G有16条边，有3个4度结点，有4个3度结点，其余结点的度数均大于3，则G中的结点个数至多为（B）A.10B.9C.11D.12
+
+设集合A ={1，3，4}以及A上的一个二元关系R ={＜1，3 >，＜3，4 >，＜3，3 >}，则自反闭包r（R）=____，Rˆ-1 =_____。 答：{＜1，1>，＜1，3>，＜3，4>，＜3，3>，＜4，4>}<br/>{＜3，1>，＜4，3>，＜3，3>}
+
+设A ={1，2，3，4}，B ={1，2，4，5}，A到B的关系R={＜2，4>，＜1，1>，＜4，2>}，B到A的关系S={＜4，1 >，＜1，4>，＜2，3 >}，则S。R =_____。 答：{＜4，1>，＜1，2>}
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124632mwuibx.jpg" style="max-width:100%;"/> 答：{4，5}<br/>{4}
+
+若连通平面图G有10条边，4个面，则G有_____个顶点。 答：8
+
+设R={＜3，1 >，＜2，3 >，＜5，3>，＜3，4 >}是集合A ={1，2，3，4，5}上的关系，domR=_____，ranR =_____。 答：{2，3，5}<br/>{1，3，4}
+
+设集合A有3个元素，则A上的等价关系有_____个。 答：5
+
+设A={2，4，6，12}，a*b = gcd（a，b），即a、b的最大公约数。代数系统＜A，*>的幺元是_____，零元是_____。 答：12<br/>2
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124633lnWkdN.jpg" style="max-width:100%;"/> 答：mˇ010
+
+一个具有10个顶点的简单连通无向图的边数至少为_____，至多为_____。 答：9<br/>45
+
+设S（x）：x是人，G（x）：x 会思考，则命题“人都会思考”可符号化为_____。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127695QyDJfi.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124635gVEiDr.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127695usRqTG.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124636rbyMYe.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127697rjBtFT.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124637GWjkhK.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127698BWEbvi.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124638fOESZQ.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127699FbZRhE.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124640eCAnOa.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127701AUTkRm.jpg" max-width='300'/>
+
+设G是无向简单图，有2n个结点且每个结点度数均为n。证明：G是连通图。 答：证明：假设C不是连通图，设H是G的-个连通分支。<br/>由于图C是简单图几每个结点的度数为n，所以子图H与G-H也是简单图且每个结点的度数为n。<br/>因此，H与G-H中的结点数均至少为+1。<br/>于是G的结点数大于等于2n +2，这与G的结点数为2n矛盾。，因此假设为谬，所以C是连通图。
+
+设＜S，·>是独异点，e是单位元，且S中任意x，有x·x = e。证明：＜ S，·>是交换群。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127702KPhOwY.jpg" max-width='300'/>
+
+设A，B，C是集合。证明：A∩（B∪C）=（A∩B）U（A∩C）。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127703EcaQDm.jpg" max-width='300'/>
+
+符号化下列命题，并构造推理证明。<br/>中华牙防组委员会成员都是教授，并且是牙医；有些中华牙防组委员会成员是资深专家。所以，有的中华牙防组委员会成员是牙医，且是资深专家。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127704VAogaw.jpg" max-width='300'/><br/><br/><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127704AZPKGc.jpg" max-width='300'/>
+
+用Kruskal算法求题35图中的一棵最小生成树。要求写出详细过程，并画出该最小生成树。<br/><img src="https://img.chen666.top/cnb/img/519/1609124641ASEahy.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127705lsgJMS.jpg" max-width='300'/>
+

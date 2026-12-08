@@ -1,0 +1,70 @@
+设有一个连通平面图G，共有6个面，13条边，则G的顶点个数为（C）A.8B.7C.9D.6 解析：根据欧拉定理，设G 为n阶m条边r个面的连通平面图，则n-m+r=2。所以其边数n=m-r+2=13-6+2=9.
+
+下列谓词公式中与公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910818pRqLkG.jpeg" /> 等价的是（A）A.<img src="https://img.chen666.top/cnb/img/519/1644911781nPdbMU.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1644911781zEHbyO.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1644911781vbcdBE.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1644911782cWFyCO.jpeg" /> 解析：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912115viLJIk.jpeg" />
+
+设p:天下雨;q:我走路上班。命题&quot;只有不下雨，我才走路上班&quot;可符号化为（A）A.<img src="https://img.chen666.top/cnb/img/519/1644911783KjtZHi.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1644911782fTISPW.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1644911783FEXAKB.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1644911782Taylxz.jpeg" /> 解析：命题&quot;只有不下雨，我才走路上班&quot;可理解为“不下雨”是“我走路上班”的必要条件。
+
+设R1，R2都是从集合A到B的二元关系，则下列各式成立的是（C）A.<img src="https://img.chen666.top/cnb/img/519/1644911783yADTJW.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1644911784UiwLKQ.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1644911784WOfZAt.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1644911784MZdhfI.jpeg" /> 解析：用互为子集法证明。<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912115VdRjoq.jpeg" />
+
+设简单无向图G有16条边，有3个4度顶点，有4个2度顶点，其余顶点的度数均大于3，则G中的顶点个数至多为（B）A.9个B.10个C.11个D.12个 解析：设G中结点个数为x，由握手定理得方程：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912116nWwzrS.jpeg" />
+
+设α、β是集合A上的等价关系，则下列关系不一定是等价关系的是（A）A.<img src="https://img.chen666.top/cnb/img/519/1644911785nughzU.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1644911785sTjMWU.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1644911785EFNftM.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1644911786gvIRTH.jpeg" /> 解析：（A或C都对）等价关系满足自反性、对称性和可传递性。两个满足某种性质的关系经过某种运算后是否仍保持这种性质，可由下表的结论给出。可见，可传递关系的并运算，其结果不一定是可传递关系。对称关系的复合也未必就是对称关系，传递关系的复合也未必是传递关系。<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912116mzdJnQ.jpeg" />
+
+下列语句为假命题的是（D）A.如果3是偶数，那么<img src="https://img.chen666.top/cnb/img/519/1644911786QdGgBt.jpeg" /> 就是有理数B.只要3是偶数， <img src="https://img.chen666.top/cnb/img/519/1644911787aCYPWG.jpeg" />就是有理数C.除非<img src="https://img.chen666.top/cnb/img/519/1644911787mLzFyd.jpeg" />是有理数，否则3不是偶数D.只有3是偶数， <img src="https://file.biguotk.com/img/qiniu/1545300365NFXN0145862.jpg" />才是有理数 解析：“只有3是偶数，<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912117EzPtXL.jpeg" />才是有理数”可理解为“3是偶数”是“<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912117xgCbfP.jpeg" />是有理数”的必要条件，显然该命题是假的。
+
+设R (x):x是实数;p(x):x的平方;L(x):x大于等于0;语句&quot;实数的平方大于等于0&quot;可符号化为（D）A.<img src="https://img.chen666.top/cnb/img/519/1644911788oAgIpa.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1644911788CxHjoE.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1644911788FQOqwZ.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1644911788gymSph.jpeg" /> 解析：符号化时，如果使用全称量词，则特性谓词与普通谓词之间的关系是单条件。
+
+有界格如题9图所示，则元素d的补元是 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910819BLiGEq.jpeg" />（A）A.aB.bC.cD.1 解析：因为a∨d=1,a∧d=0
+
+给定A = {1， 2， 3， 4}，考虑A上的关系R，若 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910820BOhHVt.jpeg" />，则R是（C）A.自反的B.对称的C.传递的D.反自反的 解析：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912118ZLIoyB.jpeg" />
+
+设集合A有3个元素，则A上的等价关系的个数为（C）A.3个B.4个C.5个D.6个 解析：不妨设A={a,b,c}，则其只有一个划分块的划分数只有1个；有两个划分块的划分数有3个；有3个划分块的划分数只有1个，故总的划分有5个。每个划分都对应一等价关系。
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910820fBehFa.jpeg" />是一个偏序集，其中<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910821CIxbsm.jpeg" />为A上的整除关系，则覆盖元素6的元素是（A）A.12B.24C.6D.36 解析：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912118NjWkMc.jpeg" />
+
+谓词公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910821HbwYEt.jpeg" />中，量词 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910821UNCJQg.jpeg" />的辖域是（B）A.<img src="https://img.chen666.top/cnb/img/519/1644911789UsGXAB.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1644911789nxaFWg.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1644911789bPQBdm.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1644911790tnfAFz.jpeg" /> 解析：给定一个谓词公式A，其中有一部分公式形如<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912119CqMWuQ.jpeg" />B(x)或<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912119EKpseP.jpeg" />B(x)，则称它为A的x约束部分，称B(x)为相应量词的辖域。原公式中H (x ,y)与量词<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912119cwrCBp.jpeg" />无关，故其辖域为<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912119MmPqZC.jpeg" />。
+
+连通图G是一棵树的充要条件是（B）A.每条边都不是割边B.每条边都是割边C.无边割集D.有些边不是割边 解析：树是连通、无回路的图，因此其每条边均为割边，否则图中必存在回路。
+
+在自然数集N上，下列满足结合律的运算是（D）A.<img src="https://img.chen666.top/cnb/img/519/1644911790tcMJLs.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1644911791WSHULi.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1644911790YagBZS.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1644911791krQhwA.jpeg" /> 解析：因为(a*b)*c=c; a*(b*c)=b*c=c。故(a*b)*c=a*(b*c)。
+
+设A ={1，2，3}，B = {3，4，5}，则B-A = ,__________ <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910822wKYJCA.jpeg" />=__________。 答：{4,5}；{1,2,4,5}
+
+设<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910823aKrdtQ.jpeg" />是集合A ={1,2,3,4}到集合 B={a，b，c，d}的关系，则ranR =__________ ,domR =__________ 答：{1,2,4}；{a,b,d}
+
+命题公式 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910823tMIdxF.jpeg" />的成真指派有__________个，成假指派有__________个。 答：7，1
+
+ρ(A)是非空集合A的幂集，代数系统＜ρ(A) , U >的零元是__________，幺元是__________。 答：A，<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912120izfpbs.jpeg" />
+
+谓词公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910824PFavNf.jpeg" /> 中的约束变元有__________，自由变元有__________。 答：约束变元有x,y；自由变元有x,y
+
+设集合A ={a，b，c}以及A上的一个二元关系 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910825MIePUQ.jpeg" />, 则自反闭包r (R) =__________对称闭包s (R) = __________ 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912121xITyqg.jpeg" />
+
+命题公式 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910825rkdOxt.jpeg" />的二进制数编码大项Mi为 __________ 答：M<sub>110</sub>
+
+设无向树T有4个度数为3的结点，其余结点都为树叶，则T的树叶数为__________。 答：6
+
+设A ={a，b，c，d}，B = {1，2，3，4}，A到B的关系R = {＜b ,4 >, ＜b ,1 >, ＜d ,2 >} ，B到A的关系s = {＜4，a>， ＜2 ,b >, ＜3 ,b >}，则 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910826JEoeDi.jpeg" />= __________ 答：{＜b,a>,＜d,b>}
+
+设图G如题25图所示，则图G的邻接矩阵M=__________。 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910826GWQtLh.jpeg" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912121UzIerY.jpeg" />
+
+构造命题公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910827MAojUE.jpeg" /> 的真值表。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912122ugQmzx.jpeg" />
+
+利用等值演算法求命题公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910828Mkvcby.jpeg" /> 的主析取范式。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912122UzKLCJ.jpeg" />
+
+设 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910828QePsJA.jpeg" />为偏序集，其哈斯图如题 28图所示，试求: (1)写出偏序关系≤。 (2) 设B = {c ,d，f}，求 B的极大元、极小元、上界和下界。 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910828HLMgYk.jpeg" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912123XtDYSH.jpeg" />（2）B = {c ,d，f}，B的极大元是f；极小元是c,d；上界是f,g；下界是a。
+
+已知集合s = {{1 ,2 ,4} , {3} , {5}}是集合A ={1，2， 3，4，5}的一个划分， (1)写出由 S导出的 A上的等价关系ρ (2)求ρ的关系矩阵 Mρ。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912124FWzuHC.jpeg" />
+
+设解释 I如下: D = {2，3}， F( 2 ,2) = F( 3 ,3) = 0 , F( 2 ,3) = F( 3 ,2) = 1 , f( 2 ,2) = f( 2 ,3) = 2 , f( 3 ,2) = f( 3 ,3) = 3。 求谓词公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910829HqIPWk.jpeg" /> 在 I下的真值。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912124mErXcz.jpeg" />
+
+设A，B是任意集合，证明:<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910830rZWhaG.jpeg" /> 。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912125YfGReo.jpeg" />
+
+在整数集 Z上定义一个二元运算*，使得对于 Z中的任意元素 a和 b，都有a*b=a+b+ab， 证明: ＜ Z, * >是独异点。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912125xSoHZI.jpeg" /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912125JGqfPE.jpeg" />
+
+设图 G如题 33图所示， <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910830toIwZS.jpeg" /> 证明:图 G不是哈密顿图。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912126MZGqgH.jpeg" />
+
+如果小明没有去上学，那他一定是生病了。如果小明生病了，他就会在家休息。只要小明去上学，他就会在教室认真学习。小明要么在教室认真学习，要么在家休息。符号化上述推理过程，并构造推理证明。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912126treSOu.jpeg" />
+
+用Kruskal算法求题35图中的一棵最小生成树，并画出此树。(须写出详细过程) <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910831nflSAC.jpeg" /> 答：按照Kruskal算法求其最小生成树。步骤如下：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912127bodXQg.jpeg" />
+

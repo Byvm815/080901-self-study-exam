@@ -1,0 +1,70 @@
+令p：天下大雨，q：小王迟到。命题“除非天下大雨，否则小王不会迟到”的符号化形式为（B）A.p→qB.q→pC.&not;p→qD.&not;q→p 解析：本题考核的是自然语言的必要条件叙述方式，可以把代有连接副词的命题转化为普通的“如果，则”结构的蕴涵式即可。“除非天下大雨，否则小王不会迟到”等价于“如果小王迟到了，则天下大雨了”，即“q→p”，因此选择B。
+
+令F(x):x是实数，G(x):x是有理数。命题“实数不全是有理数”的符号化形式为（D）A.∀x(F(x)∧G(x))B.&not;∀x(F(x)∧G(x))C.∀x(F(x)→G(x))D.&not;∀x(F(x)→G(x)) 解析：先把“所有实数都是有理数”符号化为∀x(F(x)→G(x) )，然后再否定即可。
+
+设A是含n(n≥1)个命题变项的公式，若A是重言式，则A的主析取范式含极小项个数为（B）A.nB.2<sup>n</sup>C.1D.0 解析：根据极小项的定义，由于每个命题变项在极小项中以原形或者否定式形式出现且仅出现一次，因而n个命题变项共可产生2<sup>n</sup>个不同的极小项。
+
+下列图中，是欧拉图的为（C）A.<img src="https://img.chen666.top/cnb/img/519/1609125456LuYszw.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125456CAbqjU.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125456izhmld.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125457svPOZo.jpg" /> 解析：根据欧拉图的定义及判定定理，欧拉图是通过所有边一次且仅有一次行遍所有顶点的通路的图，其判定为当且仅当为连通图时，没有奇度顶点。因此只能选C。
+
+无向图G=＜V，E>，在V上定义关系R：∀v、w∈V，如果存在一条v到w的路径，则vRw。则关系R为（A）A.等价关系B.偏序关系C.全序关系D.恒等关系 解析：根据二元关系中等价关系的定义与无向图的应用，即可知用无向图可以表示等价关系，故选择A。
+
+简单无向图G有16条边，每个结点都是2度结点，则G的结点数为（C）A.8B.14C.16D.18 解析：根据无向图的边与结点度数的握手定理：各顶点度数之和等于边数的两倍，即可以得到：边数16&times;2倍=2度&times;m个，因此结点数m=16，选C。
+
+下列谓词恒等式，不正确的是（C）A.<img src="https://img.chen666.top/cnb/img/519/1609125457lnBvPM.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125457vguIiV.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125458SvyeRn.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125458YfMdwW.jpg" /> 解析：本题主要考察一阶逻辑等值式与置换规则等内容，选项C为量词辖域收缩与扩张等值式的应用，正确的应该为<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127631aXczqj.jpg" />。
+
+下列度数序列中，不能构成简单无向图的是（B）A.{1，1，1，2，3}B.{1，3，3，3}C.{2，2，2，2，2}D.{3，3，3，3} 解析：如果构成的图是简单无向图，则满足：度数最大值≤n-1，即满足小于数量减一，可见上述选项都满足。但是B中，设结点为v1，v2，v3，v4，其对应度数分别为1，3，3，3；由于v1度数为1，则v1仅能其余三者之一相邻，那么v2，v3，v4就不可能都是3度顶点，这是相互矛盾的，因此B选项不能构成简单无向图。
+
+对于完全图Kn(n≥3)，结点按字母标定，如果字母顺序不同即作为不同回路，那么Kn中哈密顿回路个数为（D）A.2<sup>n</sup>B.nC.n(n-1)D.(n-1)! 解析：完全图是一个简单的无向图，其中每对不同的顶点之间都恰连有一条边相连。n阶完全图中哈密顿回路的条数为：（n-1)!/2，又字母顺序不同即作为不同回路，那么K<sub>n</sub>中哈密顿回路个数为（n-1)!。
+
+集合A上的对称关系R的关系矩阵为M，则M的元素必定（A）A.关于对角线对称B.对角线上全是0C.对角线上全是1D.关于反对角线对称 解析：对称关系的关系矩阵表示恰好是对称矩阵。
+
+在自然数集合N上，可结合的运算是（B）A.a*b=a-bB.a*b=max⁡(a,b)C.a*b=a+2bD.a*b=|a-b| 解析：可结合的运算即是满足结合律的运算，根据自然数计算性质，可以得出只有B满足结合律。因此只能选B。
+
+要从完全图K5中得到一颗生成树，需要删除的边数为（B）A.5B.6C.10D.7 解析：由完全图得到生成树的方法：n阶完全图，删去(n-1)(n-2)/2条边变树，即可得到要删除的边数为6。
+
+设R、S是集合A上的两个偏序关系，则仍然是偏序关系的为（D）A.<img src="https://img.chen666.top/cnb/img/519/1609125459hocwgb.jpg" />B.R-SC.<img src="https://img.chen666.top/cnb/img/519/1609125459UBInma.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125459EbOdcy.jpg" /> 解析：首先明确偏序关系是自反性的、反对称性的和传递性的，然后按照二元关系的运算分别讨论各个选项的性质，发现只有D选项为满足自反的、反对称的和传递的，故选D。
+
+下图中4个偏序集的图形，不能构成格的是（C）A.<img src="https://img.chen666.top/cnb/img/519/1609125460ySoXYH.jpg" />B.<img src="https://img.chen666.top/cnb/img/519/1609125460Ugrncw.jpg" />C.<img src="https://img.chen666.top/cnb/img/519/1609125461xLMTpe.jpg" />D.<img src="https://img.chen666.top/cnb/img/519/1609125461tpzJmI.jpg" /> 解析：格的定义：偏序集中任意两个元素组成的集合都有上确界和下确界。根据格定义即可判断C不能构成格。
+
+设f是从实数集合R到R的函数，则不是双射函数f(x)的是（B）A.x<sup>3</sup>B.x<sup>2</sup>C.2x+1D.xe<sup>x</sup> 解析：既是满射函数又是单射函数才是双射函数，即一一映射，可见只有B不满足一一映射。
+
+设R=｛＜x,y>|x,y∈Z+∧gcd⁡(x,y)=2∧lcm(x,y)=12｝，其中Z+是正整数集合，gcd⁡(x,y)表示x,y的最大公约数，lcm⁡(x,y)表示x、y的最小公倍数，则R的元素_________。 答：〈2，12〉，〈4，6〉
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124516tMfjZD.jpg" /> 答：A=B=D=F，C=E=G
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124517KLeEJb.jpg" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127631goTMWD.jpg" />
+
+设有集合A和B，|A|=5，|B|=2，则从A到B不同的满射函数共有_________个。 答：30
+
+在正整数域中，命题公式∀x∃y(x∙y=0)的真值为，命题公式∃x∀y(x∙y=1)的真值为_________。 答：F，F
+
+无向图G有11条边，4个3度结点，其余均为5度结点，则G的阶数为，其中5度结点有_______个。 答：6，2
+
+一颗无向树T，有40个1度结点，20个2度结点，31个3度结点，无6度或以上结点，则T中有________个4度结点，__________个5度结点。 答：2，1
+
+设A为非空有限集合，P(A)为A的幂集，∩为集合的交运算，则群＜P(A)，∩>的单位元是________，零元是________。 答：A，<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127632rPSZst.jpg" />
+
+一个n阶(n>2)简单非连通图的边的最大个数是_________。 答：(n-1)(n-2)/2
+
+若含n(n≥2)个命题变项的命题公式A的主合取范式包括k个极大项，则A的主析取范式必定包括_________个极小项。 答：2<sup>n</sup>-K
+
+用列真值表的方法说明下列逻辑等价式成立<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124518lKSPCi.jpg" /> 答：解：分别列出两个命题公式的真值表如下：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127633yzQSMT.jpg" />从真值表可见，P→(Q→R)与(P→Q)→(P→R)的真值完全相同，因此有<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127633ixqwua.jpg" />.
+
+求命题公式(Q∧(&not;P→(Q∨&not;(Q→R))))的主析取范式。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127634xPAeOa.jpg" />
+
+根据关系的性质，填写下表（具备某项性质填写“√”，不具备填写“&times;”）。 请将下表绘制在答题卡中并作答。 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124519YkSIde.jpg" /> 答：解：根据所列关系性质，填表如下：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127635iadDog.jpg" />
+
+画出下列集合关于整除关系的哈斯图： {1,2,3,4,6,8,12,24} 并指出它的极小元，极大元，最小元，最大元。 答：解：根据整除关系及哈斯图规范，画出哈斯图如下图所示：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127635QHSCmZ.jpg" />由上图所示的哈斯图可见，该整除关系偏序集的极小元是1，极大元是24。其最小元是1，最大元是24。
+
+30．有向图D如题30图所示，回答以下问题： （1）写出D的邻接矩阵A； （2）D中长度为2、3、4的通路各有多少条？其中回路分别为多少条？  <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124520XaGgtj.jpg" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127659NpOPfB.jpg" />由此可知，D中长度为1的通路有8条，长度为2的通路有11条，长度为3的通路有14条，长度为4的通路有17条；D中长度为1的回路有1条，长度为2的回路有3条，长度为3的回路有1条，长度为4的回路有3条。
+
+设R、S都是A上的二元关系，证明：dom(R∪S)=dom(R)∪dom(S)。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127659zaocOQ.jpg" />
+
+证明下列谓词公式为永真式 ∀y(∀xA(x)→A(y))。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127660TRpijL.jpg" />易见这是一个永真式。所以，谓词公式∀y(∀xA(x)→A(y))为永真式。
+
+证明集合X的幂集P(X)关于对称差运算<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124522gABpSm.jpg" />构成<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609124522OYLqBT.jpg" />。 答：证明：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127661aojRMD.jpg" />
+
+已知n阶简单图G中有m条边，各结点的度数均为3，且满足2n=m+3，求G的阶数，并画出满足条件的所有不同构的G。 答：解：由握手定理可得　　　　　　　3n=2m　　 （1）又由已知　 2n=m+3　 （2）联立（1）和（2）可得，n=6，m=9所有不同构的6阶9边各结点的度数均为3的图G只有2个，如下图所示：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127662dnrsDy.jpg" />
+
+小赵、小李、小钱、小孙参加数学建模竞赛，根据下列情况，确定4人中获奖的是哪些人，未获奖的是哪些人。需写出推导过程。 （1）只要小赵或小钱中一人未获奖，小孙和小李就都得奖； （2）小孙没获奖或小李没获奖是不可能的； （3）小钱获奖了。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127662QEowyO.jpg" />
+

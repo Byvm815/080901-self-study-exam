@@ -1,0 +1,70 @@
+设简单无向图G有15条边，有3个4度结点，其余结点的度数均为3，则G中的结点个数是（D）A.6B.7C.8D.9 解析：根据握手定理，设G 为n阶简单无向图，则：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912098MdURjI.jpeg" />求解方程得n=9
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910808NrIFfs.jpeg" />是一个偏序集，其中A是正整数l2的正因子的集合，≤为整除关系，元素6能盖住元素（B）A.1B.3C.6D.12 解析：A={1,2,3,4,6,12}，因为3≤6，所以元素6能盖住元素3.
+
+下列公式不是合式公式的为（D）A.<img src="https://img.chen666.top/cnb/img/519/1644911772DXeYHr.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1644911772ojGkqy.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1644911772AKqUsF.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1644911772uOpWVT.jpeg" /> 解析：符号<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912098hMkXCI.jpeg" />表示两个命题公式之间具有逻辑蕴含关系，它不是连接词。
+
+设a：小华，P(x)：x是教授，f(x)：x的父亲，则语句“小华的父亲是教授”可符号化为（C）A.P(a)∧f(a)B.f(P(a))C.P(f(a))D.P(a)∨f(a) 解析：根据设置的项，“小华的父亲”可表示为f(a)，因此，“小华的父亲是教授”可符号化为P(f(a))。此题涉及到谓词逻辑中项的运用。
+
+设p：天下雨，q：我开车上班。命题“除非不下雨，否则我开车上班”可符号化为（A）A.p→qB.q→﹁ pC.q→pD.﹁ p→q 解析：“除非不下雨，否则我开车上班”可翻译成“如果下雨，我将开车上班”。所以原命题可符号化为p→q。
+
+设<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910809jrawHh.jpeg" />是集合A上的相容关系，则下列关系不一定是相容关系的是（C）A.<img src="https://img.chen666.top/cnb/img/519/1644911773fRhSVr.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1644911773WmfIsU.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1644911773tCxYra.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1644911774CfOzlk.jpeg" /> 解析：满足自反性、对称性的关系称为相容关系。两个满足某种性质的关系经过某种运算后是否仍保持这种性质，可由下表的结论给出。可见，对称关系的复合也未必就是对称关系。<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912098REJUko.jpeg" />
+
+下列公式中与公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910810sRhMac.jpeg" /> 等价的是（C）A.<img src="https://img.chen666.top/cnb/img/519/1644911774toYuWQ.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1644911775RZeVJt.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1644911775VYPdjS.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1644911775aCwhbP.jpeg" /> 解析：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912099cgGviq.jpeg" />
+
+设有一个连通平面图G，共有7个结点，12条边，则G的面的个数为（B）A.9B.7C.6D.8 解析：根据欧拉定理，设G 为n阶m条边r个面的连通平面图，则n-m+r=2。所以其面的个数r=m-n+2=12-7+2=7.
+
+设R1、R2都是从A到B的二元关系，则下列各式成立的为（D）A.<img src="https://img.chen666.top/cnb/img/519/1644911776mgWcGR.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1644911776YCBOfq.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1644911776DMYGKm.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1644911776cLBHSY.jpeg" /> 解析：用互为子集法证明。<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912100RXEMkh.jpeg" />
+
+下列语句是假命题的是（A）A.只有2是奇数， <img src="https://img.chen666.top/cnb/img/519/1644911777yxTqDw.jpeg" />才是无理数B.只要2是奇数， <img src="https://img.chen666.top/cnb/img/519/1644911777mXsdEt.jpeg" />就是无理数C.如果2是奇数，那么 <img src="https://img.chen666.top/cnb/img/519/1644911777JFYynA.jpeg" />就是无理数D.除非<img src="https://img.chen666.top/cnb/img/519/1644911778lycvaZ.jpeg" /> 是无理数，否则2不是奇数 解析：”只有2是奇数， <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912100VsYayv.jpeg" />才是无理数”可翻译为“如果 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912101SfCKEO.jpeg" />是无理数，则2是奇数”，根据单条件连接词的定义可知，此为假命题。
+
+设<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910810PiufMS.jpeg" />为群， <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910810XhcAbx.jpeg" />有（B）A.<img src="https://img.chen666.top/cnb/img/519/1644911779EwIXPi.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1644911779fBvCPK.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1644911779rCMeWv.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1644911778pciBNW.jpeg" /> 解析：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912101lNfQuk.jpeg" />
+
+下列无向图不一定为树的是（A）A.每对结点间都有路的图B.有n个结点，n-1条边的连通图C.连通但删去一条边便不连通的图D.无回路的连通图 解析：设G=＜V,E>是n阶m条边的无向图，则下面各命题是等价的：(1) G 是树(连通无回路);(2) G 中任意两个顶点之间存在惟一的路径;(3) G 中无回路且m=n-1;(4) G 是连通的且m=n-1;(5) G 是连通的且G 中任何边均为桥;(6) G 中没有回路, 但在任何两个不同的顶点之间加一条新边后所得图中有惟一的一个含新边的圈。
+
+题13图中d的补元是 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910811UpCulE.jpeg" />（D）A.1B.bC.c 解析：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912102aNOCHD.jpeg" />
+
+在自然数集N上，下列运算满足结合律的是（C）A.a*b=︱a—b︱B.a*b=b<sup>a</sup>C.a*b=aD.a*b =2a+b 解析：因为(a*b)*c= a*c=a; a*(b*c)=a*b=a。故(a*b)*c=a*(b*c)。
+
+设论域为整数集，下列公式中真值为真的是（C）A.<img src="https://img.chen666.top/cnb/img/519/1644911780BTbhgm.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1644911780PHUuEp.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1644911780bdcZAz.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1644911780SmCaqx.jpeg" /> 解析：令y=0，则对任意的整数x，xy=0
+
+公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910812aPNVMR.jpeg" /> 的约束变元为________，自由变元为________。 答：约束变元为x,z;自由变元为y。
+
+设A={2，3，4，5}，a*b=max(a，b)。代数系统＜A，*>的幺元是________，零元是________。 答：2;5
+
+设无向树T有3个度数为3的结点，其余结点都为树叶，则T的结点数为________。 答：8
+
+命题公式， <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910812QGFfRq.jpeg" />的二进制编码大项Mi为________。 答：M<sub>101</sub>
+
+设A={4,2，l}，B={5，l，3}，则B-A=________，B⊕A=_______。 答：B-A={5,3}; B⊕A={5,3,4,2}
+
+设F(x):x有进取心，要求只能使用全称量词，命题“某些人有进取心”可符号化为________. 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912102SebNRa.jpeg" />
+
+设A={a，b，c，d}，B={1，2，3，4}，A到B的关系R={＜a，4>，＜b ，1>，＜b,2>}，B到A的关系S={＜4，a>，＜3，b>，＜2,c>}，则<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910813VXfzse.jpeg" />=________。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912102yVztFM.jpeg" />
+
+命题公式 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910814LeMSQw.jpeg" />的成真指派有________个，成假指派有________个。 答：5；3
+
+设R={＜a,2>，＜b,4>，＜b，3>，＜d,2>}是集合A={a，b，c，d}到集合B={1，2，3，4}的关系，则ranR=________，domR=________。 答：ranR= {2，3，4}；domR={a,b,d}
+
+设 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910814HUfrxo.jpeg" />，则其幂集P(S)的元素个数为________。 答：8
+
+构造命题公式(﹁P→Q)∧(Q→R)的真值表。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912103qJTZDC.jpeg" />
+
+利用等值演算法求命题公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910815AvWIke.jpeg" />的主析取范式。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912103JDBeTz.jpeg" />
+
+设<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910815XmTZiY.jpeg" /> 为偏序集，其哈斯图如题28图所示。 （1）写出偏序关系≤； （2）设 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910816rTFsXh.jpeg" />，求B的极大元、极小元、上界 和下界 。 <img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910816Njxdhn.jpeg" /> 答：(1)<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912104CdnYvJ.jpeg" />(2) B的极大元是{d,e}、极小元是{b}、上界是{g}，下界是{a,b}。
+
+S={{1，2}，{3}，{4，5}}是集合A={1，2，3，4，5}上的一个划分。 (1)写出由S导出的A上的等价关系<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910816TrxRVk.jpeg" /> 的有序对集合； (2)写出<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910817ySZnxs.jpeg" />的关系矩阵。 答：(1)<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912105vrhBXV.jpeg" />(2)<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912105pCJhcl.jpeg" />
+
+设解释I如下：D={2,3}，已知F(2，2)=F(3，3)=0，F(2，3)=F(3，2)=1，f（2，2)=f(2，3)=2,f（3，2)=f（3，3)=3。 求谓词公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910817drtsna.jpeg" /> 在I下的真值。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912105Ovozhd.jpeg" />
+
+A，B，C是集合。证明：((A-B)-C=A-(B∪C). 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912106NSIQOZ.jpeg" /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912106SDAViL.jpeg" />
+
+设无向简单图G有9个结点。证明：G中至少存在两个度数相同的结点。 答：证明：用反证法。假设图G中任意两点的度数均不相同。 因为图G是无向简单图，故其结点度数均小于等于8. 因此，可能的度数列为0，1，2，3，4，5，6，7，8.事实上，上述序列不可能是一个图的度数列。因为若存在一个8度的结点，则在无向简单图中，该结点必须与其他8个结点均邻接，也就意味着其他结点中不可能存在0度的结点。矛盾
+
+设＜G，* >是群，C(G)=<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644910818TDYLcE.jpeg" /> 。证明：＜C(G)，*>是＜G，* >的一个子群。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912107jwHsVc.jpeg" />
+
+符号化下列命题，并构造推理证明。每个学生都是勤奋的；每个勤奋而又聪明的人在他的工作生活中都将获得成功；小华是学生，并且是聪明的。所以，小华在他的工作生活中将获得成功。 答：设论域为所有人。令P(x): x是学生; Q(x): x勤奋；R(x): x聪明；S(x)：x在他的工作生活中将获得成功。c：表示小华<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912107GSLVJI.jpeg" />
+
+今有a，b，c，d，e，g共7人，已知下列事实： a会讲法语；b会讲法语、意大利语和日语；c会讲法语、汉语；d会讲日语和意大利语；e会讲德语、汉语和法语;f会讲英语、日语和俄语；g会讲英语和德语。试问：这7个人应如何围圆桌排座位，才能使每个人和他两边的人可以交谈?(须写出所有可能方案) 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912114gibmat.jpeg" /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912114OdFlRw.jpeg" /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1644912114jWCSJg.jpeg" />
+

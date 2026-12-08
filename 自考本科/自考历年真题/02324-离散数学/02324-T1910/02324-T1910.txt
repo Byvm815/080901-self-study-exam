@@ -1,0 +1,72 @@
+<br><img src="https://img.chen666.top/cnb/img/519/1609124458HQifbJ.jpg" style="max-width:100%;"/>（C）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124459Iceplo.jpg" style="max-width:100%;"/>（A）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124459VuCpYq.jpg" style="max-width:100%;"/>（B）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124460JVejuz.jpg" style="max-width:100%;"/>（B）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124461UzKtEk.jpg" style="max-width:100%;"/>（C）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+设集合A={1，2，3}，则A上所有不同的等价关系的个数是（C）A.4B.3C.5D.2
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124462FpCrel.jpg" style="max-width:100%;"/>（B）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+设R、S均为集合A上的二元关系，下列命题错误的是（C）A.若R和S是反自反的，则R-S也是反自反的B.若R和S是反对称的，则R-S也是反对称的C.若R和S是传递的，则R-S也是传递的D.若R和S是对称的，则R-S也是对称的
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124463uhJwtk.jpg" style="max-width:100%;"/>（D）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+所有不同构的5阶无向树的棵数是（A）A.3B.5C.6D.4
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124464BVhwjJ.jpg" style="max-width:100%;"/>（A）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+下列数集关于普通的加法与乘法构成的代数系统，其中不是域的是（A）A.整数集合B.实数集合C.有理数集合D.复数集合
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124465eBwUMo.jpg" style="max-width:100%;"/>（D）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124465kGScHv.jpg" style="max-width:100%;"/>（C）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124466NnspQt.jpg" style="max-width:100%;"/>（A）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124467WrdyCn.jpg" style="max-width:100%;"/> 答：001
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124468nyfwzL.jpg" style="max-width:100%;"/> 答：T
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124468fBElyq.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127599QVphOc.jpg" max-width='300'/>
+
+设集合A={1，2，3，4，5}，代数系统＜P（A），∪>的单位元为_____。 答：∅
+
+设无向树有10片树叶，2个3度分支点，其余的分支点为4度，则树的阶数为_____。 答：15
+
+设G为连通平面图，共6个顶点，其平面表示中共有8个面，则边数为_____。 答：12
+
+有7个顶点的无向完全图Kˇ7，需要删除_____条边才能得到生成树。 答：21
+<br><br><br><br>
+<br>在无向完全图中，任意两个顶点之间都存在边相连。对于7个顶点的完全图K_7，任意两个顶点之间都有一条边，因此总共有21条边。生成树是图中包含所有顶点且边数最少（刚好可以构成一棵树）的子图。由于K_7中的每条边都连接两个顶点，因此删除所有边（21条）后，就只剩下顶点而没有边，这正好构成一棵树（在这里实际上是一个单独的顶点，因为删除所有边后无法形成树状结构，但按照题目要求理解删除所有边后得到的是一棵“树”，这里理解为删除所有边后得到的是生成树的定义边界情况）。然而，更实际的做法是考虑删除使得图变成一棵树所需要的最少边数，对于K_7这样的完全图，删除任意一条边都会使其变成一个树状结构，但这里我们按照题目的直接询问来回答，即需要删除21条边才能从K_7得到一个由单个顶点构成的“树”。在更一般的情境下，删除6条边就可以将K_7变成一棵真正的树（即多棵树组成的森林），因为K_7中有C(7,2)=21条边，任意选择6条删除即可形成多棵树。但根据题目的直接询问和给定的选项，我们可以理解为需要删除所有边以达到一个由单个顶点构成的“树”的状态‌
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124469ognOZb.jpg" style="max-width:100%;"/> 答：{{1}，{a}，{1，2}{2，a}}
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124470WNYdRX.jpg" style="max-width:100%;"/> 答：{＜1，1>，＜1，2>，＜2，2>}
+
+设集合A={1，2，3，4，5}，集合B={a，b，c，d，e}，从A到B的不同的单射的个数为_____。 答：120
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124471LJXfxu.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127600sLalUi.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124471QKVnmL.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127601znoZre.jpg" max-width='300'/>
+
+设集合A={1，2，3}上的二元关系R={＜1，2>，＜2，2>，＜2，1>，＜1，3>，＜2，3>}，计算闭包r（R），s（R）和t（R）。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127603QcHrmo.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124472uMnlat.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127604irzqly.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124473VFzkLc.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127605xbcNSA.jpg" max-width='300'/><br/><br/><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127606gciWmw.jpg" max-width='300'/>
+
+用二叉树表示算术表达式（a*b+e）/（d（e-f）），并给出先序、中序和后序遍历序列。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127607thxING.jpg" max-width='300'/>
+
+设A={2，4，6，12，24}，＜为整除关系，回答下列问题：<br/>（1）画出＜A，＜>的哈斯图；<br/>（2）求子集B={4，6，12}的极大元，极小元，最大元，最小元；<br/>（3）判断该偏序集是否为格。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127609GZswbP.jpg" >
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124474TXLPhm.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127610XxBDnU.jpg" max-width='300'/><br/><br/><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127610ayhkzF.jpg" max-width='300'/>
+
+将下面命题符号化，并构造推理证明：凡大学生都是勤奋的，小明不勤奋，所以小明不是大学生。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127612MNnRxc.jpg" max-width='300'/>
+
+有3个4阶4条边的无向简单图Gˇ1，Gˇ2，Gˇ3，证明它们中至少有两个是同构的。 答：证明：根据握手定理，顶点的度数之和为8；因为无向简单图的顶点的最大度不超过3度，所以顶点的度数列只有两种情形<br/>{3，2，2，1}，{2，2，2，2}。<br/>因此3个4阶4条边的无向简单图中至少有两个是同构的。
+

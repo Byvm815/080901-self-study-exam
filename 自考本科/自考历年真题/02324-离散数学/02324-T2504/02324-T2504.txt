@@ -1,0 +1,70 @@
+设P：今天下雨，Q：我去登山。命题“如果今天不下雨，我就去登山”可符号化为（A）A.┐P→QB.P→QC.┐PAQD.PV┐Q 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805862U346gp.png">
+
+下列命题公式是矛盾式的是（D）A.（P∧Q）→QB.（P∨Q）→QC.（P→Q）∧QD.（P→Q）∧P∧┐Q 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805863YFDai9.png">
+
+设命题公式A为重言式且含有3个命题变元，则A的主析取范式含小项的个数为（C）A.1B.4C.8D.10 解析：重言式（永真式）在所有赋值下为真。含3个命题变元（如P、Q、R），共有2^3=8种赋值组合。主析取范式由使公式为真的赋值对应的小项组成。由于A是重言式，所有赋值都使其为真，因此包含所有8个小项。
+
+设论域为整数集，真值为真的命题是<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805256McnNrV.png">（B）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805863cnSCrb.png">
+
+设R（x）：x是质数，G（x，y）：x大于y。命题“没有最大的质数”可符号化为<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805256gcF9xV.png">（B）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805864GmAnfs.png">
+
+设X={a，b，c}，R={＜a，b>，＜a，c>，＜b，a>，＜b，c>}，则关系R在X上是（B）A.传递的B.反自反的C.自反的D.对称的 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805865mf2xwq.png">
+
+设A={1，2，3，4}，B={a，b，c}，f={＜1，a>，＜2，a>，＜3，b>，＜4，c>}，则下列选项正确的是（B）A.f是单射函数B.f是满射函数C.f是双射函数D.f不是A到B的函数 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805866ERjTng.png">
+
+设X={1，2，3}，Y={1，2}，则X到Y的满射函数的个数为（A）A.6B.5C.8D.3 解析：X={1，2，3}到Y={1，2}的满射：要求Y中每个元素（1和2）都有原像。<br/>总函数数：|Y|^{|X|}=2^3=8，但非满射的有：只映射到1个元素的函数（2个）。<br/>故满射个数=8-2=6。<br/>具体：每个满射中，Y的两个元素都出现，且有一个元素出现两次（3个元素分到2个值，必有一个重复）。
+
+设A={1，2，3，4，5，6，7}，≤为整除关系，则关于偏序集＜A，≤>的表述正确的是（A）A.6是A的极大元B.A无最小元C.A的最大元是7D.A的极大元有2个 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805866hs6Uri.png">
+
+设A={1，2，3}，则A上的划分个数是（D）A.2B.3C.4D.5 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805867MDbPhr.png">
+
+在自然数集N上，下列运算中满足交换律的是（C）A.x*y=2xB.x*y=yC.x*y=max{x，y}D.x*y=2x+y 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805868tDw3WT.png">
+
+Klein四元群G={e，a，b，c}，则群G中所含的阶为2的元素个数是（B）A.0B.3C.2D.1 解析：Klein四元群G={e，a，b，c}（e为单位元），运算表：每个元素自逆（阶为2），且非单位元阶均为2。<br/>故阶为2的元素有3个：a，b，c。
+
+8阶简单无向图G有11条边，若顶点的度数是2或3，则度数为3的顶点个数为（C）A.2B.4C.6D.7 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805868fRk9JA.png">
+
+下列度数序列中，能构成简单无向图的是（A）A.{1，2，2，3，4}B.{1，2，4，4，5}C.{1，1，3，4，4}D.{2，2，2，2，3} 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805869Jzdnvj.png">
+
+设T是一颗含6个结点的树，则叶子结点数不可能是（A）A.1B.2C.3D.5 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805870Age2za.png">
+
+若两个命题公式P，Q等价，则P→Q是_____式。 答：重言式
+
+任意两个不同小项的合取式为_____式。 答：矛盾式
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805257JQe63u.png"> 答：F(x，y)→G(y)
+
+已知集合A={1，2，3，4，5}，B={2，3，6}，则A与B的对称差是____。 答：{1，4，5，6}
+
+设X={a，b，c，d}，Y={1，2，3}，X到Y的二元关系R={＜a，2>，＜b，3>，＜c，1>}，则ranR⁻¹=_____。 答：{a，b，c}
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805257VXHmDc.png"> 答：4
+
+设A={a，b}，B={a，c}，则A×B=_____。 答：{＜a，a>，＜a，c>，＜b，a>，＜b，c>}
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805258sVSYQd.png"> 答：a∧b
+
+设＜L，≤>是一个格，公式a∨（a∧b）≥a的对偶公式是_____。 答：a∧(a∨b)≤a
+
+彼得森图是_____-正则图。 答：3
+
+求命题公式（P∨Q∨R）→（PA∧（Q∨R））的主析取范式。 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805870zqeGCX.png">
+
+用真值表法判定命题公式┐（P→R）∨（Q∧R）的类型。 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805871KH35bV.png">
+
+画出集合A={1，2，3，6，9，18}上整除关系的哈斯图，并求COVA。 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805872avHEuM.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805259ApGiR9.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/17568058726BqkEZ.png">
+
+设A={a，b，c，d}的一个划分为S={{a，b}，{c，d}}，求由S确定的A上的等价关系R。 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805873TnZS4t.png">
+
+依据带权图题31图，使用Kruskal（克鲁斯卡尔）算法列出详细选边过程，画出对应的最小生成树，并求最小生成树的权。<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805259jwqaz4.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805874UJzWps.png">
+
+用二叉树表示算术表达式（x+y）*z+u÷v，并给出该树的先序和后序遍历序列。 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805874rF7KgU.png">
+
+设无向图G=（V，E），|V|=n，|E|=kn+1，其中k为自然数。证明：△（G）≥2k+1。 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805876cX3Whm.png">
+
+设A，B，C是集合，证明：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805260gprwRF.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/1756805877Td43An.png">
+
+用CP规则证明下面有效推理。<br/>前提：P∨Q，P∨┐R，Q→S<br/>结论：R→S 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/519/17568058779BPkvz.png">
+

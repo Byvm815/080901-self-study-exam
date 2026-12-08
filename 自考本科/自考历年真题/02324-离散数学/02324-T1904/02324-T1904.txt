@@ -1,0 +1,70 @@
+<br><img src="https://img.chen666.top/cnb/img/519/1609124475ABiDpd.jpg" style="max-width:100%;"/>（C）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124476yOqRFf.jpg" style="max-width:100%;"/>（B）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+设G是有n个结点，m条边的连通图，要确定G的一棵生成树。必须删去G的多少条边？（A）A.m-n+1B.n-m+1C.m+n+1D.m-n
+
+一个7阶无向简单图，其结点的最大度数为（C）A.7B.8C.6D.5
+
+下列可以作为4阶无向简单图的结点度数序列是（C）A.1，2，3，4B.1，3，3，3C.1，1，2，2D.0，2，2，3
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124477wVjtCr.jpg" style="max-width:100%;"/>（D）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+设G为7阶无向简单图，下列命题中可成立的是（C）A.G的每个结点的度数均为5B.G的每个结点的度数均为3C.G的每个结点的度数均为6D.G的每个结点的度数均为7
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124478HRnDCX.jpg" style="max-width:100%;"/>（D）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+包含n个命题变项的重言式的主析取范式包括有小项的个数为（B）A.2nB.2ˆnC.1
+
+设＜L，≤>是一个有界格，下列叙述中，正确的是（C）A.每个元素都有补元B.每个元素都没有补元C.至少有两个元素有补元D.最多有一个元素有补元
+
+下列关于图的命题正确的是（D）A.哈密顿图都是欧拉图B.4阶以上完全图都是欧拉图C.欧拉图都是哈密顿图D.4阶以上完全图都是哈密顿图
+
+一个n阶图不一定是树的为（D）A.无回路的连通图B.有n-1条边的连通图C.无回路且有n-1条边D.n阶连通图
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124479pYqDyj.jpg" style="max-width:100%;"/>（D）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+集合A上的二元关系R和S都是自反关系，下列不是自反关系的为（B）A.R∩SB.R-SC.RUSD.Rˆ-1
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124480rpIdob.jpg" style="max-width:100%;"/>（A）A.图中选项AB.图中选项BC.图中选项CD.图中选项D
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124481ZQGBhP.jpg" style="max-width:100%;"/> 答：24<br/>68
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124482jaJtTf.jpg" style="max-width:100%;"/> 答：T<br/>F
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124482efWDzR.jpg" style="max-width:100%;"/> 答：{1，2，3，4，5，6，10，17}
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124483SQyApE.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127613kcnsAI.jpg" max-width='300'/>
+
+设集合A={1，2，3，4，5，6，7，8，9，10}，二元关系R={＜x，y>Ix，yeA，x是y的因子，x＜5}，则domR=_____，ran R=_____。 答：{1，2，3，4}<br/>{1，2，3，4，5，6，7，8，9，10}或A
+
+一颗7阶树，其分支结点最多有_____个，最多有_____片树叶。 答：5<br/>6
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124486tbuExm.jpg" style="max-width:100%;"/> 答：n<br/>n（2次方）
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124487dhzCoQ.jpg" style="max-width:100%;"/> 答：b<br/>e
+
+对7阶无向简单图C，其最多有____条边。 答：21
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124489iWQftj.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127614atbevn.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124490apYhgJ.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127615TAFkif.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124492MymYIC.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127616rXbIWE.jpg" max-width='300'/><br/><br/><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127616CoZlqT.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124497LTVmWy.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127618BUgzno.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124501wzbhIH.jpg" style="max-width:100%;"/> 答：解：<br/>（1）易见f（＜2，3>）=f（＜3，2>）=6<br/>故f不是单射的；<br/>又f≠0，故{不是满射的；<br/>从而f不是双射的；<br/>（2）使f（＜x，y>）=3的序对只有＜1，1>，＜2，0>，＜0，2><br/>于是<br/>A={＜1，1>，＜2，0>，＜0，2> |
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124503KBGleP.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127620jsDmBG.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124507wNERtf.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127622NehxED.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124508ZAldae.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127625JNFxua.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124510HVKvON.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127626dNoysl.jpg" max-width='300'/>
+
+<br><img src="https://img.chen666.top/cnb/img/519/1609124512MvGDoH.jpg" style="max-width:100%;"/> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127627iJNKUz.jpg" max-width='300'/><br/><br/><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127628lgHush.jpg" max-width='300'/>
+
+对任意集合A、B、C，推导出下列集合等式成立的充要条件<br/>（1）（A-B）U（A-C）=A<br/>（2）（A-B）U（A-C）=∅ 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1609127630ydrTki.jpg" max-width='300'/>
+

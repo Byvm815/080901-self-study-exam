@@ -1,0 +1,70 @@
+令p:天下大雨，q:小王早到。命题“只要天不下大雨，小王就会早到”的符号化形式为（B）A.p→qB.<img src="https://img.chen666.top/cnb/img/519/1686102692aDEWMi.jpeg" />C.q→pD.<img src="https://img.chen666.top/cnb/img/519/1686102692EqoJZB.jpeg" />
+
+设令F(x):x是火车，G(x):x是汽车，L(x,y):x比y快。命题“不存在比所有的火车都快的汽车”的符号化形式为（C）A.<img src="https://img.chen666.top/cnb/img/519/1686102693gCkvHy.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1686102693KQuBHn.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1686102693IisqKj.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1686102694ZAVwMN.jpeg" />
+
+下列谓词公式中，<u>不是</u>前束范式的为（C）A.<img src="https://img.chen666.top/cnb/img/519/1686102695KTJUfz.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1686102695fkBoPQ.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1686102694vsHNlC.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1686102695gYMqwQ.jpeg" />
+
+下列<u>不是</u>欧拉图的为（B）A.<img src="https://img.chen666.top/cnb/img/519/1686102695oBTCwK.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1686102696WvXcej.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1686102696TkelXO.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1686102696KHlagC.jpeg" />
+
+设集合A={a,b,c,d},现有A上的二元关系R={＜a,d >,＜b,c >,＜c,d >,＜b,a >},则A是（B）A.传递的B.反对称的C.自反的D.对称的
+
+一个6阶简单无向图G,其各结点度数之和<u>不可能</u>为（B）A.18B.34C.12D.10
+
+下列谓词恒等式,<u>不正确</u>的是（C）A.<img src="https://img.chen666.top/cnb/img/519/1686102698yGTVZj.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1686102697NrXKEV.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1686102697zjYRea.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1686102697pjwSCc.jpeg" />
+
+下列度数序列<u>不能</u>构成无向树的是（A）A.{1,2,3,3,3}B.{1,1,2,2,2}C.{1,1,1,2,3}D.{1,1,1,1,4}
+
+存在经过图中所有边一次且仅一次的回路的图是（B）A.关系图B.欧拉图C.哈斯图D.咯密顿图
+
+<u>不能</u>用来表达集合A上的二元关系R的方法是（C）A.关系矩阵B.关系图C.邻接矩阵D.集合表达式
+
+已知A、B、C、D是任意集合，则下列各式<u>不成立</u>的是（A）A.(AUB)×(CUD)=(A×C)U(B×D)B.(AUB)×C=(A×C)U(B×C)C.<img src="https://img.chen666.top/cnb/img/519/1686102698bPvNaw.jpeg" />D.(A-B)×C=(A×C)-(B×C)
+
+要从一颗4阶树得到完全图K<sub>4</sub>，需要添加的边数为（A）A.3B.1C.2D.4
+
+设R、S是集合A上的二个不同的等价关系，则下列不是等价关系的为（A）A.R-SB.RUSC.R∩SD.<img src="https://img.chen666.top/cnb/img/519/1686105820VUIWwm.jpeg" />
+
+下图中4个偏序集的图形，能构成格的是（B）A.<img src="https://img.chen666.top/cnb/img/519/1686105821OvhVuT.jpeg" />B.<img src="https://img.chen666.top/cnb/img/519/1686105821nHkqXY.jpeg" />C.<img src="https://img.chen666.top/cnb/img/519/1686105821wgnxYN.jpeg" />D.<img src="https://img.chen666.top/cnb/img/519/1686105822vlMWbQ.jpeg" />
+
+下列函数均为f:NxN→N,其中<u>不是</u>满射的为（A）A.f(＜x,y>)=x<sup>2</sup>+y<sup>2</sup>+1B.f(＜x,y>)=|x-y|C.f(＜x,y>)=xyD.f(＜x,y>)=x+y
+
+设R为实数集合，f:R→R,f(x)=x<sup>2</sup>-3x+2,则f(3)=______,函数f的性质是______。 答：2&emsp;非单非满函数(既不是单射也不是满射函数)
+
+设A={＜1,2>,＜2，4>,＜3，3>}，B={＜1，3>,＜2，4>,＜4，2>},则AUB=______,domA=______。 答：{＜1,2>,＜1,3>,＜2,4>,＜3,3>,＜4,2>}&emsp;{1,2,3}
+
+集合A={1,2，3，4},A上的关系R={＜1，2>,＜2，3>,＜1，3>,＜4，3>},则R<sup>2</sup>=______,R<sup>⁻¹</sup>=______。 答：{＜1,3>}&emsp;{＜2,1>,＜3,2>,＜3,1>,＜3,4>}
+
+设集合A有4个元素，则A的幂集P(A)有______个元素。 答：16
+
+在整数域中，命题公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105991NCEjHZ.jpeg" />的真值为______,命题公式<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105991lhWGMs.jpeg" />的真值为______。 答：T&emsp;F
+
+一个6阶无向简单图G为连通图，则G的边数至少为______条。 答：5
+
+设T为完全二叉树，其叶结点数为7,则分支结点数为______。 答：6
+
+设集合A={0,1,2,3,4,5,6},x、y∈A,x*y=(x+y)mod7、则群＜A,*>的单位元是______，任意非单位元的元素x的逆元是______。 答：0&emsp;7-x
+
+一棵n阶树的邻接矩阵的非零元素个数是______。 答：2(n-1)
+
+若含n(n≥2)个命题变项的命题公式A为可满足式，则A的主合取范式中最多含有______个大项。 答：2<sup>n</sup>-1
+
+用列真值表的方法说明下列逻辑等价式成立。<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105992erKAQx.jpeg" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106496oAZhiC.jpeg" />
+
+求命题公式((pVq)→r)→p的主析取范式。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106501bcUnfi.jpeg" />
+
+对于集合A={1,2,3}上的二元关系R={＜1,1>,＜1,2>，＜2,1>，＜2,2>，＜3,3>}和S={＜1,1>,＜1,2>，＜2,2>，＜2,3>},判断其是否具有右边列出的那些性质，将题28表绘制在答题卡上作答。(具各某项性质填写“是”，不具备填写“否”)<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105993gsPtHj.jpeg" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106502VlyCnD.jpeg" />
+
+画出下列集合关于整除关系的哈斯图：<br>{1,2,5,10,11,22,55,110|<br>并判定该偏序集是否构成格。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106502pNIeBO.jpeg" />
+
+有向图D如题30图所示，回答下列问题：<br>(1)写出D的邻接矩阵A;<br>(2)D中长度为1、2、3、4的通路备有多少条，其中长度为1,2,3,4的回路分别为多少条?<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105993ouAseU.jpeg" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106503bZfWOU.jpeg" />
+
+设R<sub>1</sub>、R<sub>2</sub>为集合A上的关系，证明<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105994lbozPY.jpeg" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106504ohgiKy.jpeg" /><br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106504PLDHis.jpeg" />
+
+设＜4,*>是一个群，|A|=2n,n∈Z<sup>+</sup>。证明：在A中至少存在一个元素a,满足a≠e且使得α*α=e.其中e是单位元。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106505DdmCRv.jpeg" />
+
+证明前提“在本离散教学课上的每个人都学握一定的图论基础知识”和“小华是本课上的学生”,可得结论“小华掌握一定的图论基础知识”。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106505jolQzE.jpeg" />
+
+今有a、b、c、d、e、f、g共7人，已知下列情况：<br>(1)a会讲英语；<br>(2)b会讲英语和汉语；<br>(3)c会讲英语、西班牙语和俄语；<br>(4)d会讲汉语和日语；<br>(5)e会讲德语和西班牙语，<br>(6)f会讲法语、日语和俄语；<br>(7)g会讲法语和德语。<br>现在需要让这7人围成一圈，应当怎样安排座位，才能让每个人都能和两边的人交谈? 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106506GFraJK.jpeg" />
+
+设R是定义在所有8位二进制数串构成的集合上的二元关系：如果s<sub>1</sub>和s<sub>2</sub>中0的个数相同，则s<sub>1</sub>Rs<sub>2</sub>。<br>(1)证明R是等价关系；<br>(2)共有多少个等价类?<br>(3)列举每个等价类的一个成员。 答：证明:(1)(a)显然,任意8位二进制数串与自身0的个数相同,所以R是自反的。<br>(b)对任意两个8位二进制数串s<sub>1</sub>和s<sub>2</sub>,如果s<sub>1</sub>和s<sub>2</sub>中0的个数相同,那么s<sub>1</sub>和s<sub>2</sub>中0的个数也相同,即s<sub>2</sub>Rs<sub>1</sub>,所以R是对称的。<br>(c)如果s<sub>1</sub>Rs<sub>2</sub>,即s<sub>1</sub>和s<sub>2</sub>中0的个数相同,而且s<sub>2</sub>Rs<sub>3</sub>,即s<sub>2</sub>和s<sub>3</sub>中0的个数相同,那么s<sub>1</sub>和s<sub>3</sub>中0的个数必定相同,即s<sub>1</sub>Rs<sub>3</sub>,因此R是传递的。综合(a)、(b)、(c)可知,R是等价关系。<br>(2)解:所有8位二进制数串中0的个数可以为0~8个,所以共有9个等价类。<br>(3)列举9个等价类中每个的一个成员如下:<br>00000000,00000001,00000011,00000111,00001111,00011111,00111111,01111111,11111111
+

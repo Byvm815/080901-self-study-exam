@@ -1,0 +1,70 @@
+设P:小张是数学老师，Q:小张是计算机老师。命题“小张既是数学老师又是计算机老师”的符号化形式为（A）A.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160482t35Ej7.jpeg" />B.PVQC.P→QD.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/17411604826wUK4m.jpeg" /> 解析：命题“小张既是数学老师又是计算机老师”表示小张同时具有两个属性，即数学老师和计算机老师。在逻辑符号中，“且”对应于逻辑与，即$$P wedge Q$$。因此，选项A正确。<br><br>- **选项A**：$$P wedge Q$$  <br>  表示“小张是数学老师且小张是计算机老师”，与题意完全吻合，正确。<br><br>- **选项B**：$$P vee Q$$  <br>  表示“小张是数学老师或小张是计算机老师”，仅需满足其中一个条件，不符合“既...又...”的要求，错误。<br><br>- **选项C**：$$P <br>ightarrow Q$$  <br>  表示“如果小张是数学老师，那么他是计算机老师”，这是一个条件关系，不等同于同时具备两者，错误。<br><br>- **选项D**：$$P leftrightarrow Q$$  <br>  表示“小张是数学老师当且仅当他是计算机老师”，这意味着两者之间存在双向的必要条件关系，但题目仅要求同时具备两者，不涉及条件关系，错误。
+
+下列公式为永真式的是（D）A.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160482vfdieB.jpeg" />B.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160482DJSumf.jpeg" />C.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160482pisrRX.jpeg" />D.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160482vGQ3MA.jpeg" /> 解析：要判断哪个公式是永真式（即在所有可能的真值组合下都为真），我们逐一分析各选项：<br><br>**选项A**：$$(eg P wedge Q) vee (P <br>ightarrow eg Q)$$<br>- 展开$P <br>ightarrow eg Q$，得到$$eg P vee eg Q$$<br>- 因此，选项A变为$$ (eg P wedge Q) vee (eg P vee eg Q) $$<br>- 使用分配律，可以简化为$$ eg P vee eg Q vee (eg P wedge Q) $$，进一步简化为$$ eg P vee eg Q $$<br>- 这个表达式在$P$为真且$Q$为真时为假，因此不是永真式。<br><br>**选项B**：$$(P <br>ightarrow Q) wedge (P <br>ightarrow eg Q)$$<br>- 展开后得到$$(eg P vee Q) wedge (eg P vee eg Q)$$<br>- 使用分配律，可以简化为$$ eg P vee (Q wedge eg Q) $$<br>- 因为$Q wedge eg Q$恒假，整个表达式简化为$$ eg P $$<br>- 只有当$P$为假时为真，不是永真式。<br><br>**选项C**：$$(P wedge Q) vee (P vee Q)$$<br>- 这个表达式可以简化为$$ P vee Q $$<br>- 当$P$和$Q$都为假时为假，因此不是永真式。<br><br>**选项D**：$$(P <br>ightarrow Q) vee (P <br>ightarrow eg Q)$$<br>- 展开后得到$$(eg P vee Q) vee (eg P vee eg Q)$$<br>- 这可以进一步简化为$$ eg P vee Q vee eg Q $$<br>- 由于$Q vee eg Q$恒真，整个表达式简化为$$ eg P vee 	ext{真} $$，即恒真。<br>  <br>因此，**选项D** 是永真式。
+
+命题公式P→Q的主析取范式中含小项的个数是（C）A.1B.2C.3D.4 解析：命题公式( P <br>ightarrow Q )等价于( eg P lor Q )。构造其真值表：<br><br>[<br>egin{array}{|c|c|c|}<br>hline<br>P & Q & P <br>ightarrow Q \<br>hline<br>	ext{真} & 	ext{真} & 	ext{真} \<br>	ext{真} & 	ext{假} & 	ext{假} \<br>	ext{假} & 	ext{真} & 	ext{真} \<br>	ext{假} & 	ext{假} & 	ext{真} \<br>hline<br>end{array}<br>]<br><br>在上述真值表中，( P <br>ightarrow Q )为真时对应的情况有三种：(1) ( P )为真且( Q )为真，(2) ( P )为假且( Q )为真，(3) ( P )为假且( Q )为假。因此，( P <br>ightarrow Q )的主析取范式为：<br><br>[<br>(P land Q) lor (eg P land Q) lor (eg P land eg Q)<br>]<br><br>这表示主析取范式中含有3个小项。<br><br>各选项解释：<br>- A. 1个小项 —— 错误，实际有3个小项。<br>- B. 2个小项 —— 错误，实际有3个小项。<br>- C. 3个小项 —— 正确。<br>- D. 4个小项 —— 错误，实际有3个小项。
+
+设论域元素集为{a,b},下列选项中与谓词公式?xP(x)等价的是（A）A.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160483qx8sGF.jpeg" />B.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160483Er2VtK.jpeg" />C.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160483Uqdbzt.jpeg" />D.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160483wm4bPy.jpeg" /> 解析：在论域元素集为${a, b}$的情况下，全称量化命题$$forall x P(x)$$意味着对于所有的元素$x$，命题$P(x)$都成立。具体来说，这等价于$$P(a) wedge P(b)$$，即$P(a)$和$P(b)$同时为真。因此，选项A正确。<br><br>- **选项A**：$$P(a) wedge P(b)$$  <br>  正确。它准确表达了在所有元素上命题$P(x)$成立的情况。<br><br>- **选项B**：$$eg P(a) wedge P(b)$$  <br>  不正确。它表示$P(a)$不成立且$P(b)$成立，与全称命题相矛盾。<br><br>- **选项C**：$$P(a) wedge eg P(b)$$  <br>  不正确。它表示$P(a)$成立且$P(b)$不成立，也与全称命题不符。<br><br>- **选项D**：$$P(a) vee P(b)$$  <br>  不正确。它表示$P(a)$或$P(b)$至少有一个成立，但不要求全部成立，与全称命题不等价。
+
+下列谓词公式中y是自由变元的是（C）A.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160484JWk98X.jpeg" />B.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160484jxewQH.jpeg" />C.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160484tHfJhk.jpeg" />D.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160484dZgkpv.jpeg" />
+
+设A={1,2,3,4},下列选项中是自反关系的是（C）A.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160484HgViTq.jpeg" />B.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160484XjecUW.jpeg" />C.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160484RG3Dvt.jpeg" />D.<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160484PpmvXj.jpeg" /> 解析：自反关系要求对于集合$A$中的每一个元素$a$，都有$(a,a) in R$。逐一分析各选项：<br><br>A. $$R={langle1,1<br>angle,langle1,2<br>angle,langle2,1<br>angle,langle3,3<br>angle,langle3,4<br>angle,langle4,3<br>angle}$$ 缺少$(2,2)$和$(4,4)$，不满足自反关系。<br><br>B. $$R={langle1,2<br>angle,langle1,3<br>angle,langle2,1<br>angle,langle2,3<br>angle,langle3,4<br>angle,langle4,3<br>angle}$$ 缺少所有自反对，尤其缺少$(1,1)$、$(2,2)$、$(3,3)$和$(4,4)$，不满足自反关系。<br><br>C. $$R={langle1,1<br>angle,langle1,2<br>angle,langle2,2<br>angle,langle3,3<br>angle,langle3,4<br>angle,langle4,4<br>angle}$$ 包含了所有的自反对$(1,1)$、$(2,2)$、$(3,3)$和$(4,4)$，满足自反关系。<br><br>D. $$R={langle1,2<br>angle,langle2,2<br>angle,langle3,3<br>angle,langle3,4<br>angle,langle4,3<br>angle,langle4,4<br>angle}$$ 缺少$(1,1)$，不满足自反关系。<br><br>因此，选项C是正确的。
+
+<br><img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160472XQqdak.jpeg" />（B）A.f不是从X到Y的映射(函数)B.f是从X到Y的满射C.f是从X到Y的单射D.f是从X到Y的双射
+
+在自然数集N上，下列运算中满足交换律的是（C）A.x*y=xB.x*y=yC.x*y=min(x,y)D.x*y=x+2y 解析：在自然数集$$mathbb{N}$$上，运算满足交换律即对于所有的$$x, y in mathbb{N}$$，有$$x * y = y * x$$。对于各选项：<br><br>A. $$x * y = x$$  <br>当$$x eq y$$时，$$x * y = x eq y = y * x$$，不满足交换律。<br><br>B. $$x * y = y$$  <br>同理，当$$x eq y$$时，$$x * y = y eq x = y * x$$，不满足交换律。<br><br>C. $$x * y = min(x, y)$$  <br>由于$$min(x, y) = min(y, x)$$，因此满足交换律。<br><br>D. $$x * y = x + 2y$$  <br>$$x * y = x + 2y$$，而$$y * x = y + 2x$$，只有当$$x = y$$时才有$$x * y = y * x$$，一般不满足交换律。<br><br>因此，选项C满足交换律。
+
+设A={1,2,3},A的真子集是（B）A.{1,4}B.{2,3}C.{1,2,3}D.{4} 解析：设集合$$A = {1,2,3}$$，A的真子集是A的所有子集中不等于A本身的部分。<br><br>- **A. $${1,4}$$**  <br>  该集合包含元素4，而4不属于集合A，因此$${1,4}$$不是A的子集。<br><br>- **B. $${2,3}$$**  <br>  这是A的一个子集，且不等于A本身，因此是A的真子集。<br><br>- **C. $${1,2,3}$$**  <br>  这个集合等于A本身，不是A的真子集。<br><br>- **D. $${4}$$**  <br>  该集合包含元素4，而4不属于集合A，因此$${4}$$不是A的子集。<br><br>综上所述，正确答案是B。
+
+设集合A的元素个数为2,集合B的元素个数为3,则A×B的元素个数是（D）A.2B.3C.5D.6 解析：集合$A$的元素个数为2，集合$B$的元素个数为3。笛卡尔积$A 	imes B$的元素个数为$|A| 	imes |B| = 2 	imes 3 = 6$。因此，正确答案是D。<br><br>选项解释：<br>- **A. 2**：错误。$A 	imes B$的元素个数是$2 	imes 3 = 6$，而不是2。<br>- **B. 3**：错误。同理，元素个数应为6，而不是3。<br>- **C. 5**：错误。$2 	imes 3 = 6$，与5不符。<br>- **D. 6**：正确。符合$A 	imes B$的元素个数为6的计算结果。
+
+设A={1,2,3},则A上的等价关系个数是（D）A.1B.2C.3D.5 解析：集合$A = {1,2,3}$上的等价关系个数等于$A$的划分数，即贝尔数$B_3 = 5$。具体划分为：${{1}, {2}, {3}}$，${{1,2}, {3}}$，${{1,3}, {2}}$，${{2,3}, {1}}$，${{1,2,3}}$。选项A.1表示只有一个等价关系，即所有元素均等价；选项B.2和C.3不符合$n=3$时贝尔数的值；选项D.5正确地反映了等价关系的总数。
+
+设集合A={a, b, c},定义运算x*y=x,则A的左零元个数是（D）A.0B.1C.2D.3 解析：定义中运算为$$x * y = x$$。左零元$z$需要满足$$z * y = z$$对所有$y in A$成立。由于$$z * y = z$$无论$y$为何，集合$A$中的每个元素$a$, $b$, $c$都满足这个条件。因此，左零元的个数为3。<br><br>选项解释：<br>- **A. 0**：错误，实际上存在左零元。<br>- **B. 1**：错误，$A$中有三个左零元。<br>- **C. 2**：错误，同上。<br>- **D. 3**：正确，$A$中的所有三个元素都是左零元。
+
+下列各集合对于整除关系都构成偏序集，能构成格的集合是（B）A.L={1,2,3,4}B.M={1,2,3,6}C.N={2,3,6}D.Q={1,2,3} 解析：在整除关系下，一个集合构成格需要满足每对元素都有一个最小上界（即最小公倍数）和一个最大下界（即最大公约数）都在该集合中。逐一分析各选项：<br><br>A. **L = {1, 2, 3, 4}**  <br>  - 例如，2和3的最小公倍数是6，不在L中。因此，L不是一个格。<br><br>B. **M = {1, 2, 3, 6}**  <br>  - 集合中任何两个元素的最大公约数和最小公倍数都在M中。例如，2和3的最小公倍数是6，最大公约数是1，均在M中。因此，M是一个格。<br><br>C. **N = {2, 3, 6}**  <br>  - 例如，2和3的最大公约数是1，不在N中。因此，N不是一个格。<br><br>D. **Q = {1, 2, 3}**  <br>  - 例如，2和3的最小公倍数是6，不在Q中。因此，Q不是一个格。<br><br>综上所述，只有选项B的集合M能够构成格。
+
+下列度数序列中不能构成无向图的是（A）A.{1,1,3,4}B.{1,1,1,1}C.{1,2,2,3}D.{1,1,2,2, } 解析：在无向图中，所有顶点的度数之和必须为偶数（握手定理）。我们逐一分析各选项：<br><br>A. **{1,1,3,4}**  <br>?度数和为 (1 + 1 + 3 + 4 = 9)，为奇数。由于无向图的度数和必须为偶数，故此序列不能构成无向图。<br><br>B. **{1,1,1,1}**  <br>?度数和为 (1 + 1 + 1 + 1 = 4)，为偶数。可以构成两条独立的边，每条边连接两个度为1的顶点。<br><br>C. **{1,2,2,3}**  <br>?度数和为 (1 + 2 + 2 + 3 = 8)，为偶数。通过霍夫曼算法等方法，可以构造出满足该度数序列的无向图。<br><br>D. **{1,1,2,2}**  <br>?度数和为 (1 + 1 + 2 + 2 = 6)，为偶数。可以构成如两个度为1的顶点各连接一个度为2的顶点，形成一个简单的无向图。<br><br>因此，选项A的度数序列无法构成无向图。
+
+在一个5阶简单无向图中，其结点的最大度数不可能为（D）A.2B.3C.4D.5 解析：在一个5阶的简单无向图中，每个结点的最大度数不能超过$$4$$，因为一个结点最多只能与其他$$4$$个结点相连。因此，结点的最大度数不可能为$$5$$。  <br>- **A. 2**：可能存在，比如一个结点连接两个其他结点。  <br>- **B. 3**：可能存在，比如一个结点连接三个其他结点。  <br>- **C. 4**：可能存在，比如一个结点连接所有其他四个结点。  <br>- **D. 5**：不可能，因为在5个结点的图中，单个结点最多只能连接到另外4个结点。
+
+P命题取1,Q命题取0,R命题取1,则命题公式(P→Q)VR的真值是_____。 答：1
+
+命题公式P→Q的主合取范式是_____。 答：<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160503eKMnAB.jpeg" />
+
+<br><img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160473vX6tkW.jpeg" /> 答：0
+
+小于10的正奇数组成的集合是_____。 答：{1,3,5,7,9}
+
+设A={1,2,3,4},B={2,4,6},则A∩B=_____。 答：{2,4}
+
+<br><img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160473ZFYnUM.jpeg" /> 答：{1,2,3,4}
+
+在非负整数集上关于加法运算构成的代数系统中幺元是_____。 答：0
+
+不含零元的群至少_____阶。 答：2
+
+设A=(1,2,3},则幂集格<p(A), ∩,U>_____分配格(填是或不是)。 答：是
+
+在简单无向图G=<V,E>,V={v<sub>1</sub>,v<sub>2</sub>,v<sub>3</sub>,v<sub>4</sub>},则E的值最大是_____。 答：6
+
+<br><img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/17411604734WRjXs.jpeg" /> 答：<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160503BsJYyu.jpeg" />
+
+把谓词公式?x(P(x,y)→?yQ(x,y))化为前束范式。 答：<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160504eyCjuQ.jpeg" />
+
+设集合A={1,2,3}上的二元关系R={&lt;1,2>,<1,3>,<2,2>,<3,1>},求r(R),s(R),t(R)。 答：<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160504N5TK3a.jpeg" />
+
+画出A={1,2,3,4,6,8,9}上整除关系的哈斯图，并求出A的子集B={2,3,4}的极大元集，极小元集。 答：<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160504Ty5Nvi.jpeg" /><br>极小元集{2,3}
+
+设A={1,2,3,4,5},B={2,4,6,8},求AUB,A-B,B-A。 答：解:AUB={1,2,3,4,5,6,8}<br>A-B={1,3,5}<br>B-A={6,8}
+
+设集合A={a,b,c},定义运算x*y=y,则(A,*)构成一个半群。 答：<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160505uH7t2N.jpeg" />
+
+证明：小于30条边的简单平面图至少有一个顶点的度数小于5。 答：<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160505SUg67K.jpeg" />
+
+使用克鲁斯卡尔(Kruskal)算法求题31图的一棵最小生成树。<br><img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160474YRzcnt.jpeg" /> 答：解:第一步,选取边权1,第二步,选取边权2,第三步,选取边权3,第四步,选取边权5,第五步,选取边权6,第六步,选取边权7,第七步,选取边权8,<br>最后得到最小生成树为下图。<br><img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160506dGkVfr.jpeg" />
+
+分别使用先根法、中根法、后根法遍历题32图二叉树。<br><img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160474jqciPa.jpeg" /> 答：解:先根法a,b,d,e,f,g,c<br>中根法d,b,f,e,g,a,c<br>后根法d,f,g,e,b,c,a
+
+<br><img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160475VbSvCE.jpeg" /> 答：<img  style='max-width:100%' src="https://img.chen666.top/cnb/img/519/1741160506mRrYA2.jpeg" />
+

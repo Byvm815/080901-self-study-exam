@@ -1,0 +1,70 @@
+设P：明天下雨，Q：我去游泳，命题“如果明天不下雨，我就去游泳”符号化为<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106006bpxtcI.png" />（D）A.AB.BC.CD.D
+
+下列关系矩阵所对应的关系具有反自反性的是<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106006HOVQtu.png" />（B）A.AB.BC.CD.D
+
+下列图为欧拉图的是<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106007xvQcHe.png" />（D）A.AB.BC.CD.D
+
+如题图4所示的格中，元e的补元是<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106008emilwK.png" />（D）A.a和dB.a和fC.a和cD.a和b
+
+下列命题公式为重言式的是<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106008RtfCmI.png" />（B）A.AB.BC.CD.D
+
+设集合A={a,b,c,d},下列选项中A的真子集是（D）A.{a,e}B.{b,c,e}C.{a,b,c,d}D.{b,c,d}
+
+下列选项中与题7图互为补图的是<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106009ZHPjNr.png" />（B）A.AB.BC.CD.D
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106009tuNoSF.png" />（D）A.AB.BC.CD.D
+
+下列式子中，不正确的是<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106010hJRYLr.png" />（A）A.AB.BC.CD.D
+
+下列图不是哈密顿图的是<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106010ohrFqi.png" />（C）A.AB.BC.CD.D
+
+设R为实数集，下列关系中能构成函数的是<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106011XmLWKN.png" />（B）A.AB.BC.CD.D
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106011YlLivS.png" />（A）A.AB.BC.CD.D
+
+设R、S均为集合A上的二元关系，下列命题错误的是（C）A.若R和S是反自反的，则R-S也是反自反的B.若R和S是反对称的，则R-S也是反对称的C.若R和S是传递的，则R-S也是传递的D.若R和S是对称的，则R-S也是对称的
+
+所有不同构的6阶无向树的棵数是（A）A.6B.4C.7D.5
+
+在自然数集上的二元运算。满足a。b＝min（a，b），则。不满足（A）A.消去律B.交换律C.幂等律D.结合律
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106012NCkMcP.png" /> 答：3
+
+设集合A=(1,2,…,10},在模4相等关系下,等价类[5]为集合____ 答：{1,5,9}
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106012hpUgOQ.png" /> 答：T
+
+设7阶连通平面图G有6个面,则图G的边数为____ 答：11
+
+设集合A={1,2,3}的关系R={(1,2),(1,3)},S={(1,3),(3,2),(2,2)},则复合关系R·S<sup>2</sup>为____ 答：{(1,2)}
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106013aTkYAs.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106512SMdmAj.png" />
+
+设具有7个顶点的无向简单图G共10条边需要添加条边才能得到完全图K<sub>7</sub> 答：11
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106013ygAZLB.png" /> 答：∅
+
+设无向树有2个度为4的分支点,2个度为3的分支点,其余为树叶,则树叶数为____ 答：8
+
+设集合A={1,2,3},集合B={3,6,9},给定函数f={(1,3),(2,9),(3,6)},则逆函数f<sup>-1</sup> 答：{(3,1),(9,2),(6,3)}
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106014KJYzOH.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106512ATBwkL.png" />
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106014MtQvVK.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106513QFvUKD.png" />
+
+设集合A={a,b,c,d}上的二元关系R的关系图如题28图所示,求R,并给出R的关系矩阵M<sub>R</sub>以及对称闭包的关系矩阵M<sub>S(R)</sub><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106015mUqPvk.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106513GdeviF.png" />
+
+利用Kruskal算法求题29图所示的连通带权图的最小生成树,请给出详细过程,画出最小生成树,并计算权。<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106015QcUNkn.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106514juTfYG.png" />
+
+设有向图G如题30图所示,<br>(1)写出图G的邻接矩阵;<br>(2)计算图G中长度为3的通路数;<br>(3)计算图G中长度小于或等于3的回路数。<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106016GgtxLD.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106514ouZpgh.png" /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106515VLJZRY.png" />
+
+用二树表示算术表达式((a-b)*c)/((d+e)*f),并给出先序、中序和后序遍历序列。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106515uxaVfM.png" />
+
+设集合A={1,2,3,6,9,18},≤为整除关系,回答下列问题:<br>(1)画出(A,≤)的哈斯图;<br>(2)求子集B={3,6,9}的极大元,极小元,最大元,最小元;<br>(3)判断该偏序集A是否为格。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106516ZfaDLS.png" />
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106016MrhnVa.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106516jXIyqw.png" /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106517xpSJgq.png" />
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106017tASJuZ.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106517YxDkdv.png" />
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106017URBNdc.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106518YpjgAi.png" />
+

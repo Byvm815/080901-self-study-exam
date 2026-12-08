@@ -1,0 +1,70 @@
+令P:今天下雨，q：我今天进城。命题“因为今天不下雨，所以我今天进城”的符号化形式为（C）A.¬q→pB.p→qC.¬p→qD.q←p
+
+设R(x):x是实数，Q(x,y):y大于x。则命题“对每个实数，都存在一个比它更大的实数”对应的谓词公式是<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686104357pSZsic.png" />（A）A.AB.BC.CD.D
+
+下列关于小项和大项的性质，不正确的是（A）A.任意两个不同小项的合取必为真B.大项的否定是小项C.任意两个不同大项的析取必为真D.任意两个不同小项的合取必为假
+
+下列是欧拉图的为<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686104357JGZIme.png" />（B）A.AB.BC.CD.D
+
+集合A={1,2,3}上的关系R={＜1,1>,＜1,2>,＜2,1>,＜2,2>,＜3,3>},则R不是（B）A.传递关系B.反对称关系C.对称关系D.自反关系
+
+简单无向图G有10条边，每个结点都是2度结点，则G的结点数为（D）A.5B.15C.20D.10
+
+下列谓词恒等式，不正确的是<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686104358bViMno.png" />（B）A.AB.BC.CD.D
+
+下列度数序列中，不能构成简单无向图的是（B）A.{1,2,2,2,1}B.{5,3,3,3}C.{1,1,1,2,3}D.{1,2,2,3}
+
+一个6阶无向简单图，其结点的最大度数为（A）A.5B.7C.8D.6
+
+集合A上的对称关系R的关系矩阵为M,则（D）A.M的对角线上元素全是0B.M为反对称矩阵C.M的对角线上元素全是1D.M为对称矩阵
+
+已知A、B、C、D是任意集合，则下列各式不成立的是（B）A.(A-B)xC=(AxC)-(BxC)B.(A⊕B)x(C⊕D)=(AxC)⊕(BxD)C.(A⊕B)xC=(AxC)⊕(BxC)D.(A∪B)xC=(AxC)∪(BxC)
+
+要从完全图K<sub>4</sub>中得到一颗生成树，需要删除的边数为（A）A.3B.2C.1D.4
+
+设G为9阶无向简单图，下列命题中可成立的是（C）A.G的每个结点的度数均为3B.G的每个结点的度数均为5C.G的每个结点的度数均为6D.G的每个结点的度数均为7
+
+下列4个偏序集的图形，不能构成格的是<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686104358mWTGrS.png" />（A）A.AB.BC.CD.D
+
+设集合A的元素个数为4，则A上所有的等价关系的个数为（D）A.4B.10C.8D.15
+
+用真位表法判定下列逻辑等价式成立<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686104359YeIzbf.png" /> 答：答案如图<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105144iRIkAz.png" />
+
+用等值演算法求命题公式(P→¬Q)→R的主析取范式。 答：答案如图<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105144MnXCue.png" />
+
+对于实数集合R,下表所列的二元运算是否具有左边一列中的那些性质，填写下表（具备某项性质填写“是”，不具备填写“否”，请将题28表画在答题卡上作答)<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686104359QIxahL.png" /> 答：答案如图<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105145kIimYP.png" />
+
+一颗树有n₂个结点度数为2，n₃个结点度数为3，…，n<sub>k</sub>个结点度数为k,求其度数为1的结点数n₁的值。 答：答案如图<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105145xlyXuA.png" />
+
+有向图D如题30图所示，回答下列问题<br />(1)写出D的邻接矩阵M<sub>D</sub>;<br />(2)D中顶点v₃到顶点v₁之间长度为3的通路有多少条？<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686104360SpQKzv.png" /> 答：答案如图<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105145YOFnZg.png" />
+
+对于任意集合A和B,证明：<br />P(A)∩P(B)=P(A∩B)<br />其中P(A)表示集合A的幂集。 答：答案如图<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105146gRxFWU.png" />
+
+证明：<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686104360deUyua.png" /> 答：答案如图<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105146jxeBkS.png" />
+
+设n阶图G中有m条边，其中Δ(G)为图G的最大度，δ(G)为图G的最小度，证明：δ(G)≤2m/n≤Δ(G) 答：答案如图<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105146UIATnY.png" />
+
+分析一个n阶无向图G的邻接矩阵M<sub>G</sub>,如果该图为树，则：<br />(1)邻接矩阵M<sub>G</sub>中值为1的元素个数为多少？<br />(2)M<sub>G</sub>+M²<sub>G</sub>+M³<sub>G</sub>+…+M<sub>G</sub><sup>n中</sup>值为0的元素个数为多少？ 答：答案如图<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105147GMICtU.png" />
+
+设集合A={a,b,c},<br />(1)写出A的幂集P(A);<br />(2)画出偏序关系<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686104360PIKwEt.png" />的哈斯图，并指出该偏序关系的极大元和极小元。 答：答案如图<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105147MnfkjA.png" />
+
+设A={1,2},则A²=_____。 答：{＜1,1>,＜1,2>,＜2,1>＜2,2>}
+
+设集合A={1,2,3,4},且A上的关系R₁={＜1,2>,＜2,4>,＜3,3>},R₂={＜1,3>,＜2,4>,＜4,2>},则dom(R₁∪R₂)=____,ran(R₁∪R₂)=_____。 答：{1,2,3,4},{2,3,4}
+
+集合A={1,2,3,4},A上的关系R={＜1,2>,＜2,2>,＜3,4>,＜4,2>},则R²=______,R<sup>-1</sup>=______。 答：{＜1,2>,＜2,2>,＜3,2>,＜4,2>},{＜2,1>,＜2,2>,＜2,4>,＜4,3>}
+
+设有集合A和B,∣A∣=4,∣B∣=2,则从A到B不同的满射函数共有___个。 答：20
+
+如图<br /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686104361gJUmps.png" /> 答：F,T
+
+无向图G有11条边，2个3度结点，其余均为4度结点，则G的阶数为____，其中4度结点有____个。 答：6,4
+
+一颗6阶树，其分支结点最多有_____个，最多有_____片树叶。 答：3,5
+
+设A为非空有限集合，P(A)为A的幂集，∪为集合的并运算，群＜P(A),∪>的单位元是_____，零元是_____。 答：∅，A
+
+一个6阶简单非连通图的边的最大个数是_____。 答：10
+
+若含n(n≥2)个命题变项的命题公式A的主析取范式包括k个小项，则A的主合取范式必定包括______个大项。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105287SZHLPk.png" />
+

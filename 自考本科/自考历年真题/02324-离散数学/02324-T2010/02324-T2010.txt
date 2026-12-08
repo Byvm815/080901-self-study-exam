@@ -1,0 +1,70 @@
+设P：周末不加班，Q：我去爬山，命题“只要周末不加班，我就去爬山”符号化为<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105994fnAmEd.png" />（C）A.AB.BC.CD.D
+
+下列关系矩阵所对应的关系具有对称性的是<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105995PFHOrg.png" />（B）A.AB.BC.CD.D
+
+下列图为欧拉图的是<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105995qxAJrS.png" />（D）A.AB.BC.CD.D
+
+如题图4所示的格中，元e的补元是<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105996duIyJq.png" />（C）A.a和cB.a和dC.a和bD.a和f
+
+下列命题公式为矛盾式的是<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105996BPwxZe.png" />（D）A.AB.BC.CD.D
+
+设集合A中有4个元素,则A的不同的等价关系的个数为（D）A.11B.12C.16D.15
+
+下列选项中与题7图互为补图的是<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105997qdQFnw.png" /><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/519/1686105997uLUpBA.png" />（B）A.AB.BC.CD.D
+
+在自然数集N上，a,b∈N，不满足交换律的运算是（D）A.a*b=min(a,b)B.a*b=a+bC.a*b=max(a,b)D.a*b=a-b
+
+下列式子中，不正确的是<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105998qwIzpy.png" />（D）A.AB.BC.CD.D
+
+下列图不是哈密顿图的是<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105998NxroYb.png" />（B）A.AB.BC.CD.D
+
+设R为实数集，下列关系中能构成函数的是<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105999JvlPtN.png" />（B）A.AB.BC.CD.D
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105999UACyHi.png" />（A）A.AB.BC.CD.D
+
+设R、S均为集合A上的二元关系，下列命题错误的是（A）A.若R和S是自反的，则R-S也是自反的B.若R和S是对称的，则R-S也是对称的C.若R和S是反对称的，则R-S也是反对称D.若R和S是反自反的，则R-S也是反自反的
+
+下列度数列可简单图化的是（A）A.(4,4,3,3,2,2)B.(3,3,1,1)C.(4,3,2,1)D.(5,4,4,2,1)
+
+令S={a,b,c}上的二元运算*如题15表所示，则该代数系统不满足<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686105999fSpgPC.png" />（C）A.幂等律B.交换律C.消去律D.结合律
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106000zkrmgK.png" /> 答：1
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106000IPwkcW.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106506RziMZr.png" />
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106001TxzAYt.png" /> 答：T
+
+设连通平面图G的每个面至少由5条边围成，则G的边数m与定点数n满足的不等式关系为____ 答：5n-3m≧10
+
+设集合A={1,2,3}的关系R={＜1,2 >,＜2,3 >},S={＜2,2 >,＜1,3 >},则复合关系R·S<sup>-1</sup>为____ 答：{＜ 1,2 ＞,＜ 2,1 ＞}
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106002qVZSHO.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106507qeNKGd.png" />
+
+有8个顶点的无向完全图K8,需要删除____条边才能得到生成树。 答：21
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106002whsqHN.png" />
+
+设无向树有4个度为3的分支点,2个度为2的分支点,其余为树叶,则树叶数为____ 答：6
+
+设集合A={1,2,3},集合B={2,4,6},给定函数f={(1,2),(2,4),(3,6)},则逆函数f<sup>-1</sup> 答：{＜2,1＞,＜4,2＞,＜6,3＞}
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106002bKOzQg.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106507TgFpxB.png" />
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106003fUDhNg.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106508iSclDG.png" />
+
+设集合A={a,b,c,d}上的二元关系R的关系图如题28图所示,求R的集合表达式,并给出R的关系矩阵M<sub>R</sub>以及自反闭包的关系矩阵M<sub>r(R)</sub><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106003ihucnx.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106508OzWweC.png" />
+
+利用Kruskal算法求题29图所示的连通带权图的最小生成树,请给出详细过程,并画出最小生成树,。<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106004JVoxgO.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106509kxpVQl.png" />
+
+设有向图G如题30图所示,<br>(1)写出图G的邻接矩阵;<br>(2)计算图G中长度为3的通路数;<br>(3)计算图G中长度小于或等于3的回路数。<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106004uvdtPF.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106509FgMWSZ.png" /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106510UlexTp.png" />
+
+用二叉树表示算术表达式(2*a+1)*(2*b-3*c),并给出先序、中序和后序遍历序列。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106510KmAoNO.png" />
+
+设集合A={1,2,3,4,6,8,12,24},≤为整除关系,回答下列问题:<br>(1)画出(A,≤)的哈斯图;<br>(2)求子集B={2,3,6,12}的极大元,极小元,最大元,最小元;<br>(3)判断该偏序集A是否为格。 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106510PXKfSU.png" />
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106005HFfrIm.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106511wERVuY.png" /><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106511AYcEqT.png" />
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106005CDBPWM.png" /> 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106511dXkiKC.png" />
+
+利用3-正则图的性质证明：若有n个人，每个人恰好有三个朋友，则n为偶数 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/519/1686106512KWhABO.png" />
+
