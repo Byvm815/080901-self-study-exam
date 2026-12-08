@@ -1,0 +1,44 @@
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805237VsXhfu.png">（D）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805836iCMZ5D.png"><br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805837BVpG9x.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805238r93x5Z.png">（D）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805837AJZqcv.png"><br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805837R3zdK7.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/17568052385ZAq2h.png">（C）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/17568058384bcqEQ.png"><br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/17568058388CKvQM.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805239zAr97Q.png">（A）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805839yGmPa6.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805240R9XWzr.png">（A）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805840pkUNeu.png"><br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805840RxiVu5.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805240DM6kQE.png">（B）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805841WA4xft.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805241hagGHu.png">（A）A.（2，-2）B.（2，0）C.（0，2）D.（2，2） 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/17568058418jPiCT.png"><br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805841dPvBCH.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805242PEcAd7.png">（C）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805842jwSMxU.png"><br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805842JZN9pD.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805242tDUpYZ.png">（C）A.1/2B.1C.2D.3/2 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805843DfYRF9.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805243Az3xT5.png">（B）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805844CFKJ7S.png">
+
+求过点P（0，2，-1）且与平面x+3y-4z-6=0垂直的直线方程。 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805844riv9bc.png">
+
+求两平面2x-y-2z+6=0和4x+y-z+9=0的夹角φ。 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805845Gtw4mx.png">
+
+求曲线x=t^3，y=1 - 3t，z=2t^2-1在点P（1，-2，1）处的法平面方程。 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805846CreB5h.png">
+
+求函数u=ln（x²+y²+z²）在点P（1，1，-1）处的梯度。 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805846XeJUry.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805243iVqgz4.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805847SkAuqM.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805244RDJnNx.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805848TM94eB.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805245mFhGej.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805849k6n93D.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805245setzFN.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/17568058495sw6FS.png"><br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805850hgR3kv.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805246yasdt4.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805850MZPw4Q.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805247zUq9px.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805851wiPUQx.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805247NiwmBf.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/17568058523JHmXd.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805248EA5wkf.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1756805854kvRied.png">
+

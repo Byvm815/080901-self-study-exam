@@ -1,0 +1,44 @@
+设向量a=-2b,且b={1,-1,1/2}，则向量a的模为（D）A.3/2B.2C.1D.3
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920141WV49xM.png" />（C）A.1B.4C.0D.2
+
+下列微分方程中，可分离变量的微分方程是（D）A.y'=e^xyB.y'+y²=x²C.y'-y=xD.xy'=2y
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920142F7wi2Y.png" />（C）A.条件收敛B.敛散性不确定C.绝对收敛D.发散
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920142yCPb95.png" />（C）A.6B.7C.4D.11
+
+将oyz平面上的曲线y²-z²=4绕z轴旋转一周，所得旋转曲面的方程为（B）A.-x²-y²-z²=4B.x²+y²-z²=4C.-x²+y²-z²=4D.x²+y²+z²=4
+
+函数z=3(x+y)-x³-y³的驻点是（C）A.(1,-2)B.(-1,2)C.(-1,-1)D.(2,-1)
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920143fphyj2.png" />（D）A.2πR³B.(4/3)πR³C.(5/3)πR³D.4πR³
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920143xtPfYC.png" />（A）A.5/8B.2C.1D.8/5
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920144QBTDyx.png" />（A）A.2xB.x+1C.2/x²D.2/x
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920144qjAz8U.png" /> 答：解：由平面与直线垂直，则所求平面的法向量可取为<br />n=S={2,-1,-3}                       (3分)<br />又平面过点(-1,0,1)，则所求方程为<br />2x-y-3z+5=0.                       (3分)
+
+求两平面x-2y-z+8=0和x+y+2z+3=0的夹角θ. 答：<img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920412hqifJa.png" />
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/17359201444NCUpd.png" /> 答：<img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920413CTYB8g.png" />
+
+求空间曲线L:x=t+1,y=t²,z=t³在点(2,1,1)处的切线方程. 答：解：曲线L上的任一点处的切向量为s={1,2t,3t²}                     (2分)<br />又点(2,1,1)对应t=1,则该点处s={1,2,3},                                   (2分)<br />从而所求切线方程为(x-2)/1=(y-1)/2=(z-1)/3                         (2分)
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920145NASxtU.png" /> 答：<img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920413svKzA3.png" />
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920145jPWvtB.png" /> 答：<img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920414hbnvBU.png" />
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920146gCcp2D.png" /> 答：<img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920414q7UEkG.png" />
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920146RV5Pjg.png" /> 答：<img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920415RNXzuB.png" />
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920147YVUuRX.png" /> 答：<img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920415K5uq2e.png" />
+
+求微分方程y'+(2y/x)=1的通解。 答：<img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920416iHVZuY.png" />
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920147YcsDMd.png" /> 答：<img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920417pJ3ibv.png" />
+
+<br><img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920148VbnPur.png" /> 答：<img style="max-width:100%;" class="wscnph" src="https://img.chen666.top/cnb/img/515/1735920417nWQzpc.png" />
+

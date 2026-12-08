@@ -1,0 +1,44 @@
+设向量a={-1,0,1}且b={1,-1,1},则2a+b=（C）A.{1,-1,3}B.{-1,-1,-3}C.{-1,-1,3}D.{0,-1,3}
+
+设函数z=x<sup>2</sup>+y<sup>2</sup>,则全微分dz|<sub>（1,1）</sub>=（C）A.4(dx+dy)B.dx+dyC.2(dx+dy)D.4
+
+下列微分方程中，可分离变量的微分方程是（C）A.<img src="https://img.chen666.top/cnb/img/515/1719542854Zt4B9z.jpeg" />B.<img src="https://img.chen666.top/cnb/img/515/1719542854VZDBHq.jpeg" />C.<img src="https://img.chen666.top/cnb/img/515/1719542854VDkMgZ.jpeg" />D.<img src="https://img.chen666.top/cnb/img/515/1719542854FsbJ9x.jpeg" />
+
+设级数<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542828pHTfwz.jpeg" />收敛，则x的取值可为下列数值中的（A）A.<img src="https://img.chen666.top/cnb/img/515/1719542855H4uceM.jpeg" />B.2C.1D.<img src="https://img.chen666.top/cnb/img/515/1719542855pXeGha.jpeg" />
+
+设积分区域D:z<sup>2</sup>+y≤ R<sup>2</sup>,则二重积<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542829KkRUjQ.jpeg" />（B）A.πR<sup>4</sup>B.<img src="https://img.chen666.top/cnb/img/515/1719542856zMXirc.jpeg" />C.<img src="https://img.chen666.top/cnb/img/515/1719542856h5vu7D.jpeg" />D.<img src="https://img.chen666.top/cnb/img/515/17195428562ebjgy.jpeg" />
+
+过点M(1,2,-1)且与直线<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542829cpR2m5.jpeg" />平行的直线是（C）A.x-3y-z+4=0B.<img src="https://img.chen666.top/cnb/img/515/17195428569axhMz.jpeg" />C.<img src="https://img.chen666.top/cnb/img/515/1719542856jkEAVY.jpeg" />D.x+2y-z-4=0
+
+<br><img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542830eghWzm.jpeg" />（B）A.0&nbsp;B.1C.∞D.2
+
+设积分区域Ω:x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>≤10,则三重积：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542830fBSg7Q.jpeg" />（A）A.0&nbsp;B.4πC.<img src="https://img.chen666.top/cnb/img/515/1719542857cM8i9m.jpeg" />D.<img src="https://img.chen666.top/cnb/img/515/1719542857FZ4APS.jpeg" />
+
+级数<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/17195428307yzqhK.jpeg" />的和为（C）A.<img src="https://img.chen666.top/cnb/img/515/1719542858iWjuwG.jpeg" />B.<img src="https://img.chen666.top/cnb/img/515/1719542857zXaZnN.jpeg" />C.2D.1
+
+设C<sub>1</sub>,C<sub>2</sub>是任意常数，则微分方程y”=2x+1的通解y=（A）A.<img src="https://img.chen666.top/cnb/img/515/1719542859gxHASe.jpeg" />B.<img src="https://img.chen666.top/cnb/img/515/1719542858zhKSn8.jpeg" />C.x<sup>3</sup>+x<sup>2</sup>+C<sub>1</sub>x+C<sub>2</sub>D.<img src="https://img.chen666.top/cnb/img/515/1719542858zuR6vT.jpeg" />
+
+求幂级<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542831dGmRu6.jpeg" />的收敛半径和收敛区间. 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542871hHf5sb.jpeg" />
+
+计算对坐标的曲面积分<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542831tpPRXS.jpeg" />的上侧. 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542872Y3kqKg.jpeg" />
+
+求两直线<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542832UbYy4x.jpeg" />的夹角θ. 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542872pmtkGu.jpeg" />
+
+求平面x-2y+2z-3=0的法向量的方向余弦. 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542873xtrahq.jpeg" />
+
+求曲面z=4-x<sup>2</sup>-y<sup>2</sup>在点(1,1,2)处的切平面方程. 答：解:设F(x,y,z)=x<sup>2</sup>+y<sup>2</sup>+z-4,则<br>F<sub>x</sub>=2x,F<sub>y</sub>=2y,F<sub>z</sub>=1,<br>所以(1,1,2)处的法向量为n={2,2,1}<br>故该点的切平面方程为<br>2(x-1)+2(y-1)+(z-2)=0,<br>即2x+2y+z-6=0
+
+求函数u=2xy-z<sup>2</sup>在点(2,-1,1)处的梯度. 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542873Kv57nW.jpeg" />
+
+求函数f(x,y)=4(x-y)-x<sup>2</sup>-y<sup>2</sup>的极值. 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542874nif6Ys.jpeg" />
+
+计算二重积<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542832bCqwZR.jpeg" />,其中积分区域D是由<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542832MacED2.jpeg" />，y=x及x=2所围的闭区域. 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542874CBsmun.jpeg" />
+
+计算对弧长的曲线积分<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542833FwXsd7.jpeg" />沿y<sup>2</sup>=2x到点B(2，2)的一段弧. 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542875p9HeGv.jpeg" />
+
+计算对坐标的曲线积分<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542833juQZAb.jpeg" />,其中L是由y=x,y=1及x=0所围闭区域D的取正向的边界曲线. 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542875EbZM6k.jpeg" />
+
+判断级<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542834KyE7sw.jpeg" />的敛散性. 答：<img style="max-width:100%;" src="https://img.chen666.top/cnb/img/515/1719542876UbaVyG.jpeg" />
+
+求微分方程y”-2y’-3y=0的通解. 答：解：特征方程为r<sup>2</sup>-2r-3=0，<br>特征根r<sub>1</sub>=-1，r<sub>2</sub>=3.<br>方程通解为y=C<sub>1</sub>e<sup>-x</sup>+C<sub>2</sub>e<sup>3x</sup>.
+

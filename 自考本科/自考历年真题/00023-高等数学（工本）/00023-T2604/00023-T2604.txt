@@ -1,0 +1,44 @@
+设向量a={1，-1，-1}且b={2，1，0，},则2a·b=（B）A.-1B.2C.1D.-2 解析：2a=(2×1,2×(−1),2×(−1))=(2,−2,−2)<br/>(2,−2,−2)·(2,1,0)=2×2+(−2)×1+(−2)×0<br/>=4−2+0=2
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452174DzHnTk.png">（C）A.0B.dx-dyC.6dx-6dyD.6dx+6dy 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/17871116619d7fz2.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452175QtfF3A.png">（B）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111662Hs4ev8.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452176Nf6CuY.png">（D）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111663XRBx65.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452177zueND8.png">（A）A.2πB.4πC.6πD.8π 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/17871116648DREhy.png">
+
+经过点P（-1，-1，2）且法向量为n={-1，1，-1}的平面方程是<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452178CWVKHj.png">（B）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111665qvYFXp.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452179uXmwNC.png">（A）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111666rDvpfZ.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452180ihunba.png">（D）A.-8B.4C.8D.16 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111667pB8qYT.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452181G8hvHw.png">（A）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111668VzDqMv.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452182nfJEGF.png">（C）A.图中AB.图中BC.图中CD.图中D 解析：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/17871116692yUZJS.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452183NGJW7q.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111670bEsiuT.png"><br/>或者：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111670k6JK5B.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452184zV6hBg.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111671Yy92ka.png"><br/>或者：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111671bCua6p.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452185cSPaME.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111672VdwGyt.png"><br/>或者：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/17871116734UfGXi.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452186YdaSpM.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111674Gqj6Vg.png"><br/>或者：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111674qPpxJn.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/17874521874nUrdh.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111675t6e5qQ.png"><br/>或者：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111676M7QWdP.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452188stjVz7.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111677sTrkZ5.png"><br/>或者：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111677j2Nqiu.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452189UFAVn4.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111678d2pRyH.png"><br/>或者：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111679nFCudA.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452190aMJ8un.png"> 答：<img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111680w7BWtg.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452191ZTywPJ.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111682z3BgxJ.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452192FKrmG9.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111683tcqvgX.png"><br/>或者：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111684h2vFQ9.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452193Vudqts.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111685ArnsJD.png"><br/>或者：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111686wxVvUM.png">
+
+<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787452193GSaJQf.png"> 答：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111687ZnbNfm.png"><br/>或者：<br/><img style=max-width:100%;height:auto; src="https://img.chen666.top/cnb/img/515/1787111687seX7Qu.png">
+
